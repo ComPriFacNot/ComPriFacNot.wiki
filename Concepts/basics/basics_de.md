@@ -71,7 +71,7 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
 1. Dezimalziffern
 2. Hexadezimalziffern
-3. [SI-Präfixen](#https://de.wikipedia.org/wiki/Vors%C3%A4tze_f%C3%BCr_Ma%C3%9Feinheiten):
+3. [SI-Präfixen](https://de.wikipedia.org/wiki/Vors%C3%A4tze_f%C3%BCr_Ma%C3%9Feinheiten):
    1. Binäre (KiBi, MeBi, GiBi, ..., YoBi) mit Großbuchstaben
    2. Dezimale (Kilo, Mega, Giga, ..., Yotta) mit Kleinbuchstaben
 4. [Base64](https://de.wikipedia.org/wiki/Base64)
