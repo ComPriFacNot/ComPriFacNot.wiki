@@ -122,7 +122,7 @@ Aliasziffern, sortiert nach
 2. Lateinische Buchstaben (zuerst lexikalisch, dann nach Unicode, d. h. zuerst Großbuchstaben ohne diakritische Zeichen, dann Kleinbuchstaben ohne diakritische Zeichen, dann mit diakritischen Zeichen)
 3. Sonderzeichen nach Unicode#
 
-| ComPriFacNot-<br>Aliasziffer | Unicode# | Ursprung | Zugrundeliegende<br>ComPriFacNot-<br>[Grundzahl](#grundzahlen) | Entsprechung<br>im<br>Dezimal-<br>system | Entsprechung<br>im<br>Hexadezimal-<br>system |
+| ComPriFacNot-<br>Aliasziffer | Unicode# | Ursprung | Zugrunde­liegende<br>ComPriFacNot-<br>[Grundzahl](#grundzahlen) | Entsprechung<br>im<br>Dezimal-<br>system | Entsprechung<br>im<br>Hexadezimal-<br>system |
 |:--------------------:|----------|----------|----------------------------------:|-----------------------------------------:|---------------------------------------------:|
 | 4 | U+0034 (52) | Ziffer 4 im Dezimalsystem | 2² | 4 | 4 |
 | 6 | U+0036 (54) | Ziffer 6 im Dezimalsystem | 32 | 6 | 6 |
