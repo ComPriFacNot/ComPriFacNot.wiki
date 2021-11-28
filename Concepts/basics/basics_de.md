@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Version: 1.1, 2021-11-28
+Version: 1.2, 2021-11-28
 Seit: 1.0, 2021-11-26
 
 ## 0  Seiteninhalt ##
@@ -31,9 +31,12 @@ Seit: 1.0, 2021-11-26
     - [6.2  Vorzeichen](#62--vorzeichen)
     - [6.3  Ganze Zahlen](#63--ganze-zahlen)
     - [6.4  Rationale Zahlen](#64--rationale-zahlen)
-      - [6.4.1  Mahematische Schreibweise](#641--mahematische-schreibweise)
-      - [6.4.2  Positive rationale Zahlen](#642--positive-rationale-zahlen)
-      - [6.4.3  Negative rationale Zahlen](#643--negative-rationale-zahlen)
+      - [6.4.1  Scheinbrüche](#641--scheinbrüche)
+      - [6.4.2  Echte Brüche](#642--echte-brüche)
+      - [6.4.3  Gemischte Brüche](#643--gemischte-brüche)
+      - [6.4.4  Mahematische Schreibweise](#644--mahematische-schreibweise)
+      - [6.4.5  Positive Bruchzahlen](#645--positive-bruchzahlen)
+      - [6.4.6  Negative Bruchzahlen](#646--negative-bruchzahlen)
     - [6.5  Darstellungsformen](#65--darstellungsformen)
       - [6.5.1  Grundzahlen](#651--grundzahlen)
       - [6.5.2  Erweiterte Zahlen](#652--erweiterte-zahlen)
@@ -77,8 +80,8 @@ const unparsedComPriFacNot = "-((#271)²DB7³5⁴²3²²2³³+2³/3²)"; /*
 
 ```vb
 dim unparsedComPriFacNot as String
-unparsedComPriFacNot = "-((#271)²DB7³5⁴²3²²2³³+2³/3²)"; /*
-   = -(271 ^ 2 * 13 * 11 * 7 ^ 3 * 5 ^ 42 * 3 ^ 22 * 2 ^ 33 + 2 ^ 3 / 3 ^ 2) */
+unparsedComPriFacNot = "-((#271)²DB7³5⁴²3²²2³³+2³/3²)"
+'= -(271 ^ 2 * 13 * 11 * 7 ^ 3 * 5 ^ 42 * 3 ^ 22 * 2 ^ 33 + 2 ^ 3 / 3 ^ 2)
 ```
 
 ## 2  Ziffern ##
@@ -92,16 +95,16 @@ Bei den auf Buchstaben basierenden ComPriFacNot-Ziffern wird sehrwohl zwischen G
 
 Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
-1. Dezimalziffern
-2. Hexadezimalziffern
+1. [Dezimalziffern](https://de.wikipedia.org/wiki/Dezimalsystem#Ziffern)
+2. [Hexadezimalziffern](https://de.wikipedia.org/wiki/Hexadezimalsystem)
 3. [SI-Präfixen](https://de.wikipedia.org/wiki/Vors%C3%A4tze_f%C3%BCr_Ma%C3%9Feinheiten):
-   1. Binäre (KiBi, MeBi, GiBi, ..., YoBi) mit Großbuchstaben
-   2. Dezimale (Kilo, Mega, Giga, ..., Yotta) mit Kleinbuchstaben
+   1. Binäre (KiBi, MeBi, GiBi, TeBi, PeBi, ExBi, ZeBi und YoBi) mit Großbuchstaben
+   2. Dezimale (Kilo, Mega, Giga, Tera, Peta, Exa, Zetta und Yotta) mit Kleinbuchstaben
 4. [Base64](https://de.wikipedia.org/wiki/Base64)
 5. [Base62](https://de.wikipedia.org/wiki/Base62)
 6. [Römischen Ziffern](https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift)
-7. Unicode
-8. EBCDIC 500
+7. [Unicode](https://unicode.org/)
+8. [EBCDIC 500](https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500)
 
 ### 2.1  Erste Primzahlen ###
 
@@ -145,7 +148,7 @@ Aliasziffern, sortiert nach
 2. Lateinische Buchstaben (zuerst lexikalisch, dann nach Unicode, d. h. zuerst Großbuchstaben ohne diakritische Zeichen, dann Kleinbuchstaben ohne diakritische Zeichen, dann mit diakritischen Zeichen)
 3. Sonderzeichen nach Unicode#
 
-| ComPriFacNot-Aliasziffer | Unicode#      | Ursprung                                    | Zugrunde­liegende ComPriFacNot-[Grundzahl](#651--grundzahlen) | Entsprechung im Dezimalsystem | Entsprechung im Hexadezimalsystem |
+| Com­Pri­Fac­Not-Aliasziffer | Uni­code#      | Ursprung                                    | Zugrunde­liegende Com­Pri­Fac­Not-[Grundzahl](#651--grundzahlen) | Entsprechung im Dezimal­system | Entsprechung im Hexadezimalsystem |
 |:------------------------:|---------------|---------------------------------------------|----------------------------------:|-----------------------------------------:|---------------------------------------------:|
 | 4                        | U+0034 (52)   | Ziffer 4 im Dezimalsystem                   | 2²     | 4      | 4                          |
 | 6                        | U+0036 (54)   | Ziffer 6 im Dezimalsystem                   | 32     | 6      | 6                          |
@@ -237,24 +240,24 @@ Der Exponent 1 wird weggelassen.
 
 ### 4.1  Standardnotation ###
 
-Exponenten ab 2 werden mit hochgestellten Zeichen im Dezimalformat geschrieben. Exponenten ab 1.000 können zur besseren Lesbarkeit das Makron ("¯") als Gruppierungszeichen von jeweils 3 Ziffern verwenden:
+Exponenten ab 2 werden mit hochgestellten Zeichen im Dezimalformat geschrieben. Exponenten ab 1.000 können zur besseren Lesbarkeit das Makron "¯" - Unicode# U+00AF (175) - als Gruppierungszeichen von jeweils 3 Ziffern verwenden:
 
-| Exponent (dezimal) | Notation | Unicode# |
-|---------------------:|--------------:|---|
-| 1 | _&lt;kein&gt;_ | ./. |
-| 2 | ² | U+00B2 (178) |
-| 3 | ³ | U+00B3 (179) |
-| 4 | ⁴ | U+2074 (8308) |
-| 5 | ⁵ | U+2075 (8309) |
-| 6 | ⁶ | U+2076 (8310) |
-| 7 | ⁷ | U+2077 (8311) |
-| 8 | ⁸ | U+2078 (8312) |
-| 9 | ⁹ | U+2079 (8313) |
-| 10 | ¹⁰ | U+00B9 (185) U+2070 (8304) |
-| 11 | ¹¹ | U+00B9 (185) U+00B9 (185) |
+| Exponent (dezimal)   | Notation       | Unicode#                                                            |
+|---------------------:|---------------:|---------------------------------------------------------------------|
+| 1                    | _&lt;kein&gt;_ | ./.                                                                 |
+| 2                    | ²              | U+00B2 (178)                                                        |
+| 3                    | ³              | U+00B3 (179)                                                        |
+| 4                    | ⁴              | U+2074 (8308)                                                       |
+| 5                    | ⁵              | U+2075 (8309)                                                       |
+| 6                    | ⁶              | U+2076 (8310)                                                       |
+| 7                    | ⁷              | U+2077 (8311)                                                       |
+| 8                    | ⁸              | U+2078 (8312)                                                       |
+| 9                    | ⁹              | U+2079 (8313)                                                       |
+| 10                   | ¹⁰             | U+00B9 (185) U+2070 (8304)                                          |
+| 11                   | ¹¹             | U+00B9 (185) U+00B9 (185)                                           |
 ...
-| 999 | ⁹⁹⁹ | U+2079 (8313) U+2079 (8313) U+2079 (8313) |
-| 1.000 | ¹¯⁰⁰⁰ | U+00B9 (185) U+00AF (175) U+2070 (8304) U+2070 (8304) U+2070 (8304) |
+| 999                  | ⁹⁹⁹            | U+2079 (8313) U+2079 (8313) U+2079 (8313)                           |
+| 1.000                | ¹¯⁰⁰⁰          | U+00B9 (185) U+00AF (175) U+2070 (8304) U+2070 (8304) U+2070 (8304) |
 ...
 
 Die Hochstellung erfolgt allein unter Verwendung von Unicode-Zeichen und darf **nicht** durch HTML-Tags wie etwa ```<sup>532</sup>``` erfolgen, damit ComPriFacNot von HTML unabhängig bleibt.
@@ -318,35 +321,25 @@ Eine erweiterte Komponente besteht entweder
 - einer [Erweiterten Basis](#32--erweiterte-basen) (keine Potenz, also ohne [Exponten](#4--exponenten)) oder
 - einer Potenz, bestehend aus einer [Erweiterten Basis](#32--erweiterte-basen) und einem [Exponenten](#4--exponenten)
 
-Beispiele für erweiterte Komponenten ohne Potenzen:
+Beispiele für erweiterte Komponenten (ohne [Grundkomponenten](#51--grundkomponenten)) ohne Potenzen:
 
-- 2
-- 3
 - 4
-- 5
 - 6
-- 7
-- B
+- 8
 - 9
-- D
-- (#127)
 
-Beispiele für erweiterte Komponenten mit Potenzen:
+Beispiele für erweiterte Komponenten (ohne [Grundkomponenten](#51--grundkomponenten)) mit Potenzen:
 
-- 2²
-- 3²
 - 4²
-- 5²
 - 6³
 - 8²
-- (#127)²
-- (#127)³
+- 9³
 
 ## 6  Zahlen ##
 
 ### 6.1  Natürliche Zahlen ###
 
-Dieses Kapitel beschreibt den Aufbau natürlicher Zahlen (ℕ). Natürliche Zahlen im Sinne von ComPriFacNot sind alle positiven ganze Zahlen zzgl. der 0, also ℕ₀.
+Dieses Kapitel beschreibt den Aufbau [natürlicher Zahlen (ℕ)](https://de.wikipedia.org/wiki/Nat%C3%BCrliche_Zahl). In der Mathematik wird unterschieden zwischen Natürlichen Zahlen mit (ℕ₀) oder ohne der 0 (ℕ₁). Natürlich Zahlen im Kontext von ComPriFacNot sind alle positiven ganze Zahlen zzgl. der 0, also ℕ₀.
 
 Anders als bei [Additionssystemen](https://de.wikipedia.org/wiki/Additionssystem) werden bei ComPriFacNot die [Komponenten](#5--komponenten) der Zahl nicht addiert, sondern multipliziert.
 
@@ -369,7 +362,7 @@ Das Plus-Zeichen für positive Zahlen und der 0 kann entfallen.
 
 ### 6.3  Ganze Zahlen ###
 
-Ganze Zahlen (ℤ) bestehen aus einem optionalen Vorzeichen und einer [ℕ natürlichen Zahl](#61--natürliche-zahlen) und haben folgenden Aufbau:
+[Ganze Zahlen (ℤ)](https://de.wikipedia.org/wiki/Ganze_Zahl) bestehen aus einem optionalen Vorzeichen und einer [ℕ₀ natürlichen Zahl einschl. 0](#61--natürliche-zahlen) und haben folgenden Aufbau:
 
 > [&lt;_Vorzeichen_&gt;]&lt;_Natürliche Zahl_&gt;
 
@@ -377,33 +370,75 @@ Das Vorzeichen für positive Zahlen und der 0 kann entfallen.
 
 ### 6.4  Rationale Zahlen ###
 
-Rationale Zahlen (ℚ) bestehen
+[Rationale Zahlen (ℚ)](https://de.wikipedia.org/wiki/Rationale_Zahl) sind Quotienten aus zwei [ganzen Zahlen](#63--ganze-zahlen), wobei der Divisor (Nenner) nicht 0 sein darf.
 
-- ggf. aus einer ganzen Zahl (gemischter Bruch)
-- einem Bruch, bestehend aus
-  - einem Zähler und
-  - einem Nenner
+Rationale Zahlen werden auch Bruchzahlen genannt.
 
-Zähler und Nenner können ihrerseits
+#### 6.4.1  Scheinbrüche ####
 
-- [natürliche Zahlen](#61--natürliche-zahlen) oder
-- [Rationale Zahlen](#64--rationale-zahlen)
-
-sein.
-
-#### 6.4.1  Mahematische Schreibweise ####
-
-Mathematische Schreibweise einer rationalen Zahl:
+Ist der Betrag des Quotienten eine [ganze Zahl](#63--ganze-zahlen), z. B. wenn der Divisor (Nenner) eine 1 oder -1 ist oder der Betrag des Dividenten (Zählers) ein Vielfaches des Betrages des Divisors (Nenners), handelt es sich um einen Scheinbruch. In diesem Fall kann eine Kürzung des Bruchs zu einer [ganzen Zahl](#63--ganze-zahlen) vorgenommen werden:
 
 ```diff
-               <Zähler>
-[<Ganze Zahl>] ────────
-               <Nenner>
+6
+- = 6 : 2 = 3
+2
 ```
 
-#### 6.4.2  Positive rationale Zahlen ####
+#### 6.4.2  Echte Brüche ####
 
-In ComPriFacNot werden positive rationale Zahlen einschl. 0 wie folgt notiert:
+Ist der Betrag des Quotienten kleiner als 1, d. h. der Betrag des Dividenten (Zählers) kleiner als der Betrag des Divisors (Nenners), so handelt es sich um einen echten Bruch:
+
+```diff
+2
+- = 2 : 3 < 1
+3
+```
+
+#### 6.4.3  Gemischte Brüche ####
+
+Ist der Quotient größer als 1, d. h. der Betrag des Divdents (Zählers) größer als der Betrag des Divisors (Nenners), so kann der Divident (Zähler) in eine Summe aufgespaltet werden, wobei ein Summand ein Vielfaches des Betrags des Divisors (Nenners) entspricht, z. B.
+
+```diff
+7   6 + 1   6   1       1     1
+- = ───── = - + - = 3 + - = 3 -
+2     2     2   2       2     2
+```
+
+Hierbei handelt es sich um einen gemischten Bruch, bestehend aus einer [ganzen Zahl](#63--ganze-zahlen) und einem [echten Bruch](#642--echte-brüche).
+
+#### 6.4.4  Mahematische Schreibweise ####
+
+Mathematische Schreibweise eines [echten Bruchs](#642--echte-brüche):
+
+```diff
+<Zähler>
+────────
+<Nenner>
+```
+
+oder
+
+```diff
+<Zähler> : <Nenner>
+```
+
+Mathematische Schreibweise eines [gemischten Bruchs](#643--gemischte-brüche):
+
+```diff
+             <Zähler>
+<Ganze Zahl> ────────
+             <Nenner>
+```
+
+oder
+
+```diff
+<Ganze Zahl> + <Zähler> : <Nenner>
+```
+
+#### 6.4.5  Positive Bruchzahlen ####
+
+In ComPriFacNot werden positive Bruchzahlen wie folgt notiert:
 
 > [&lt;_Natürliche Zahl_&gt;"+"]&lt;_Zähler_&gt;/&lt;_Nenner_&gt;
 
@@ -424,10 +459,11 @@ Beispiele:
 - 5+(1/2)/753
 - 5+2/(1/753)
 - 5+(1/2)/(1/753)
+- 5+(1+2/3)/(2+1/(3+2/3))
 
-#### 6.4.3  Negative rationale Zahlen ####
+#### 6.4.6  Negative Bruchzahlen ####
 
-In DPFN werden negative rationale Zahlen wie folgt notiert:
+In ComPriFacNot werden negative Bruchzahlen wie folgt notiert:
 
 > "-"["("]&lt;_Natürliche Zahl_&gt;"+"&lt;_Zähler_&gt;/&lt;_Nenner_&gt;[")"]
 
@@ -448,6 +484,7 @@ Beispiele:
 - -(5+(1/2)/753)
 - -(5+2/(1/753))
 - -(5+(1/2)/(1/753))
+- -(5+(1+2/3)/(2+1/(3+2/3)))
 
 ### 6.5  Darstellungsformen ###
 
