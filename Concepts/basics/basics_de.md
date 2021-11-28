@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Version: 1.5, 2021-11-28  
+Version: 1.6, 2021-11-28  
 Seit: 1.0, 2021-11-26
 
 ## 0  Seiteninhalt ##
@@ -396,7 +396,7 @@ Ist der Betrag des Quotienten kleiner als 1, d. h. der Betrag des Dividenden (Z�
 
 #### 6.4.3  Gemischte Brüche ####
 
-Ist der Quotient größer als 1, d. h. der Betrag des Divdents (Zählers) größer als der Betrag des Divisors (Nenners), so kann der Dividend (Zähler) in eine Summe aufgespaltet werden, wobei ein Summand ein Vielfaches des Betrags des Divisors (Nenners) entspricht, z. B.
+Ist der Quotient größer als 1, d. h. der Betrag des Dividenden (Zählers) größer als der Betrag des Divisors (Nenners), so kann der Dividend (Zähler) in eine Summe aufgespaltet werden, wobei ein Summand ein Vielfaches des Betrags des Divisors (Nenners) entspricht, z. B.
 
 ```diff
 7   6 + 1   6   1       1     1
