@@ -1,9 +1,68 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Version: 1.7, 2021-11-28  
+Version: 1.8, 2021-11-28  
 Seit: 1.0, 2021-11-26
 
+<!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
+<!-- Interne Links, sortiert nach Gliederungsnummer -->
+[#TOC]: #0--seiteninhalt
+[#INTRO]: #1--einführung
+[#INTRO_EXAMPLES]: #11--beispiele
+[#INTRO_EXAMPLES_JAVA]: #111--java
+[#INTRO_EXAMPLES_JAVASCRIPT]: #112--javascript
+[#INTRO_EXAMPLES_VISUAL_BASIC]: #113--visualbasic
+[#DIGITS]: #2--ziffern
+[#FIRST_PRIME_NUMBERS]: #21--erste-primzahlen
+[#BASIC_DIGITS]: #22--grundziffern
+[#ALIAS_DIGITS]: #23--aliasziffern
+[#BASES]: #3--basen
+[#BASIC_BASES]: #31--grundbasen
+[#EXTENDED_BASES]: #32--erweiterte-basen
+[#EXPONENTS]: #4--exponenten
+[#DEFAULT_NOTATION]: #41--standardnotation
+[#ALTERNATE_NOTATION]: #42--alternativnotation
+[#ALTERNATE_NOTATION_EXAMPLE]: #421--beispiel
+[#COMPONENTS]: #5--komponenten
+[#BASIC_COMPONENTS]: #51--grundkomponenten
+[#EXTENDED_COMPONENTS]: #52--erweiterte-komponenten
+[#NUMBERS]: #6--zahlen
+[#NATURAL_NUMBERS]: #61--natürliche-zahlen
+[#SIGN]: #62--vorzeichen
+[#INTEGERS]: #63--ganze-zahlen
+[#RATIONAL_NUMBERS]: #64--rationale-zahlen
+[#SHAM_FRACTIONS]: #641--scheinbrüche
+[#PROPER_FRACTIONS]: #642--echte-brüche
+[#MIXED_NUMBERS]: #643--gemischte-brüche
+[#MIXED_NUMBERS_MATHS_NOTATION]: #644--mahematische-schreibweise
+[#POSITIVE_FRACTIONS]: #645--positive-bruchzahlen
+[#NEGATIVE_FRACTIONS]: #646--negative-bruchzahlen
+[#NUMBER_NOTATIONS]: #65--darstellungsformen
+[#BASE_NUMBERS]: #651--grundzahlen
+[#EXTENDED_NUMBERS]: #652--erweiterte-zahlen
+[#NUMBERS_EXAMPLES]: #653--beispiele
+[#NUMBERS_EXAMPLES_INTEGERS]: #6531--natürliche-zahlen-einschl-0
+[#NUMBERS_EXAMPLES_FRACTIONS]: #6532--rationale-zahlen-ohne-natürliche-zahlen
+[#NUMBERS_EXAMPLES_PI]: #6533--kreiszahl-π
+<!-- Externe Links, sortiert nach ID -->
+[BASE62]: https://de.wikipedia.org/wiki/Base62
+[BASE64]: https://de.wikipedia.org/wiki/Base64
+[COMMUTATIVE_PROPERTY]: https://de.wikipedia.org/wiki/Kommutativgesetz
+[DECIMAL_DIGITS]: https://de.wikipedia.org/wiki/Dezimalsystem#Ziffern
+[EBCDIC_500]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500
+[HEXADECIMAL_DIGITS]: https://de.wikipedia.org/wiki/Hexadezimalsystem
+[INTEGER]: https://de.wikipedia.org/wiki/Ganze_Zahl
+[LATIN_DIGITS]: https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift
+[NATURAL_NUMBERS]: https://de.wikipedia.org/wiki/Nat%C3%BCrliche_Zahl
+[PLAIN_TEXT]: https://de.wikipedia.org/wiki/Plain_text
+[PRECEDENCE]: https://de.wikipedia.org/wiki/Operatorrangfolge
+[RATIONAL_NUMBERS]: https://de.wikipedia.org/wiki/Rationale_Zahl
+[SI_PREFIXES]: https://de.wikipedia.org/wiki/Vors%C3%A4tze_f%C3%BCr_Ma%C3%9Feinheiten
+[SIGN_VALUE_NOTATION]: https://de.wikipedia.org/wiki/Additionssystem
+[UNICODE]: https://unicode.org/
+
 ## 0  Seiteninhalt ##
+
+<!-- Following Table of Contents is automatic created via Visual Studio Code -->
 
 - [ComPriFacNot (Compact Prime Factor Notation): Grundlagen](#comprifacnot-compact-prime-factor-notation-grundlagen)
   - [0  Seiteninhalt](#0--seiteninhalt)
@@ -47,15 +106,15 @@ Seit: 1.0, 2021-11-26
 
 ## 1  Einführung ##
 
-ComPriFacNot (Compact Prime Factor Notation) ist ein Ansatz, die Primfaktoren einer [rationalen Zahl](#64--rationale-zahlen) möglichst kompakt darzustellen.
+ComPriFacNot (Compact Prime Factor Notation) ist ein Ansatz, die Primfaktoren einer [rationalen Zahl][#RATIONAL_NUMBERS] möglichst kompakt darzustellen.
 
-Die Darstellung einer [rationalen Zahl](#64--rationale-zahlen) in Primfaktoren ist einerseits zwar "Mathematischer Zucker", erschwert jedoch beim Lesen der Zahl, beim Aussprechen der Zahl und beim Kommunizieren der Zahl an andere Systeme.
+Die Darstellung einer [rationalen Zahl][#RATIONAL_NUMBERS] in Primfaktoren ist einerseits zwar "Mathematischer Zucker", erschwert jedoch beim Lesen der Zahl, beim Aussprechen der Zahl und beim Kommunizieren der Zahl an andere Systeme.
 
 Daher wurde ein Ansatz entwickelt, der die Primfaktoren so darstellt, dass sie noch gut lesbar sind, andererseits aber auch gut an andere Systeme weitergegeben werden können.
 
-Die ComPriFacNot-Zahlen bestehen aus [Komponenten](#5--komponenten), die ihrerseits aus [Basen](#3--basen) bestehen, die wiederum ihrerseits jeweils aus  [Ziffern](#2--ziffern) und ggf. [Exponenten](#4--exponenten) bestehen.
+Die ComPriFacNot-Zahlen bestehen aus [Komponenten][#COMPONENTS], die ihrerseits aus [Basen][#BASES] bestehen, die wiederum ihrerseits jeweils aus  [Ziffern][#DIGITS] und ggf. [Exponenten][#EXPONENTS] bestehen.
 
-Alle Elemente verwenden ausschließlich unformatierte Unicode-Zeichen ([Plain text](https://de.wikipedia.org/wiki/Plain_text)), so dass
+Alle Elemente verwenden ausschließlich unformatierte Unicode-Zeichen ([Plain text][PLAIN_TEXT]), so dass
 
 - die Darstellung ohne HTML-Auszeichnungen möglich und
 - eine Wertzuweisung in einem Computerprogramm zu einem Datenfeld in nur einer einzigen Code-Zeile möglich ist.
@@ -88,23 +147,23 @@ unparsedComPriFacNot = "-((#271)²DB7³5⁴²3²²2³³+2³/3²)"
 
 Es gibt zweit Arten von Ziffern:
 
-- [Grundziffern](#22--grundziffern) und
-- [Aliasziffern](#23--aliasziffern)
+- [Grundziffern][#BASIC_DIGITS] und
+- [Aliasziffern][#ALIAS_DIGITS]
 
 Bei den auf Buchstaben basierenden ComPriFacNot-Ziffern wird sehrwohl zwischen Groß- und Kleinbuchstaben unterschieden, und in einigen Fällen werden auch diakritische Zeichen verwendet (z. B. "Ā"), so dass aus unterschiedlichen Inspirationsquellen eine möglichst große Vereinigungsmenge gebildet werden konnte.
 
 Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
-1. [Dezimalziffern](https://de.wikipedia.org/wiki/Dezimalsystem#Ziffern)
-2. [Hexadezimalziffern](https://de.wikipedia.org/wiki/Hexadezimalsystem)
-3. [SI-Präfixen](https://de.wikipedia.org/wiki/Vors%C3%A4tze_f%C3%BCr_Ma%C3%9Feinheiten):
+1. [Dezimalziffern][DECIMAL_DIGITS]
+2. [Hexadezimalziffern][HEXADECIMAL_DIGITS]
+3. [SI-Präfixen][SI_PREFIXES]:
    1. Binäre (KiBi, MeBi, GiBi, TeBi, PeBi, ExBi, ZeBi und YoBi) mit Großbuchstaben
    2. Dezimale (Kilo, Mega, Giga, Tera, Peta, Exa, Zetta und Yotta) mit Kleinbuchstaben
-4. [Base64](https://de.wikipedia.org/wiki/Base64)
-5. [Base62](https://de.wikipedia.org/wiki/Base62)
-6. [Römischen Ziffern](https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift)
-7. [Unicode](https://unicode.org/)
-8. [EBCDIC 500](https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500)
+4. [Base64][BASE64]
+5. [Base62][BASE62]
+6. [Römischen Ziffern][LATIN_DIGITS]
+7. [Unicode][UNICODE]
+8. [EBCDIC 500][EBCDIC_500]
 
 ### 2.1  Erste Primzahlen ###
 
@@ -114,7 +173,7 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
 ### 2.2  Grundziffern ###
 
-Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 9 Primzahlen](#21--erste-primzahlen) von 2 bis 23 (dezimal).
+Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 9 Primzahlen][#FIRST_PRIME_NUMBERS] von 2 bis 23 (dezimal).
 
 Es werden folgende Grundziffern verwendet:
 
@@ -134,13 +193,13 @@ Es werden folgende Grundziffern verwendet:
 
 ### 2.3  Aliasziffern ###
 
-Aliasziffern sind Abkürzungen von ComPriFacNot-[Grundzahlen](#651--grundzahlen) und können ihrerseits als Ziffern von [Erweiterten Basen](#32--erweiterte-basen) verwendet werden.
+Aliasziffern sind Abkürzungen von ComPriFacNot-[Grundzahlen][#BASE_NUMBERS] und können ihrerseits als Ziffern von [Erweiterten Basen][#EXTENDED_BASES] verwendet werden.
 
-Die Zuordnung von [Aliasziffern](#23--aliasziffern) zu [Grundzahlen](#651--grundzahlen) ist ein-eindeutig, d. h. es gibt keine zwei oder mehr verschiedene Aliasziffern zu derselben [Grundzahl](#651--grundzahlen).
+Die Zuordnung von [Aliasziffern][#ALIAS_DIGITS] zu [Grundzahlen][#BASE_NUMBERS] ist ein-eindeutig, d. h. es gibt keine zwei oder mehr verschiedene Aliasziffern zu derselben [Grundzahl][#BASE_NUMBERS].
 
-Es ist aber möglich, daß ein- und dieselbe [Grundzahl](#651--grundzahlen), die keiner [Aliasziffer](#23--aliasziffern) zugeordnet ist, in verschiedenen [Erweiterten Zahlen](#652--erweiterte-zahlen) mit unterschiedlichen Kombinationen aus [Aliasziffern](#23--aliasziffern) und [Grund-](#22--grundziffern) oder [Aliasziffern](#23--aliasziffern) dargestellt werden kann: Die Dezimalzahl 20 hat die ComPriFacNot-[Grundzahl](#651--grundzahlen) 52², und sowohl für 52 -&gt; A als auch für 2² -&gt; 4 gibt es jeweils eine [Aliasziffer](#23--aliasziffern), so dass es zwei [Erweiterte Zahlen](#652--erweiterte-zahlen) gibt, nämlich A2 und 54.
+Es ist aber möglich, daß ein- und dieselbe [Grundzahl][#BASE_NUMBERS], die keiner [Aliasziffer][#ALIAS_DIGITS] zugeordnet ist, in verschiedenen [Erweiterten Zahlen][#EXTENDED_NUMBERS] mit unterschiedlichen Kombinationen aus [Aliasziffern][#ALIAS_DIGITS] und [Grund-][#BASIC_DIGITS] oder [Aliasziffern][#ALIAS_DIGITS] dargestellt werden kann: Die Dezimalzahl 20 hat die ComPriFacNot-[Grundzahl][#BASE_NUMBERS] 52², und sowohl für 52 -&gt; A als auch für 2² -&gt; 4 gibt es jeweils eine [Aliasziffer][#ALIAS_DIGITS], so dass es zwei [Erweiterte Zahlen][#EXTENDED_NUMBERS] gibt, nämlich A2 und 54.
 
-Es wird empfohlen, beim Packen von [Grundzahlen](#651--grundzahlen) zu [Erweiterten Zahlen](#652--erweiterte-zahlen) die Liste der Aliase in absteigender Reihenfolge - sortiert nach dem Dezimalwert - abzuarbeiten, so daß immer dieselbe [Erweiterte Zahl](#652--erweiterte-zahlen) bei dem Packprozess herauskommt, und es nicht dem Zufall überlassen bleibt, ob - um bei dem obigen Beispiel zu bleiben - die ComPriFacNot-[Grundzahl](#651--grundzahlen) 52² zur [Erweiterten Zahl](#652--erweiterte-zahlen) A2 oder in 54 gepackt wird.
+Es wird empfohlen, beim Packen von [Grundzahlen][#BASE_NUMBERS] zu [Erweiterten Zahlen][#EXTENDED_NUMBERS] die Liste der Aliase in absteigender Reihenfolge - sortiert nach dem Dezimalwert - abzuarbeiten, so daß immer dieselbe [Erweiterte Zahl][#EXTENDED_NUMBERS] bei dem Packprozess herauskommt, und es nicht dem Zufall überlassen bleibt, ob - um bei dem obigen Beispiel zu bleiben - die ComPriFacNot-[Grundzahl][#BASE_NUMBERS] 52² zur [Erweiterten Zahl][#EXTENDED_NUMBERS] A2 oder in 54 gepackt wird.
 
 Aliasziffern, sortiert nach
 
@@ -148,7 +207,7 @@ Aliasziffern, sortiert nach
 2. Lateinische Buchstaben (zuerst lexikalisch, dann nach Unicode, d. h. zuerst Großbuchstaben ohne diakritische Zeichen, dann Kleinbuchstaben ohne diakritische Zeichen, dann mit diakritischen Zeichen)
 3. Sonderzeichen nach Unicode#
 
-| Com­Pri­Fac­Not-Aliasziffer | Uni­code#      | Ursprung                                    | Zugrunde­liegende Com­Pri­Fac­Not-[Grundzahl](#651--grundzahlen) | Entsprechung im Dezimal­system | Entsprechung im Hexadezimalsystem |
+| Com­Pri­Fac­Not-Aliasziffer | Uni­code#      | Ursprung                                    | Zugrunde­liegende Com­Pri­Fac­Not-[Grundzahl][#BASE_NUMBERS] | Entsprechung im Dezimal­system | Entsprechung im Hexadezimalsystem |
 |:------------------------:|---------------|---------------------------------------------|----------------------------------:|-----------------------------------------:|---------------------------------------------:|
 | 4                        | U+0034 (52)   | Ziffer 4 im Dezimalsystem                   | 2²     | 4      | 4                          |
 | 6                        | U+0036 (54)   | Ziffer 6 im Dezimalsystem                   | 32     | 6      | 6                          |
@@ -192,8 +251,8 @@ Aliasziffern, sortiert nach
 
 Es gibt zwei Arten von Basen:
 
-- [Grundbasen](#31--grundbasen) und
-- [Erweiterte Basen](#32--erweiterte-basen)
+- [Grundbasen][#BASIC_BASES] und
+- [Erweiterte Basen][#EXTENDED_BASES]
 
 ### 3.1  Grundbasen ###
 
@@ -201,7 +260,7 @@ Eine Grundbasis ist ausschließlich eine Primzahl.
 
 Sie ist entweder
 
-- eine [ComPriFacNot-Grundziffer](#22--grundziffern) oder
+- eine [ComPriFacNot-Grundziffer][#BASIC_DIGITS] oder
 - eine Primzahl, die in einem anderen Zahlensystem als ComPriFacNot dargestellt wird
 
 Die Notation von Nicht-ComPriFacNot-Grundziffern erfolgt in runden Klammern wie folgt:
@@ -229,8 +288,8 @@ Hexadezimalzahlen werden in Großbuchstaben notiert.
 
 Eine erweiterte Basis kann entweder
 
-- eine [Grundbasis](#31--grundbasen) oder
-- eine [ComPriFacNot-Aliasziffer](#23--aliasziffern)
+- eine [Grundbasis][#BASIC_BASES] oder
+- eine [ComPriFacNot-Aliasziffer][#ALIAS_DIGITS]
 
 sein.
 
@@ -274,25 +333,25 @@ ist identisch mit
 
 > ⁶⁰
 
-Im Kontext einer [Grundkomponente](#51--grundkomponenten) muss die [ComPriFacNot-Zahl](#6--zahlen) eine [Grundzahl](#651--grundzahlen) sein; im Kontext einer [Erweiterten Komponente](#52--erweiterte-komponenten) kann sie auch eine [Erweiterte Zahl](#652--erweiterte-zahlen) sein.
+Im Kontext einer [Grundkomponente][#BASIC_COMPONENTS] muss die [ComPriFacNot-Zahl][#NUMBERS] eine [Grundzahl][#BASE_NUMBERS] sein; im Kontext einer [Erweiterten Komponente][#EXTENDED_COMPONENTS] kann sie auch eine [Erweiterte Zahl][#EXTENDED_NUMBERS] sein.
 
-Da die [Standardnotation](#41--standardnotation) (mit hochgestellten Dezimalzeichen) deutlich kompakter ist, und das C in ComPriFacNot ja das Ziel einer möglichst kompakten Notation beschreibt, wird sie als Ausgabeformat empfohlen; die [Alternativnotation](#42--alternativnotation) (mit dem Karet-Zeichen "^" und der eingeklammerten ComPriFacNot-Zahl) sollte allenfalls als Eingabeformat verwendet werden, z. B. in einem Eingabedialogfeld.
+Da die [Standardnotation][#DEFAULT_NOTATION] (mit hochgestellten Dezimalzeichen) deutlich kompakter ist, und das C in ComPriFacNot ja das Ziel einer möglichst kompakten Notation beschreibt, wird sie als Ausgabeformat empfohlen; die [Alternativnotation][#ALTERNATE_NOTATION] (mit dem Karet-Zeichen "^" und der eingeklammerten ComPriFacNot-Zahl) sollte allenfalls als Eingabeformat verwendet werden, z. B. in einem Eingabedialogfeld.
 
 ## 5  Komponenten ##
 
 Es gibt zwei Komponentenarten:
 
-- [Grundkomponenten](#51--grundkomponenten) und
-- [Erweiterte Komponenten](#52--erweiterte-komponenten)
+- [Grundkomponenten][#BASIC_COMPONENTS] und
+- [Erweiterte Komponenten][#EXTENDED_COMPONENTS]
 
 ### 5.1  Grundkomponenten ###
 
 Eine Grundkomponente besteht entweder
 
-- nur aus einer [Grundbasis](#31--grundbasen) (keine Potenz, also ohne [Exponent](#4--exponenten)) oder
-- aus einer Potenz, bestehend aus einer [Grundbasis](#31--grundbasen) und einem [Exponenten](#4--exponenten)
+- nur aus einer [Grundbasis][#BASIC_BASES] (keine Potenz, also ohne [Exponent][#EXPONENTS]) oder
+- aus einer Potenz, bestehend aus einer [Grundbasis][#BASIC_BASES] und einem [Exponenten][#EXPONENTS]
 
-Bei Potenzen erfolgt zwischen der [Grundbasis](#31--grundbasen) und dem [Expontenten](#4--exponenten) kein Leerzeichen.
+Bei Potenzen erfolgt zwischen der [Grundbasis][#BASIC_BASES] und dem [Expontenten][#EXPONENTS] kein Leerzeichen.
 
 Beispiele für Grundkomponenten ohne Potenzen:
 
@@ -317,18 +376,18 @@ Beispiele für Grundkomponenten mit Potenzen:
 
 Eine erweiterte Komponente besteht entweder
 
-- eine [Grundkomponente](#51--grundkomponenten) oder
-- einer [Erweiterten Basis](#32--erweiterte-basen) (keine Potenz, also ohne [Exponten](#4--exponenten)) oder
-- einer Potenz, bestehend aus einer [Erweiterten Basis](#32--erweiterte-basen) und einem [Exponenten](#4--exponenten)
+- eine [Grundkomponente][#BASIC_COMPONENTS] oder
+- einer [Erweiterten Basis][#EXTENDED_BASES] (keine Potenz, also ohne [Exponten][#EXPONENTS]) oder
+- einer Potenz, bestehend aus einer [Erweiterten Basis][#EXTENDED_BASES] und einem [Exponenten][#EXPONENTS]
 
-Beispiele für erweiterte Komponenten (ohne [Grundkomponenten](#51--grundkomponenten)) ohne Potenzen:
+Beispiele für erweiterte Komponenten (ohne [Grundkomponenten][#BASIC_COMPONENTS]) ohne Potenzen:
 
 - 4
 - 6
 - 8
 - 9
 
-Beispiele für erweiterte Komponenten (ohne [Grundkomponenten](#51--grundkomponenten)) mit Potenzen:
+Beispiele für erweiterte Komponenten (ohne [Grundkomponenten][#BASIC_COMPONENTS]) mit Potenzen:
 
 - 4²
 - 6³
@@ -339,17 +398,17 @@ Beispiele für erweiterte Komponenten (ohne [Grundkomponenten](#51--grundkompone
 
 ### 6.1  Natürliche Zahlen ###
 
-Dieses Kapitel beschreibt den Aufbau [natürlicher Zahlen (ℕ)](https://de.wikipedia.org/wiki/Nat%C3%BCrliche_Zahl). In der Mathematik wird unterschieden zwischen Natürlichen Zahlen mit (ℕ₀) oder ohne der 0 (ℕ₁). Natürlich Zahlen im Kontext von ComPriFacNot sind alle positiven ganze Zahlen zzgl. der 0, also ℕ₀.
+Dieses Kapitel beschreibt den Aufbau [natürlicher Zahlen (ℕ)][NATURAL_NUMBERS]. In der Mathematik wird unterschieden zwischen Natürlichen Zahlen mit (ℕ₀) oder ohne der 0 (ℕ₁). Natürlich Zahlen im Kontext von ComPriFacNot sind alle positiven ganze Zahlen zzgl. der 0, also ℕ₀.
 
-Anders als bei [Additionssystemen](https://de.wikipedia.org/wiki/Additionssystem) werden bei ComPriFacNot die [Komponenten](#5--komponenten) der Zahl nicht addiert, sondern multipliziert.
+Anders als bei [Additionssystemen][SIGN_VALUE_NOTATION] werden bei ComPriFacNot die [Komponenten][#COMPONENTS] der Zahl nicht addiert, sondern multipliziert.
 
 Eine natürliche Zahl hat folgenden Aufbau:
 
 > &lt;_Komponente #1_&gt;[&lt;_Komponente #2_&gt;[&lt;_Komponente #3_&gt;[...&lt;_Komponente #n_&gt;]]]
 
-Zwischen den einzelnen [Komponenten](#5--komponenten) wird kein Leerzeichen verwendet.
+Zwischen den einzelnen [Komponenten][#COMPONENTS] wird kein Leerzeichen verwendet.
 
-Da die einzelnen [Komponenten](#5--komponenten) multipliziert werden, spielt die Reihenfolge der [Komponenten](#5--komponenten) mathematisch betrachtet zwar keine Rolle ([Kommutativgesetz](https://de.wikipedia.org/wiki/Kommutativgesetz)), im Sinne der Einheitlichkeit bei der Darstellung wird jedoch empfohlen, die Komponenten in absteigender Reihenfolge ihrer Ziffernwerte anzuordnen, unabhängig davon, ob es sich dabei um [Grund-](#22--grundziffern) oder [Aliasziffern](#23--aliasziffern) handelt, und ob und ggf. welchen Exponenten eine Ziffer hat, d. h. z. B. zuerst die 5er, danach die 4er, dann die 3er und zuletzt die 2er-[Komponente](#5--komponenten).
+Da die einzelnen [Komponenten][#COMPONENTS] multipliziert werden, spielt die Reihenfolge der [Komponenten][#COMPONENTS] mathematisch betrachtet zwar keine Rolle ([Kommutativgesetz][COMMUTATIVE_PROPERTY]), im Sinne der Einheitlichkeit bei der Darstellung wird jedoch empfohlen, die Komponenten in absteigender Reihenfolge ihrer Ziffernwerte anzuordnen, unabhängig davon, ob es sich dabei um [Grund-][#BASIC_DIGITS] oder [Aliasziffern][#ALIAS_DIGITS] handelt, und ob und ggf. welchen Exponenten eine Ziffer hat, d. h. z. B. zuerst die 5er, danach die 4er, dann die 3er und zuletzt die 2er-[Komponente][#COMPONENTS].
 
 ### 6.2  Vorzeichen ###
 
@@ -362,7 +421,7 @@ Das Plus-Zeichen für positive Zahlen und der 0 kann entfallen.
 
 ### 6.3  Ganze Zahlen ###
 
-[Ganze Zahlen (ℤ)](https://de.wikipedia.org/wiki/Ganze_Zahl) bestehen aus einem optionalen Vorzeichen und einer [ℕ₀ natürlichen Zahl einschl. 0](#61--natürliche-zahlen) und haben folgenden Aufbau:
+[Ganze Zahlen (ℤ)][INTEGER] bestehen aus einem optionalen Vorzeichen und einer [ℕ₀ natürlichen Zahl einschl. 0][#NATURAL_NUMBERS] und haben folgenden Aufbau:
 
 > [&lt;_Vorzeichen_&gt;]&lt;_Natürliche Zahl_&gt;
 
@@ -370,13 +429,13 @@ Das Vorzeichen für positive Zahlen und der 0 kann entfallen.
 
 ### 6.4  Rationale Zahlen ###
 
-[Rationale Zahlen (ℚ)](https://de.wikipedia.org/wiki/Rationale_Zahl) sind Quotienten aus zwei [ganzen Zahlen](#63--ganze-zahlen), wobei der Divisor (Nenner) nicht 0 sein darf.
+[Rationale Zahlen (ℚ)][RATIONAL_NUMBERS] sind Quotienten aus zwei [ganzen Zahlen][#INTEGERS], wobei der Divisor (Nenner) nicht 0 sein darf.
 
 Rationale Zahlen werden auch Bruchzahlen genannt.
 
 #### 6.4.1  Scheinbrüche ####
 
-Ist der Betrag des Quotienten eine [ganze Zahl](#63--ganze-zahlen), z. B. wenn der Divisor (Nenner) eine 1 oder -1 ist oder der Betrag des Dividenden (Zählers) ein Vielfaches des Betrages des Divisors (Nenners), handelt es sich um einen Scheinbruch. In diesem Fall kann eine Kürzung des Bruchs zu einer [ganzen Zahl](#63--ganze-zahlen) vorgenommen werden:
+Ist der Betrag des Quotienten eine [ganze Zahl][#INTEGERS], z. B. wenn der Divisor (Nenner) eine 1 oder -1 ist oder der Betrag des Dividenden (Zählers) ein Vielfaches des Betrages des Divisors (Nenners), handelt es sich um einen Scheinbruch. In diesem Fall kann eine Kürzung des Bruchs zu einer [ganzen Zahl][#INTEGERS] vorgenommen werden:
 
 ```diff
 6
@@ -404,11 +463,11 @@ Ist der Quotient größer als 1, d. h. der Betrag des Dividenden (Zählers) grö
 2     2     2   2       2     2
 ```
 
-Hierbei handelt es sich um einen gemischten Bruch, bestehend aus einer [ganzen Zahl](#63--ganze-zahlen) und einem [echten Bruch](#642--echte-brüche).
+Hierbei handelt es sich um einen gemischten Bruch, bestehend aus einer [ganzen Zahl][#INTEGERS] und einem [echten Bruch][#PROPER_FRACTIONS].
 
 #### 6.4.4  Mahematische Schreibweise ####
 
-Mathematische Schreibweise eines [echten Bruchs](#642--echte-brüche):
+Mathematische Schreibweise eines [echten Bruchs][#PROPER_FRACTIONS]:
 
 ```diff
 <Zähler>
@@ -422,7 +481,7 @@ oder
 <Zähler> : <Nenner>
 ```
 
-Mathematische Schreibweise eines [gemischten Bruchs](#643--gemischte-brüche):
+Mathematische Schreibweise eines [gemischten Bruchs][#MIXED_NUMBERS]:
 
 ```diff
              <Zähler>
@@ -442,12 +501,12 @@ In ComPriFacNot werden positive Bruchzahlen wie folgt notiert:
 
 > [&lt;_Natürliche Zahl_&gt;"+"]&lt;_Zähler_&gt;/&lt;_Nenner_&gt;
 
-Die [Natürliche Zahl](#61--natürliche-zahlen) vor dem Bruch kann samt Pluszeichen entfallen, falls es sich um eine 0 handelt.
+Die [Natürliche Zahl][#NATURAL_NUMBERS] vor dem Bruch kann samt Pluszeichen entfallen, falls es sich um eine 0 handelt.
 
 Für &lt;_Zähler_&gt; und &lt;_Nenner_&gt; gilt:
 
-- falls sie [Natürliche Zahlen](#61--natürliche-zahlen) sind, brauchen sie nicht eingeklammert zu werden; die implizite Multiplikation der unmittelbar aufeinanderfolgenden [Komponenten](#5--komponenten) hat bei ComPriFacNot eine höhere [Präzedenz](https://de.wikipedia.org/wiki/Operatorrangfolge) als die durch das Divisionszeichen "/" signalisierte explizite Division
-- falls sie [Rationale Zahlen](#64--rationale-zahlen), aber keine [Natürlichen Zahlen](#61--natürliche-zahlen) sind, d. h. einen Bruch enthalten, müssen sie allerdings eingeklammert werden
+- falls sie [Natürliche Zahlen][#NATURAL_NUMBERS] sind, brauchen sie nicht eingeklammert zu werden; die implizite Multiplikation der unmittelbar aufeinanderfolgenden [Komponenten][#COMPONENTS] hat bei ComPriFacNot eine höhere [Präzedenz][PRECEDENCE] als die durch das Divisionszeichen "/" signalisierte explizite Division
+- falls sie [Rationale Zahlen][#RATIONAL_NUMBERS], aber keine [Natürlichen Zahlen][#NATURAL_NUMBERS] sind, d. h. einen Bruch enthalten, müssen sie allerdings eingeklammert werden
 
 Es werden keine Leerzeichen vor oder nach dem Pluszeichen ("+"), dem Divisionszeichen "/" oder etwaigen Klammern verwendet.
 
@@ -467,12 +526,12 @@ In ComPriFacNot werden negative Bruchzahlen wie folgt notiert:
 
 > "-"["("]&lt;_Natürliche Zahl_&gt;"+"&lt;_Zähler_&gt;/&lt;_Nenner_&gt;[")"]
 
-Die Klammer hinter dem einleitenden Minuszeichen und die abschließende Klammer kann entfallen, wenn die [Natürliche Zahl](#61--natürliche-zahlen) eine 0 ist; in diesem Fall entfällt auch die Angabe der [Natürlichen Zahl](#61--natürliche-zahlen) selbst und des Pluszeichens vor dem Bruch.
+Die Klammer hinter dem einleitenden Minuszeichen und die abschließende Klammer kann entfallen, wenn die [Natürliche Zahl][#NATURAL_NUMBERS] eine 0 ist; in diesem Fall entfällt auch die Angabe der [Natürlichen Zahl][#NATURAL_NUMBERS] selbst und des Pluszeichens vor dem Bruch.
 
 Für &lt;_Zähler_&gt; und &lt;_Nenner_&gt; gilt:
 
-- falls sie [Natürliche Zahlen](#61--natürliche-zahlen) sind, brauchen sie nicht eingeklammert zu werden; die implizite Multiplikation der unmittelbar aufeinanderfolgenden [Komponenten](#5--komponenten) hat bei ComPriFacNot eine höhere [Präzedenz](https://de.wikipedia.org/wiki/Operatorrangfolge) als die durch das Divisionszeichen "/" signalisierte explizite Division
-- falls sie [Rationale Zahlen](#64--rationale-zahlen), aber keine [Natürlichen Zahlen](#61--natürliche-zahlen) sind, d. h. einen Bruch enthalten, müssen sie allerdings eingeklammert werden
+- falls sie [Natürliche Zahlen][#NATURAL_NUMBERS] sind, brauchen sie nicht eingeklammert zu werden; die implizite Multiplikation der unmittelbar aufeinanderfolgenden [Komponenten][#COMPONENTS] hat bei ComPriFacNot eine höhere [Präzedenz][PRECEDENCE] als die durch das Divisionszeichen "/" signalisierte explizite Division
+- falls sie [Rationale Zahlen][#RATIONAL_NUMBERS], aber keine [Natürlichen Zahlen][#NATURAL_NUMBERS] sind, d. h. einen Bruch enthalten, müssen sie allerdings eingeklammert werden
 
 Es werden keine Leerzeichen vor oder nach dem Minuszeichen ("-"), dem Pluszeichen ("+") oder dem Divisionszeichen "/" verwendet.
 
@@ -488,20 +547,20 @@ Beispiele:
 
 ### 6.5  Darstellungsformen ###
 
-Für alle Zahlenarten ([Natürliche Zahlen](#61--natürliche-zahlen), [Ganze Zahlen](#63--ganze-zahlen) und [Rationale Zahlen](#64--rationale-zahlen))  gibt es jeweils zwei Darstellungsformen der [Zahlen](#6--zahlen):
+Für alle Zahlenarten ([Natürliche Zahlen][#NATURAL_NUMBERS], [Ganze Zahlen][#INTEGERS] und [Rationale Zahlen][#RATIONAL_NUMBERS])  gibt es jeweils zwei Darstellungsformen der [Zahlen][#NUMBERS]:
 
-- [Grundzahlen](#651--grundzahlen) und
-- [Erweiterte Zahlen](#652--erweiterte-zahlen)
+- [Grundzahlen][#BASE_NUMBERS] und
+- [Erweiterte Zahlen][#EXTENDED_NUMBERS]
 
 #### 6.5.1  Grundzahlen ####
 
-Grundzahlen bestehen ausschließlich aus [Grundkomponenten](#51--grundkomponenten), die ihrerseits ausschließlich aus [Grundbasen](#31--grundbasen)  (die wiederum ihrerseits ausschließlich aus [Grundziffern](#22--grundziffern) bestehen) und ggf. [Exponenten](#4--exponenten) bestehen.
+Grundzahlen bestehen ausschließlich aus [Grundkomponenten][#BASIC_COMPONENTS], die ihrerseits ausschließlich aus [Grundbasen][#BASIC_BASES]  (die wiederum ihrerseits ausschließlich aus [Grundziffern][#BASIC_DIGITS] bestehen) und ggf. [Exponenten][#EXPONENTS] bestehen.
 
-Diese Notation ist das empfohlene Format für maschinelle (nicht unbedingt menschenlesbare) Zwecke (z. B. als Übergabeformat für ein anderes Computersystem oder beim Speichern auf einem Datenträger oder in einer Datenbanktabelle). Da bei diesem Format keine [Aliasziffern](#23--aliasziffern) verwendet werden dürfen, entfällt der Schritt des eventuellen Übersetzens von bzw. nach [Aliasziffern](#23--aliasziffern) sowohl beim liefernden als auch empfangenden System.
+Diese Notation ist das empfohlene Format für maschinelle (nicht unbedingt menschenlesbare) Zwecke (z. B. als Übergabeformat für ein anderes Computersystem oder beim Speichern auf einem Datenträger oder in einer Datenbanktabelle). Da bei diesem Format keine [Aliasziffern][#ALIAS_DIGITS] verwendet werden dürfen, entfällt der Schritt des eventuellen Übersetzens von bzw. nach [Aliasziffern][#ALIAS_DIGITS] sowohl beim liefernden als auch empfangenden System.
 
 #### 6.5.2  Erweiterte Zahlen ####
 
-Erweiterte Zahlen bestehen aus [Erweiterten Komponenten](#52--erweiterte-komponenten), die ihrerseits aus [Erweiterten Basen](#32--erweiterte-basen) (die wiederum ihrerseits aus [Grundziffern](#22--grundziffern) oder aber auch [Aliasziffern](#23--aliasziffern) bestehen) sowie ggf. [Exponenten](#4--exponenten) bestehen können.
+Erweiterte Zahlen bestehen aus [Erweiterten Komponenten][#EXTENDED_COMPONENTS], die ihrerseits aus [Erweiterten Basen][#EXTENDED_BASES] (die wiederum ihrerseits aus [Grundziffern][#BASIC_DIGITS] oder aber auch [Aliasziffern][#ALIAS_DIGITS] bestehen) sowie ggf. [Exponenten][#EXPONENTS] bestehen können.
 
 Diese Notation ist das empfohlene Format für menschenlesbare Zwecke (z. B. Anzeigen auf dem Bildschirm oder Verwendung in Texten wie Dokumenten oder Büchern).
 
@@ -509,7 +568,7 @@ Diese Notation ist das empfohlene Format für menschenlesbare Zwecke (z. B. Anze
 
 ##### 6.5.3.1  Natürliche Zahlen einschl. 0 #####
 
-| Dezimalzahl | Hexadezimalzahl | ComPriFacNot-[Grundzahl](#651--grundzahlen) | ComPriFacNot-[Erweiterte Zahl](#652--erweiterte-zahlen) | Bemerkungen |
+| Dezimalzahl | Hexadezimalzahl | ComPriFacNot-[Grundzahl][#BASE_NUMBERS] | ComPriFacNot-[Erweiterte Zahl][#EXTENDED_NUMBERS] | Bemerkungen |
 |------------:|----------------:|-----------------|-----------|---|
 |           0 | `0` | 0 | 0 |
 |           1 | `1` | 1 | 1 |
@@ -566,7 +625,7 @@ Diese Notation ist das empfohlene Format für menschenlesbare Zwecke (z. B. Anze
 
 ##### 6.5.3.2  Rationale Zahlen ohne Natürliche Zahlen #####
 
-| Dezimalzahl | ComPriFacNot-[Grundzahl](#651--grundzahlen) | ComPriFacNot-[Erweiterte Zahl](#652--erweiterte-zahlen) | Bemerkungen |
+| Dezimalzahl | ComPriFacNot-[Grundzahl][#BASE_NUMBERS] | ComPriFacNot-[Erweiterte Zahl][#EXTENDED_NUMBERS] | Bemerkungen |
 |------------:|------------------|-----------|---|
 |         1/2 |  1/2 | 1/2 |
 |       3 1/2 |  3+1/2 | 3+1/2 |
@@ -578,7 +637,7 @@ Diese Notation ist das empfohlene Format für menschenlesbare Zwecke (z. B. Anze
 
 > __ALLE ANGABEN OHNE GEWÄHR!!!__
 
-| Dezimalzahl | ComPriFacNot-[Grundzahl](#651--grundzahlen) | ComPriFacNot-[Erweiterte Zahl](#652--erweiterte-zahlen) | Bemerkungen |
+| Dezimalzahl | ComPriFacNot-[Grundzahl][#BASE_NUMBERS] | ComPriFacNot-[Erweiterte Zahl][#EXTENDED_NUMBERS] | Bemerkungen |
 |------------:|-----------------|-----------|---|
 |           3 | 3 | 3 | Kreiszahl π ohne Nachkommastelle |
 |         3,1 | 3+1/52 | 3+1/A | Kreiszahl π mit 1 Nachkommastelle |
