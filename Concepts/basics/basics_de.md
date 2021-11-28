@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Version: 1.3, 2021-11-28  
+Version: 1.4, 2021-11-28  
 Seit: 1.0, 2021-11-26
 
 ## 0  Seiteninhalt ##
@@ -380,7 +380,7 @@ Ist der Betrag des Quotienten eine [ganze Zahl](#63--ganze-zahlen), z. B. wenn d
 
 ```diff
 6
-- = 6 : 2 = 3
+─ = 6 : 2 = 3
 2
 ```
 
@@ -390,7 +390,7 @@ Ist der Betrag des Quotienten kleiner als 1, d. h. der Betrag des Dividenten (Z�
 
 ```diff
 2
-- = 2 : 3 < 1
+─ = 2 : 3 < 1
 3
 ```
 
@@ -400,7 +400,7 @@ Ist der Quotient größer als 1, d. h. der Betrag des Divdents (Zählers) größ
 
 ```diff
 7   6 + 1   6   1       1     1
-- = ───── = - + - = 3 + - = 3 -
+─ = ───── = - + - = 3 + - = 3 -
 2     2     2   2       2     2
 ```
 
