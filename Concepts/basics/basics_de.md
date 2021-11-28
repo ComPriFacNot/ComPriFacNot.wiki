@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Version: 1.6, 2021-11-28  
+Version: 1.7, 2021-11-28  
 Seit: 1.0, 2021-11-26
 
 ## 0  Seiteninhalt ##
@@ -467,7 +467,7 @@ In ComPriFacNot werden negative Bruchzahlen wie folgt notiert:
 
 > "-"["("]&lt;_Natürliche Zahl_&gt;"+"&lt;_Zähler_&gt;/&lt;_Nenner_&gt;[")"]
 
-Die Klammer hinter dem einleitenden Minuszeichen und die abschließende Klammer kann entfallen, wenn die [Natürliche Zahl](#61--natürliche-zahlen) eine 0 ist; in diesem Fall entfällt auch die Angabe der [Natürlichen Zahl](#61--natürliche-zahlen) selbst.
+Die Klammer hinter dem einleitenden Minuszeichen und die abschließende Klammer kann entfallen, wenn die [Natürliche Zahl](#61--natürliche-zahlen) eine 0 ist; in diesem Fall entfällt auch die Angabe der [Natürlichen Zahl](#61--natürliche-zahlen) selbst und des Pluszeichens vor dem Bruch.
 
 Für &lt;_Zähler_&gt; und &lt;_Nenner_&gt; gilt:
 
