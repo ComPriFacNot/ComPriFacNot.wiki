@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Version: 1.4, 2021-11-28  
+Version: 1.5, 2021-11-28  
 Seit: 1.0, 2021-11-26
 
 ## 0  Seiteninhalt ##
@@ -376,7 +376,7 @@ Rationale Zahlen werden auch Bruchzahlen genannt.
 
 #### 6.4.1  Scheinbrüche ####
 
-Ist der Betrag des Quotienten eine [ganze Zahl](#63--ganze-zahlen), z. B. wenn der Divisor (Nenner) eine 1 oder -1 ist oder der Betrag des Dividenten (Zählers) ein Vielfaches des Betrages des Divisors (Nenners), handelt es sich um einen Scheinbruch. In diesem Fall kann eine Kürzung des Bruchs zu einer [ganzen Zahl](#63--ganze-zahlen) vorgenommen werden:
+Ist der Betrag des Quotienten eine [ganze Zahl](#63--ganze-zahlen), z. B. wenn der Divisor (Nenner) eine 1 oder -1 ist oder der Betrag des Dividenden (Zählers) ein Vielfaches des Betrages des Divisors (Nenners), handelt es sich um einen Scheinbruch. In diesem Fall kann eine Kürzung des Bruchs zu einer [ganzen Zahl](#63--ganze-zahlen) vorgenommen werden:
 
 ```diff
 6
@@ -386,7 +386,7 @@ Ist der Betrag des Quotienten eine [ganze Zahl](#63--ganze-zahlen), z. B. wenn d
 
 #### 6.4.2  Echte Brüche ####
 
-Ist der Betrag des Quotienten kleiner als 1, d. h. der Betrag des Dividenten (Zählers) kleiner als der Betrag des Divisors (Nenners), so handelt es sich um einen echten Bruch:
+Ist der Betrag des Quotienten kleiner als 1, d. h. der Betrag des Dividenden (Zählers) kleiner als der Betrag des Divisors (Nenners), so handelt es sich um einen echten Bruch:
 
 ```diff
 2
@@ -396,7 +396,7 @@ Ist der Betrag des Quotienten kleiner als 1, d. h. der Betrag des Dividenten (Z�
 
 #### 6.4.3  Gemischte Brüche ####
 
-Ist der Quotient größer als 1, d. h. der Betrag des Divdents (Zählers) größer als der Betrag des Divisors (Nenners), so kann der Divident (Zähler) in eine Summe aufgespaltet werden, wobei ein Summand ein Vielfaches des Betrags des Divisors (Nenners) entspricht, z. B.
+Ist der Quotient größer als 1, d. h. der Betrag des Divdents (Zählers) größer als der Betrag des Divisors (Nenners), so kann der Dividend (Zähler) in eine Summe aufgespaltet werden, wobei ein Summand ein Vielfaches des Betrags des Divisors (Nenners) entspricht, z. B.
 
 ```diff
 7   6 + 1   6   1       1     1
