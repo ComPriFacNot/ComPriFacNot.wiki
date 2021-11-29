@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 2.1, 2021-11-29  
+Version: 2.2, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -560,7 +560,7 @@ This notation is recommended for mechanical (not necessarily human-readable) pur
 
 Extended numbers consist of [extended components][#EXTENDED_COMPONENTS], that consist of [extended bases][#EXTENDED_BASES] (that consist of [basic digits][#BASIC_DIGITS] and [alias digits][#ALIAS_DIGITS]) and possibly [exponents][#EXPONENTS].
 
-Diese Notation ist das empfohlene Format für menschenlesbare Zwecke (z. B. Anzeigen auf dem Bildschirm oder Verwendung in Texten wie Dokumenten oder Büchern).
+This notation is recommende for human-readable purposes (e. g. display on the screen or use in texts like documents or books).
 
 #### 6.5.3  Examples ####
 
