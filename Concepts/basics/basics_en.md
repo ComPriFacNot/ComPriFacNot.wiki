@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 1.1, 2021-11-29  
+Version: 1.2, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -197,7 +197,7 @@ Alias digits are shortcuts of ComPriFacNot [basic numbers][#BASIC_NUMBERS] and c
 
 The association of [alias digits][#ALIAS_DIGITS] to [basic numbers][#BASIC_NUMBERS] is biunique, that means there are no two ore more different alias digits to the very same [basic number][#BASIC_NUMBERS].
 
-But it is possible that one and the same [basic number][#BASIC_NUMBERS], that has no association to an [alias digit][#ALIAS_DIGITS], can be substituted by two ore more [extended numbers][#EXTENDED_NUMBERS] with different combinations of [alias digits][#ALIAS_DIGITS] and [basic digits][#BASIC_DIGITS]: The decimal number 20 has the ComPriFacNot [basic number][#BASIC_NUMBERS] 52², and und both for 52 → A and for 2² → 4 there is respectively an [alias digit][#ALIAS_DIGITS], so there are two [extended numbers][#EXTENDED_NUMBERS], namely A2 und 54.
+But it is possible that one and the same [basic number][#BASIC_NUMBERS], that has no association to an [alias digit][#ALIAS_DIGITS], can be substituted by two ore more [extended numbers][#EXTENDED_NUMBERS] with different combinations of [alias digits][#ALIAS_DIGITS] and [basic digits][#BASIC_DIGITS]: The decimal number 20 has the ComPriFacNot [basic number][#BASIC_NUMBERS] 52², and both for 52 → A and for 2² → 4 there is respectively an [alias digit][#ALIAS_DIGITS], so there are two [extended numbers][#EXTENDED_NUMBERS], namely A2 und 54.
 
 It's recommended, on substituting of [basic numbers][#BASIC_NUMBERS] by [extended numbers][#EXTENDED_NUMBERS] to process the aliases list in descending order - sort by the decimal value -, so that every substitution run result in the same [extended number][#EXTENDED_NUMBERS], and it's not left to chance, if - to stick with the example above - the ComPriFacNot [basic number][#BASIC_NUMBERS] 52² is substituted by [extended number][#EXTENDED_NUMBERS] A2 or 54.
 
