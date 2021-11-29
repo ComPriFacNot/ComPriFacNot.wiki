@@ -1,9 +1,9 @@
 # Welcome to the ComPriFacNot Wiki #
 
-Version: 1.1, 2021-11-29  
+Version: 1.2, 2021-11-29  
 Since: 1.0, 2021-11-26
 
-🇩🇪 [Herzlich Willkommen im ComPriFacNot Wiki!](#auf-deutsch)
+🇩🇪 [Herzlich Willkommen im ComPriFacNot Wiki!](#auf-deutsch)  
 🇪🇳 [Welcome to the ComPriFacNot Wiki!](#in-english)
 
 ## Auf Deutsch ##
