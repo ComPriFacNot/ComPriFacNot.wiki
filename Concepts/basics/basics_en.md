@@ -468,8 +468,8 @@ In this case the quotient is a mixed number, consistent of an [integer][#INTEGER
 Mathematische notation of a [proper fraction][#PROPER_FRACTIONS]:
 
 ```diff
-<Numeral>
-────────
+  <Numeral>
+─────────────
 <Denominator>
 ```
 
