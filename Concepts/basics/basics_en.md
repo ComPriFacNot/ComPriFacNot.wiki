@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 1.6, 2021-11-29  
+Version: 1.7, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -398,7 +398,7 @@ Examples for extended components (without [basic components][#BASIC_COMPONENTS])
 
 This chapter describes the notation of [natural numbers (ℕ)][NATURAL_NUMBERS]. The mathematics distinguishes between natural numbers with (ℕ₀) and without 0 (ℕ₁). Natural numbers in context of ComPriFacNot are all non-negative integers, thus all positive integers plus the 0 (ℕ₀).
 
-Unlike [sign value notation][SIGN_VALUE_NOTATION] at ComPriFacNot the [components][#COMPONENTS] of a number are not summated (added), but multiplyed.
+Unlike [sign value notation][SIGN_VALUE_NOTATION] at ComPriFacNot the [components][#COMPONENTS] of a number are not summated (added), but multiplied.
 
 A natural number has following composition:
 
@@ -406,7 +406,7 @@ A natural number has following composition:
 
 Between each of the [components][#COMPONENTS] no space is used.
 
-As the [components][#COMPONENTS] are multiplyed, the order of the [components][#COMPONENTS] does not matter from a mathematically point of view ([commutative property][COMMUTATIVE_PROPERTY]), but in the sense of uniformity in the notation it is recommend to order the components descending by their digit values, regardless of wheather it is a [basic digit][#BASIC_DIGITS] or [alias digit][#ALIAS_DIGITS] and wheather it has an exponent or not, that means e. g. first the [cmponents][#COMPONENTS] based on the digit 5, then on the digit 4, then on 3 and at last on 2.
+As the [components][#COMPONENTS] are multiplied, the order of the [components][#COMPONENTS] does not matter from a mathematically point of view ([commutative property][COMMUTATIVE_PROPERTY]), but in the sense of uniformity in the notation it is recommend to order the components descending by their digit values, regardless of wheather it is a [basic digit][#BASIC_DIGITS] or [alias digit][#ALIAS_DIGITS] and wheather it has an exponent or not, that means e. g. first the [cmponents][#COMPONENTS] based on the digit 5, then on the digit 4, then on 3 and at last on 2.
 
 ### 6.2  Sign ###
 
