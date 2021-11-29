@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 1.3, 2021-11-29  
+Version: 1.4, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -278,7 +278,7 @@ For better readability, groups of three digits for decimal numbers and groups of
 | Decimal       | (#&lt;_Decimal number_&gt;)     | (#1_237) |
 | Hexadecimal   | ($&lt;_Hexadecimal number_&gt;) | ($A_BCD) |
 
-The use of periods or commas as grouping characters for decimal numbers was deliberately avoided, as this can be interpreted differently depending on the I18N locale (e. g. in the USA a comma is common as a grouping character and a period as a decimal separator, in Germany exactly the other way round - that could result in mistakes on cross I18N data exchanges).
+The use of periods or commas as grouping characters for decimal numbers was deliberately avoided, as this can be interpreted differently depending on the I18N locale (e. g. in the USA a comma is common as a grouping character and a period as a decimal separator, in Germany exactly reversed - that could result in mistakes on cross I18N data exchanges).
 
 The use of spaces as the usual grouping characters for hexadecimal numbers was also deliberately avoided, since ComPriFacNot numbers do not contain any spaces strictly.
 
