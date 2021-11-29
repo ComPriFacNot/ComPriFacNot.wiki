@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 1.9, 2021-11-29  
+Version: 2.0, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -421,7 +421,7 @@ The plus sign for positive numbers and 0 can be omitted.
 
 [Integers (ℤ)][INTEGER] consists of an optional sign and a [ℕ₀ natural number including 0][#NATURAL_NUMBERS] and have following composition:
 
-> [&lt;_Sign_&gt;]&lt;_Naturlal Number_&gt;
+> [&lt;_Sign_&gt;]&lt;_Natural Number_&gt;
 
 The sign for positive numbers and the 0 can be omitted.
 
