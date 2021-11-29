@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 1.7, 2021-11-29  
+Version: 1.9, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -317,7 +317,7 @@ Exponents from 2 on are written with superscript characters in decimal format. F
 | 1,000                | ¹¯⁰⁰⁰          | U+00B9 (185) U+00AF (175) U+2070 (8304) U+2070 (8304) U+2070 (8304) |
 ...
 
-The superscription is made using Unicode characters solely and may **not** be made using HTML tags such as ```<sup>532</sup>``` so that ComPriFacNot stays independent of HTML.
+The superscription is made using Unicode characters solely and **must not** be made using HTML tags such as ```<sup>532</sup>``` so that ComPriFacNot stays independent of HTML.
 
 ### 4.2  Alternate notation ###
 
@@ -412,7 +412,7 @@ As the [components][#COMPONENTS] are multiplied, the order of the [components][#
 
 A sign can be:
 
-- "+" (plus sign for positive numbers
+- "+" (plus sign) for positive numbers
 - "-" (minus sign) für negative numbers
 
 The plus sign for positive numbers and 0 can be omitted.
