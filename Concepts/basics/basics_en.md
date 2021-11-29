@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 1.4, 2021-11-29  
+Version: 1.5, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -347,7 +347,7 @@ There are two kinds of components:
 A basic component consists of either
 
 - a [basic base][#BASIC_BASES] solely (no power, thus without [exponent][#EXPONENTS]) or
-- a power, cosisting of a [basic base][#BASIC_BASES] and an [exponent][#EXPONENTS]
+- a power, consisting of a [basic base][#BASIC_BASES] and an [exponent][#EXPONENTS]
 
 At powers there are no spaces between the [basic base][#BASIC_BASES] and the [exponents][#EXPONENTS].
 
