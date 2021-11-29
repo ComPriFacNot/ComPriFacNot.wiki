@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 2.0, 2021-11-29  
+Version: 2.1, 2021-11-29  
 Seit: 1.0, 2021-11-29
 
 <!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
@@ -465,7 +465,7 @@ In this case the quotient is a mixed number, consistent of an [integer][#INTEGER
 
 #### 6.4.4  Mathematical notation ####
 
-Mathematische notation of a [proper fraction][#PROPER_FRACTIONS]:
+Mathematical notation of a [proper fraction][#PROPER_FRACTIONS]:
 
 ```diff
   <Numeral>
