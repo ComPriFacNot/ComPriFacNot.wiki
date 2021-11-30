@@ -1,7 +1,9 @@
 # Welcome to the ComPriFacNot Wiki #
 
-Version: 1.2, 2021-11-29  
+Version: 1.3, 2021-11-30  
 Since: 1.0, 2021-11-26
+
+[GITHUB_PAGES]: https://stefan-leder-net.github.io/ComPriFacNot
 
 🇩🇪 [Herzlich Willkommen im ComPriFacNot Wiki!](#auf-deutsch)  
 🇪🇳 [Welcome to the ComPriFacNot Wiki!](#in-english)
@@ -14,6 +16,10 @@ Since: 1.0, 2021-11-26
   * [Grundlagen](basics_de)
 * [Lizenzbestimmungen (englisch)](LICENSE)
 
+### 🔗 Links ###
+
+* [GitHub-Pages][GITHUB_PAGES]
+
 ## In English ##
 
 ### Content ###
@@ -21,3 +27,7 @@ Since: 1.0, 2021-11-26
 * Concepts
   * [Basics](basics_en)
 * [Lizense](LICENSE)
+
+### 🔗 Links ###
+
+* [GitHub pages][GITHUB_PAGES]
