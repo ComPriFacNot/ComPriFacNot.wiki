@@ -1,12 +1,14 @@
 # Welcome to the ComPriFacNot Wiki #
 
-Version: 1.6, 2021-12-02  
+Version: 1.7, 2021-12-02  
 Since: 1.0, 2021-11-26
 
+<!-- Link IDs BEGIN ... -->
 [GITHUB_PAGES]: https://stefan-leder-net.github.io/ComPriFacNot
+<!-- ... Link IDs END -->
 
-:uk: [Welcome to the ComPriFacNot Wiki!](#in-english)  
-:de: [Herzlich Willkommen im ComPriFacNot Wiki!](#auf-deutsch)  
+:uk: [Welcome to the ComPriFacNot Wiki!](#1--uk-in-english)  
+:de: [Herzlich Willkommen im ComPriFacNot Wiki!](#2--de-auf-deutsch)
 
 ## 0  Table of content ##
 
