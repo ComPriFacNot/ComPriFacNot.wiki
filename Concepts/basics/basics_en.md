@@ -1,7 +1,9 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 2.3, 2021-12-02  
-Seit: 1.0, 2021-11-29
+Language: :uk: English:; [:de: Deutsch](basics_de)
+
+Version: 2.4, 2021-12-02  
+Since: 1.0, 2021-11-29
 
 <!--
 @author see git history
