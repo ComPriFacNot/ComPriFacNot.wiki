@@ -51,6 +51,7 @@ Since: 1.0, 2021-11-29
 [#NUMBERS_EXAMPLES_INTEGERS]: #6531--natural-numbers-including-0
 [#NUMBERS_EXAMPLES_FRACTIONS]: #6532--rational-numbers-without-natural-numbers
 [#NUMBERS_EXAMPLES_PI]: #6533--mathematical-constant-π
+[#NAVIGATION]: #7---navigation
 <!-- External links, ordered by ID -->
 [BASE62]: https://en.wikipedia.org/wiki/Base62
 [BASE64]: https://en.wikipedia.org/wiki/Base64
@@ -112,6 +113,7 @@ Since: 1.0, 2021-11-29
         - [6.5.3.1  Natural numbers including 0](#6531--natural-numbers-including-0)
         - [6.5.3.2  Rational numbers without natural numbers](#6532--rational-numbers-without-natural-numbers)
         - [6.5.3.3  Mathematical constant π](#6533--mathematical-constant-π)
+  - [7  ⎈ Navigation](#7---navigation)
 
 ## 1  Introduction ##
 
@@ -743,3 +745,7 @@ like documents or books).
 | 104,348/33,215 | (#1_373)(#19)2²/(#73)D75 | (#1_373)(#19)4/(#73)D75 | Mathematical constant ππ p₅/q₅ ≈ 3,141592653921... |
 | 4,272,943/1,360,120 | (#4_272_943)/(#919)(#37)52³ | (#4_272_943)/(#919)(#37)85 | Mathematical constant π p₁₀/q₁₀ ≈ 3,141592653589389... |
 | 21,053,343,141/6,701,487,259 | (#14_007_547)(#167)3²/(#14_887)(#4_457)(#101) | (#14_007_547)(#167)9/(#14_887)(#4_457)(#101) | Mathematical constant π p₂₀/q₂₀ ≈ 3,141592653589793238462381... |
+
+## 7  ⎈ Navigation ##
+
+[🔙 Back](Home)

@@ -2,7 +2,7 @@
 
 Language (Sprache): :de: Deutsch; [:uk: English](basics_en)
 
-Version: 2.1, 2021-12-02  
+Version: 2.2, 2021-12-02  
 Seit: 1.0, 2021-11-26  
 
 <!--
@@ -51,6 +51,7 @@ Seit: 1.0, 2021-11-26
 [#NUMBERS_EXAMPLES_INTEGERS]: #6531--natürliche-zahlen-einschl-0
 [#NUMBERS_EXAMPLES_FRACTIONS]: #6532--rationale-zahlen-ohne-natürliche-zahlen
 [#NUMBERS_EXAMPLES_PI]: #6533--kreiszahl-π
+[#NAVIGATION]: #7---navigation
 <!-- Externe Links, sortiert nach ID -->
 [BASE62]: https://de.wikipedia.org/wiki/Base62
 [BASE64]: https://de.wikipedia.org/wiki/Base64
@@ -113,6 +114,7 @@ Visual Studio Code Editor, keine manuellen Eingriffe vornehmen!!! -->
         - [6.5.3.1  Natürliche Zahlen einschl. 0](#6531--natürliche-zahlen-einschl-0)
         - [6.5.3.2  Rationale Zahlen ohne Natürliche Zahlen](#6532--rationale-zahlen-ohne-natürliche-zahlen)
         - [6.5.3.3  Kreiszahl π](#6533--kreiszahl-π)
+  - [7  ⎈ Navigation](#7---navigation)
 <!-- TOC Ende -->
 
 ## 1  Einführung ##
@@ -765,3 +767,7 @@ Bildschirm oder Verwendung in Texten wie Dokumenten oder Büchern).
 | 104.348/33.215 | (#1_373)(#19)2²/(#73)D75 | (#1_373)(#19)4/(#73)D75 | Kreiszahl π p₅/q₅ ≈ 3,141592653921... |
 | 4.272.943/1.360.120 | (#4_272_943)/(#919)(#37)52³ | (#4_272_943)/(#919)(#37)85 | Kreiszahl π p₁₀/q₁₀ ≈ 3,141592653589389... |
 | 21.053.343.141/6.701.487.259 | (#14_007_547)(#167)3²/(#14_887)(#4_457)(#101) | (#14_007_547)(#167)9/(#14_887)(#4_457)(#101) | Kreiszahl π p₂₀/q₂₀ ≈ 3,141592653589793238462381... |
+
+## 7  ⎈ Navigation ##
+
+[🔙 Zurück](Home)
