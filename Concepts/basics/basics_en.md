@@ -1,6 +1,6 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 2.3, 2021-12-02
+Version: 2.3, 2021-12-02  
 Seit: 1.0, 2021-11-29
 
 <!--
