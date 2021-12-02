@@ -69,8 +69,8 @@ Seit: 1.0, 2021-11-26
 
 ## 0  Seiteninhalt ##
 
-<!-- Following Table of Contents is automatic generated and updated via Visual Studio Code, do not
-     edit!!! -->
+<!-- Nachfolgendes Seiteninhaltsverzeichnis wird automatisch generiert und aktualisiert durch den
+Visual Studio Code Editor, keine manuellen Eingriffe vornehmen!!! -->
 
 - [ComPriFacNot (Compact Prime Factor Notation): Grundlagen](#comprifacnot-compact-prime-factor-notation-grundlagen)
   - [0  Seiteninhalt](#0--seiteninhalt)

@@ -1,10 +1,16 @@
 # ComPriFacNot (Compact Prime Factor Notation): Basics #
 
-Version: 2.2, 2021-11-29  
+Version: 2.3, 2021-12-02
 Seit: 1.0, 2021-11-29
 
-<!-- IDs für Links; vereinfacht das Warten dieser Seite in unterschiedlichen Sprachen -->
-<!-- Interne Links, sortiert nach Gliederungsnummer -->
+<!--
+@author see git history
+-->
+
+<!-- Print margin: 100 (exceptions: lines with tables)                                           -->
+
+<!-- IDs for links; eases the maintenance of this page in different languages -->
+<!-- Internal links, sort by structure number -->
 [#TOC]: #0--table-of-contents
 [#INTRO]: #1--introduction
 [#INTRO_EXAMPLES]: #11--examples
@@ -43,7 +49,7 @@ Seit: 1.0, 2021-11-29
 [#NUMBERS_EXAMPLES_INTEGERS]: #6531--natural-numbers-including-0
 [#NUMBERS_EXAMPLES_FRACTIONS]: #6532--rational-numbers-without-natural-numbers
 [#NUMBERS_EXAMPLES_PI]: #6533--mathematical-constant-π
-<!-- Externe Links, sortiert nach ID -->
+<!-- External links, ordered by ID -->
 [BASE62]: https://en.wikipedia.org/wiki/Base62
 [BASE64]: https://en.wikipedia.org/wiki/Base64
 [COMMUTATIVE_PROPERTY]: https://en.wikipedia.org/wiki/Commutative_property
@@ -62,7 +68,8 @@ Seit: 1.0, 2021-11-29
 
 ## 0  Table of Contents ##
 
-<!-- Following Table of Contents is automatic created via Visual Studio Code -->
+<!-- Following Table of Contents is automatic generated and updated via Visual Studio Code, do not
+     edit!!! -->
 
 - [ComPriFacNot (Compact Prime Factor Notation): Basics](#comprifacnot-compact-prime-factor-notation-basics)
   - [0  Table of Contents](#0--table-of-contents)
@@ -106,13 +113,19 @@ Seit: 1.0, 2021-11-29
 
 ## 1  Introduction ##
 
-ComPriFacNot (Compact Prime Factor Notation) is an approach to notate the prime factors of a [rational number][#RATIONAL_NUMBERS] in a most compact way.
+ComPriFacNot (Compact Prime Factor Notation) is an approach to notate the prime factors of a
+[rational number][#RATIONAL_NUMBERS] in a most compact way.
 
-The notation of a [rationalen numbers][#RATIONAL_NUMBERS] in prime factors is "mathematical sugar" on the one hand, but complicates the reading of the number, the spelling and the communiction of the number to different systems on the other hand.
+The notation of a [rationalen numbers][#RATIONAL_NUMBERS] in prime factors is "mathematical sugar"
+on the one hand, but complicates the reading of the number, the spelling and the communiction of the
+number to different systems on the other hand.
 
-So there was developed an approach that notates the prime factors in a good readable but also good system exchangeable way.
+So there was developed an approach that notates the prime factors in a good readable but also good
+system exchangeable way.
 
-The ComPriFacNot numbers consists of [components][#COMPONENTS], that consists on their part of [bases][#BASES], that consists on their part again of [digits][#DIGITS] and if so [exponents][#EXPONENTS].
+The ComPriFacNot numbers consists of [components][#COMPONENTS], that consists on their part of
+[bases][#BASES], that consists on their part again of [digits][#DIGITS] and if so
+[exponents][#EXPONENTS].
 
 All elements use explicitly unformatted Unicode characters ([plain text][PLAIN_TEXT]), so that
 
@@ -150,7 +163,8 @@ There are two kinds of digits:
 - [Basic digits][#BASIC_DIGITS] and
 - [Alias digits][#ALIAS_DIGITS]
 
-The letters based ComPriFacNot digits are case sensitive, and in some cases even diacritical letters are used (eg. "Ā"), so it was possible to build a large union of different sources of inspiration.
+The letters based ComPriFacNot digits are case sensitive, and in some cases even diacritical letters
+are used (eg. "Ā"), so it was possible to build a large union of different sources of inspiration.
 
 The digits are inspired from different systems in following order:
 
@@ -169,42 +183,67 @@ The digits are inspired from different systems in following order:
 
 > __ALL STATEMENTS WITHOUT GUARANTEE!!!__
 
-2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, ...
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101,
+103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199,
+211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, ...
 
 ### 2.2  Basic digits ###
 
-Basic digits are 0 und 1 and explicitly the [first 9 prime numbers][#FIRST_PRIME_NUMBERS] from 2 to 23 (decimal).
+Basic digits are 0 und 1 and explicitly the [first 16 prime numbers][#FIRST_PRIME_NUMBERS] from 2 to
+53 (decimal).
 
 Following basic digits are used:
 
-| Prime number index | ComPriFacNot basic digits | Unicode#    | Origin                      | Value as decimal number | Value as hexadecimal number |
-|-------------------:|:-------------------------:|-------------|-----------------------------|------------------------:|----------------------:|
-|            ./.     | 0                         | U+0030 (48) | Decimal digit 0            | 0                        | 0                     |
-|            ./.     | 1                         | U+0031 (49) | Decimal digit 1            | 1                        | 1                     |
-|              1     | 2                         | U+0032 (50) | Decimal digit 2            | 2                        | 2                     |
-|              2     | 3                         | U+0033 (51) | Decimal digit 3            | 3                        | 3                     |
-|              3     | 5                         | U+0035 (53) | Decimal digit 5            | 5                        | 5                     |
-|              4     | 7                         | U+0037 (54) | Decimal digit 7            | 7                        | 7                     |
-|              5     | B                         | U+0042 (66) | Hexadecimal digit B        | 11                       | B                     |
-|              6     | D                         | U+0044 (68) | Hexadecimal digit D        | 13                       | D                     |
-|              7     | H                         | U+0048 (72) | Base62 digit H for code 17 | 17                       | 11                    |
-|              8     | J                         | U+004A (74) | Base62 digit J for code 19 | 19                       | 13                    |
-|              9     | N                         | U+004E (78) | Base62 digit N for code 23 | 23                       | 17                    |
+| Prime number index (decimal) | ComPriFacNot basic digits | Unicode#     | Origin                                              | Value as decimal number | Value as hexadecimal number |
+|-----------------------------:|:-------------------------:|--------------|-----------------------------------------------------|------------------------:|----------------------------:|
+|                          ./. | 0                         | U+0030 (48)  | [Decimal digit][DECIMAL_DIGITS] 0                   | 0                       | 0                           |
+|                          ./. | 1                         | U+0031 (49)  | [Decimal digit][DECIMAL_DIGITS] 1                   | 1                       | 1                           |
+|                            1 | 2                         | U+0032 (50)  | [Decimal digit][DECIMAL_DIGITS] 2                   | 2                       | 2                           |
+|                            2 | 3                         | U+0033 (51)  | [Decimal digit][DECIMAL_DIGITS] 3                   | 3                       | 3                           |
+|                            3 | 5                         | U+0035 (53)  | [Decimal digit][DECIMAL_DIGITS] 5                   | 5                       | 5                           |
+|                            4 | 7                         | U+0037 (54)  | [Decimal digit][DECIMAL_DIGITS] 7                   | 7                       | 7                           |
+|                            5 | B                         | U+0042 (66)  | [Hexadecimal digit][HEXADECIMAL_DIGITS] B           | 11                      | B                           |
+|                            6 | D                         | U+0044 (68)  | [Hexadecimal digit][HEXADECIMAL_DIGITS] D           | 13                      | D                           |
+|                            7 | H                         | U+0048 (72)  | [Base62 digit][BASE62] H for code 17 (decimal)      | 17                      | 11                          |
+|                            8 | J                         | U+004A (74)  | [Base62 digit][BASE62] J for code 19 (decimal)      | 19                      | 13                          |
+|                            9 | N                         | U+004E (78)  | [Base62 digit][BASE62] N for code 23 (decimal)      | 23                      | 17                          |
+|                           10 | d                         | U+0064 (100) | [Base64 digit][BASE64] d for code 29 (decimal)      | 29                      | 1D                          |
+|                           11 | V                         | U+0076 (118) | [Base62 digit][BASE62] V for code 31 (decimal)      | 31                      | 1F                          |
+|                           12 | b                         | U+0062 (98)  | [Base62 digit][BASE62] b for code 37 (decimal)      | 37                      | 25                          |
+|                           13 | f                         | U+0066 (102) | [Base62 digit][BASE62] f for code 41 (decimal)      | 41                      | 29                          |
+|                           14 | r                         | U+0072 (114) | [Base64 digit][BASE64] r for code 43 (decimal)      | 43                      | 2B                          |
+|                           15 | l                         | U+006C (108) | [Base62 digit][BASE62] l for code 47 (decimal)      | 47                      | 2F                          |
+|                           16 | S                         | U+0053 (83)  | [Unicode][UNICODE] char S for code 53 (hexadecimal) | 53                      | 35                          |
 
 ### 2.3  Alias digits ###
 
-Alias digits are shortcuts of ComPriFacNot [basic numbers][#BASIC_NUMBERS] and can for their part be used as digits of [extended bases][#EXTENDED_BASES].
+Alias digits are shortcuts of ComPriFacNot [basic numbers][#BASIC_NUMBERS] and can for their part be
+used as digits of [extended bases][#EXTENDED_BASES].
 
-The association of [alias digits][#ALIAS_DIGITS] to [basic numbers][#BASIC_NUMBERS] is biunique, that means there are no two ore more different alias digits to the very same [basic number][#BASIC_NUMBERS].
+The association of [alias digits][#ALIAS_DIGITS] to [basic numbers][#BASIC_NUMBERS] is biunique,
+that means there are no two ore more different alias digits to the very same
+[basic number][#BASIC_NUMBERS].
 
-But it is possible that one and the same [basic number][#BASIC_NUMBERS], that has no association to an [alias digit][#ALIAS_DIGITS], can be substituted by two ore more [extended numbers][#EXTENDED_NUMBERS] with different combinations of [alias digits][#ALIAS_DIGITS] and [basic digits][#BASIC_DIGITS]: The decimal number 20 has the ComPriFacNot [basic number][#BASIC_NUMBERS] 52², and both for 52 → A and for 2² → 4 there is respectively an [alias digit][#ALIAS_DIGITS], so there are two [extended numbers][#EXTENDED_NUMBERS], namely A2 und 54.
+But it is possible that one and the same [basic number][#BASIC_NUMBERS], that has no association to
+an [alias digit][#ALIAS_DIGITS], can be substituted by two ore more
+[extended numbers][#EXTENDED_NUMBERS] with different combinations of [alias digits][#ALIAS_DIGITS]
+and [basic digits][#BASIC_DIGITS]: The decimal number 20 has the ComPriFacNot
+[basic number][#BASIC_NUMBERS] 52², and both for 52 → A and for 2² → 4 there is respectively an
+[alias digit][#ALIAS_DIGITS], so there are two [extended numbers][#EXTENDED_NUMBERS],
+namely A2 und 54.
 
-It's recommended, on substituting of [basic numbers][#BASIC_NUMBERS] by [extended numbers][#EXTENDED_NUMBERS] to process the aliases list in descending order - sort by the decimal value -, so that every substitution run result in the same [extended number][#EXTENDED_NUMBERS], and it's not left to chance, if - to stick with the example above - the ComPriFacNot [basic number][#BASIC_NUMBERS] 52² is substituted by [extended number][#EXTENDED_NUMBERS] A2 or 54.
+It's recommended, on substituting of [basic numbers][#BASIC_NUMBERS] by
+[extended numbers][#EXTENDED_NUMBERS] to process the aliases list in descending order - sort by the
+decimal value -, so that every substitution run result in the same
+[extended number][#EXTENDED_NUMBERS], and it's not left to chance, if - to stick with the example
+above - the ComPriFacNot [basic number][#BASIC_NUMBERS] 52² is substituted by
+[extended number][#EXTENDED_NUMBERS] A2 or 54.
 
 Alias number, sort by
 
 1. Decimal digits
-2. Latin letters (first lexical, then by Unicode#, that is first capital letters without diacriticals, then small letters without diacriticals, last letters with diacriticals)
+2. Latin letters (first lexical, then by Unicode#, that is first capital letters without
+   diacriticals, then small letters without diacriticals, last letters with diacriticals)
 3. Special characters by Unicode#
 
 | Com­Pri­Fac­Not alias number | Uni­code#      | Origin                                    | Underlying Com­Pri­Fac­Not [basic number][#BASIC_NUMBERS] | Correspondence in decimal system | Correspondence in hexadecimal system |
@@ -241,11 +280,11 @@ Alias number, sort by
 | @                        | U+0040 (64)   | Character @ for Unicode# 64 (decimal)        | 2⁶     | 64     | 40                         |
 | Ø                        | U+00D8 (216)  | Character Ø in EBCDIC 500 code 128 (decimal) | 2⁷     | 128    | 80                         |
 | Ⅼ                        | U+216C (8556) | Latin digit Ⅼ                                | 5²2    | 50     | 32                         |
-| Ⅾ                        | U+216E (8558) | Latin digit Ⅾ                               | 5³2²   | 500    | 1F4                       |
-| ↁ                        | U+2181 (8577) | Latin digit ↁ                               | 5⁴2³   | 5,000  | 1388                      |
+| Ð                        | U+0110 (272)  | Römische Ziffer Ⅾ - Unicode U+216E (8558) -; to avoid confusion with base digit D - Unicode# U+0044 (68) - the char Ⅾ (Unicode U+216E (8558) is **not** used! | 5³2²   | 500    | 1F4                       |
+| ↁ                        | U+2181 (8577) | Latin digit ↁ                               | 5⁴2³   | 5,000  | 1388                       |
 | ↂ                       | U+2182 (8578) | Latin digit ↂ                               | 5⁴2⁴   | 10,000 | 2710                       |
-| ↇ                        | U+2187 (8583) | Latin digit ↇ                                | 5⁵2⁴   | 50,000  | C350                      |
-| ↈ                       | U+2188 (8584) | Latin digit ↈ                                | 5⁵2⁵   | 100,000 | 1,86A0                    |
+| ↇ                        | U+2187 (8583) | Latin digit ↇ                                | 5⁵2⁴   | 50,000  | C350                     |
+| ↈ                       | U+2188 (8584) | Latin digit ↈ                                | 5⁵2⁵   | 100,000 | 1,86A0                   |
 
 ## 3  Bases ##
 
@@ -271,16 +310,22 @@ The notation of not ComPriFacNot basic digits is done with round brackets as fol
 | Hexadecimal   | ($&lt;_Hexadecimal number_&gt;) | ($ABC)   |
 | Oktal         | (0&lt;_Oktal number_&gt;)       | (0127)   |
 
-For better readability, groups of three digits for decimal numbers and groups of four digits for hexadecimal numbers can be separated with an underscore (_) each (in the style of the Java programming language):
+For better readability, groups of three digits for decimal numbers and groups of four digits for
+hexadecimal numbers can be separated with an underscore (_) each (in the style of the Java
+programming language):
 
 | Number system | Notation                        | Beispiel |
 |---------------|---------------------------------|----------|
 | Decimal       | (#&lt;_Decimal number_&gt;)     | (#1_237) |
 | Hexadecimal   | ($&lt;_Hexadecimal number_&gt;) | ($A_BCD) |
 
-The use of periods or commas as grouping characters for decimal numbers was deliberately avoided, as this can be interpreted differently depending on the I18N locale (e. g. in the USA a comma is common as a grouping character and a period as a decimal separator, in Germany exactly reversed - that could result in mistakes on cross I18N data exchanges).
+The use of periods or commas as grouping characters for decimal numbers was deliberately avoided, as
+this can be interpreted differently depending on the I18N locale (e. g. in the USA a comma is common
+as a grouping character and a period as a decimal separator, in Germany exactly reversed - that
+could result in mistakes on cross I18N data exchanges).
 
-The use of spaces as the usual grouping characters for hexadecimal numbers was also deliberately avoided, since ComPriFacNot numbers do not contain any spaces strictly.
+The use of spaces as the usual grouping characters for hexadecimal numbers was also deliberately
+avoided, since ComPriFacNot numbers do not contain any spaces strictly.
 
 Hexadecimal numbers are notated in capital (upper case) letters.
 
@@ -297,7 +342,9 @@ The exponent 1 is omitted.
 
 ### 4.1  Standard notation ###
 
-Exponents from 2 on are written with superscript characters in decimal format. For better readability, exponents from 1,000 can use the macron "¯" - Unicode# U+00AF (175) - as a grouping character of 3 digits each:
+Exponents from 2 on are written with superscript characters in decimal format. For better
+readability, exponents from 1,000 on can use the macron "¯" - Unicode# U+00AF (175) - as a grouping
+character of 3 digits each:
 
 | Exponent (decimal)   | Notation       | Unicode#                                                            |
 |---------------------:|---------------:|---------------------------------------------------------------------|
@@ -317,11 +364,13 @@ Exponents from 2 on are written with superscript characters in decimal format. F
 | 1,000                | ¹¯⁰⁰⁰          | U+00B9 (185) U+00AF (175) U+2070 (8304) U+2070 (8304) U+2070 (8304) |
 ...
 
-The superscription is made using Unicode characters solely and **must not** be made using HTML tags such as ```<sup>532</sup>``` so that ComPriFacNot stays independent of HTML.
+The superscription is made using Unicode characters explicitly and **must not** be made using HTML
+tags such as ```<sup>532</sup>``` so that ComPriFacNot stays independent of HTML.
 
 ### 4.2  Alternate notation ###
 
-Alternatively, the exponent can also be specified in ComPriFacNot format by using the Karet character ("^") and followed by the ComPriFacNot-formatted exponent in brackets without spaces.
+Alternatively, the exponent can also be specified in ComPriFacNot format by using the Karet
+character ("^") and followed by the ComPriFacNot-formatted exponent in brackets without spaces.
 
 #### 4.2.1  Example ####
 
@@ -331,9 +380,15 @@ is identical to
 
 > ⁶⁰
 
-As part of a [basic component][#BASIC_COMPONENTS] the [ComPriFacNot number][#NUMBERS] must be a [basic number][#BASIC_NUMBERS]; as part of a [extended component][#EXTENDED_COMPONENTS] it can be a [extended number][#EXTENDED_NUMBERS] also.
+As part of a [basic component][#BASIC_COMPONENTS] the [ComPriFacNot number][#NUMBERS] must be a
+[basic number][#BASIC_NUMBERS]; as part of a [extended component][#EXTENDED_COMPONENTS] it can be a
+[extended number][#EXTENDED_NUMBERS] also.
 
-As the [default notation][#DEFAULT_NOTATION] (with superscripted decimal numbers) is significant more compact, and as the C in ComPriFacNot describes the aim of an as compact as possible notation, it is recommended as output format; the [alternate notation][#ALTERNATE_NOTATION] (with Karet sign "^" and bracketed ComPriFacNot number) should be used as input format at best, e. g. in an input form field.
+As the [default notation][#DEFAULT_NOTATION] (with superscripted decimal numbers) is significant
+more compact, and as the C in ComPriFacNot describes the aim of an as compact as possible notation,
+it is recommended as output format; the [alternate notation][#ALTERNATE_NOTATION] (with Karet sign
+"^" and bracketed ComPriFacNot number) should be used as input format at best, e. g. in an input
+form field.
 
 ## 5  Components ##
 
@@ -349,7 +404,8 @@ A basic component consists of either
 - a [basic base][#BASIC_BASES] solely (no power, thus without [exponent][#EXPONENTS]) or
 - a power, consisting of a [basic base][#BASIC_BASES] and an [exponent][#EXPONENTS]
 
-At powers there are no spaces between the [basic bases][#BASIC_BASES] and the [exponents][#EXPONENTS].
+At powers there are no spaces between the [basic bases][#BASIC_BASES] and the
+[exponents][#EXPONENTS].
 
 Examples for basic components without powers:
 
@@ -396,9 +452,12 @@ Examples for extended components (without [basic components][#BASIC_COMPONENTS])
 
 ### 6.1  Natural numbers ###
 
-This chapter describes the notation of [natural numbers (ℕ)][NATURAL_NUMBERS]. The mathematics distinguishes between natural numbers with (ℕ₀) and without 0 (ℕ₁). Natural numbers in context of ComPriFacNot are all non-negative integers, thus all positive integers plus the 0 (ℕ₀).
+This chapter describes the notation of [natural numbers (ℕ)][NATURAL_NUMBERS]. The mathematics
+distinguishes between natural numbers with (ℕ₀) and without 0 (ℕ₁). Natural numbers in context of
+ComPriFacNot are all non-negative integers, thus all positive integers plus the 0 (ℕ₀).
 
-Unlike [sign value notation][SIGN_VALUE_NOTATION] at ComPriFacNot the [components][#COMPONENTS] of a number are not summated (added), but multiplied.
+Unlike [sign value notation][SIGN_VALUE_NOTATION] at ComPriFacNot the [components][#COMPONENTS] of a
+number are not summated (added), but multiplied.
 
 A natural number has following composition:
 
@@ -406,7 +465,12 @@ A natural number has following composition:
 
 Between each of the [components][#COMPONENTS] no space is used.
 
-As the [components][#COMPONENTS] are multiplied, the order of the [components][#COMPONENTS] does not matter from a mathematically point of view ([commutative property][COMMUTATIVE_PROPERTY]), but in the sense of uniformity in the notation it is recommend to order the components descending by their digit values, regardless of wheather it is a [basic digit][#BASIC_DIGITS] or [alias digit][#ALIAS_DIGITS] and wheather it has an exponent or not, that means e. g. first the [cmponents][#COMPONENTS] based on the digit 5, then on the digit 4, then on 3 and at last on 2.
+As the [components][#COMPONENTS] are multiplied, the order of the [components][#COMPONENTS] does not
+matter from a mathematically point of view ([commutative property][COMMUTATIVE_PROPERTY]), but in
+the sense of uniformity in the notation it is recommend to order the components descending by their
+digit values, regardless of wheather it is a [basic digit][#BASIC_DIGITS] or
+[alias digit][#ALIAS_DIGITS] and wheather it has an exponent or not, that means e. g. first the
+[cmponents][#COMPONENTS] based on the digit 5, then on the digit 4, then on 3 and at last on 2.
 
 ### 6.2  Sign ###
 
@@ -419,7 +483,8 @@ The plus sign for positive numbers and 0 can be omitted.
 
 ### 6.3  Integers ###
 
-[Integers (ℤ)][INTEGER] consists of an optional sign and a [ℕ₀ natural number including 0][#NATURAL_NUMBERS] and have following composition:
+[Integers (ℤ)][INTEGER] consists of an optional sign and a
+[ℕ₀ natural number including 0][#NATURAL_NUMBERS] and have following composition:
 
 > [&lt;_Sign_&gt;]&lt;_Natural Number_&gt;
 
@@ -427,13 +492,16 @@ The sign for positive numbers and the 0 can be omitted.
 
 ### 6.4  Rational numbers ###
 
-[Rational numbers (ℚ)][RATIONAL_NUMBERS] are quotients of two [integers][#INTEGERS], where the divisor (denominator) must not be 0.
+[Rational numbers (ℚ)][RATIONAL_NUMBERS] are quotients of two [integers][#INTEGERS], where the
+divisor (denominator) must not be 0.
 
 Rational numbers are called fraction numbers also.
 
 #### 6.4.1  Sham fractions ####
 
-Is the absolute value of a quotient an [integer][#INTEGERS], e. g. if the divisor (denominator) is a 1 or -1, or if the absolute value of the dividend (numerator) is a multiple of the absolute value of the divisor (denominator), then the quotient is a sham fraction. In this case, the fraction can be condensed to an [integer][#INTEGERS]:
+Is the absolute value of a quotient an [integer][#INTEGERS], e. g. if the divisor (denominator) is a
+1 or -1, or if the absolute value of the dividend (numerator) is a multiple of the absolute value of the divisor (denominator), then the quotient is a sham fraction. In this case, the fraction can be condensed to an
+[integer][#INTEGERS]:
 
 ```diff
 6
@@ -443,7 +511,9 @@ Is the absolute value of a quotient an [integer][#INTEGERS], e. g. if the diviso
 
 #### 6.4.2  Proper fractions ####
 
-If the absolute value of a quotient is smaller than 1, that means if the absolute value of the dividend (numeral) is smaller than the absolute value of the divisor (denominator), then the quotient is a proper fraction:
+If the absolute value of a quotient is smaller than 1, that means if the absolute value of the
+dividend (numeral) is smaller than the absolute value of the divisor (denominator), then the
+quotient is a proper fraction:
 
 ```diff
 2
@@ -453,7 +523,10 @@ If the absolute value of a quotient is smaller than 1, that means if the absolut
 
 #### 6.4.3  Mixed numbers ####
 
-If the quotient is greater than 1, that means if the absolute value of the dividend (numeral) is greater than the absolute value of the divisor (denominator), then the dividend (numeral) can be split into a sum, whereas one summand is a multiple of the absolute value of the divisor  (denominator), e. g.
+If the quotient is greater than 1, that means if the absolute value of the dividend (numeral) is
+greater than the absolute value of the divisor (denominator), then the dividend (numeral) can be
+split into a sum, whereas one summand is a multiple of the absolute value of the divisor
+(denominator), e. g.
 
 ```diff
 7   6 + 1   6   1       1     1
@@ -461,7 +534,8 @@ If the quotient is greater than 1, that means if the absolute value of the divid
 2     2     2   2       2     2
 ```
 
-In this case the quotient is a mixed number, consistent of an [integer][#INTEGERS] and a [proper fraction][#PROPER_FRACTIONS].
+In this case the quotient is a mixed number, consistent of an [integer][#INTEGERS] and a
+[proper fraction][#PROPER_FRACTIONS].
 
 #### 6.4.4  Mathematical notation ####
 
@@ -499,14 +573,19 @@ In ComPriFacNot positive fractions are notated as follows:
 
 > [&lt;_Natural number_&gt;"+"]&lt;_Numeral_&gt;/&lt;_Denominator_&gt;
 
-The [natural number][#NATURAL_NUMBERS] and the plus sign in front of the fraction can be omitted, if it is a 0.
+The [natural number][#NATURAL_NUMBERS] and the plus sign in front of the fraction can be omitted, if
+it is a 0.
 
 The following applies to &lt;_Numeral_&gt; and &lt;_Denominator_&gt;:
 
-- if they are [natural number][#NATURAL_NUMBERS], they need not to be bracketed; at ComPriFacNot the implicitly multiplication of the adjacent [components][#COMPONENTS] has a higher [precedence][PRECEDENCE] than the explicitly divison, signaled by the division sign "/"
-- if they are [rational numbers][#RATIONAL_NUMBERS], but no [natural numbers][#NATURAL_NUMBERS], that means if they consist of a fraction, they must be bracketed
+- if they are [natural number][#NATURAL_NUMBERS], they need not to be bracketed; at ComPriFacNot the
+  implicitly multiplication of the adjacent [components][#COMPONENTS] has a higher
+  [precedence][PRECEDENCE] than the explicitly divison, signaled by the division sign "/"
+- if they are [rational numbers][#RATIONAL_NUMBERS], but no [natural numbers][#NATURAL_NUMBERS],
+  that means if they consist of a fraction, they must be bracketed
 
-There is no use of spaces neither in front of nor after the plus sign ("+"), the divison sign ("/") nor brackets.
+There is no use of spaces neither in front of nor after the plus sign ("+"), the divison sign ("/")
+nor brackets.
 
 Examples:
 
@@ -524,14 +603,20 @@ In ComPriFacNot negative fractions are notated as follows:
 
 > "-"["("]&lt;_Natural number_&gt;"+"&lt;_Numeral_&gt;/&lt;_Denominator_&gt;[")"]
 
-The bracket after the leading minus sign and the trailing bracket can be omitted, if the [natural number][#NATURAL_NUMBERS] is a 0; in this case, the [natural number][#NATURAL_NUMBERS] and the plus sign in front of the fraction can be omitted.
+The bracket after the leading minus sign and the trailing bracket can be omitted, if the
+[natural number][#NATURAL_NUMBERS] is a 0; in this case, the [natural number][#NATURAL_NUMBERS] and
+the plus sign in front of the fraction can be omitted.
 
 The following applies to &lt;_Numeral_&gt; and &lt;_Denominator_&gt;:
 
-- if they are [natural number][#NATURAL_NUMBERS], they need not to be bracketed; at ComPriFacNot the implicitly multiplication of the adjacent [components][#COMPONENTS] has a higher [precedence][PRECEDENCE] than the explicitly divison, signaled by the division sign "/"
-- if they are [rational numbers][#RATIONAL_NUMBERS], but no [natural numbers][#NATURAL_NUMBERS], that means if they consist of a fraction, they must be bracketed
+- if they are [natural number][#NATURAL_NUMBERS], they need not to be bracketed; at ComPriFacNot the
+  implicitly multiplication of the adjacent [components][#COMPONENTS] has a higher
+  [precedence][PRECEDENCE] than the explicitly divison, signaled by the division sign "/"
+- if they are [rational numbers][#RATIONAL_NUMBERS], but no [natural numbers][#NATURAL_NUMBERS],
+  that means if they consist of a fraction, they must be bracketed
 
-There is no use of spaces neither in front of nor after the plus sign ("+"), the minus sign ("-"), the divison sign ("/") nor brackets.
+There is no use of spaces neither in front of nor after the plus sign ("+"), the minus sign ("-"),
+the divison sign ("/") nor brackets.
 
 Examples:
 
@@ -545,22 +630,31 @@ Examples:
 
 ### 6.5  Notations ###
 
-For each of all types of numbers ([natural numbers][#NATURAL_NUMBERS], [integers][#INTEGERS] and [rationale numbers][#RATIONAL_NUMBERS]) there are two notations of the [numbers][#NUMBERS]:
+For each of all types of numbers ([natural numbers][#NATURAL_NUMBERS], [integers][#INTEGERS] and
+[rationale numbers][#RATIONAL_NUMBERS]) there are two notations of the [numbers][#NUMBERS]:
 
 - [basic numbers][#BASIC_NUMBERS] and
 - [extended numbers][#EXTENDED_NUMBERS]
 
 #### 6.5.1  Basic numbers ####
 
-Basic numbers explicitly consist of [basic components][#BASIC_COMPONENTS], that explicitly consist of [basic bases][#BASIC_BASES] (that explicitly consist of [basic digits][#BASIC_DIGITS]) and possibly [exponents][#EXPONENTS].
+Basic numbers explicitly consist of [basic components][#BASIC_COMPONENTS], that explicitly consist
+of [basic bases][#BASIC_BASES] (that explicitly consist of [basic digits][#BASIC_DIGITS]) and
+possibly [exponents][#EXPONENTS].
 
-This notation is recommended for mechanical (not necessarily human-readable) purposes (e. g. as exchange format for different computer systems or when saving to a data storage or a database table). As no [alias digits][#ALIAS_DIGITS] are allowed here, the translation step from respecively  to [alias digits][#ALIAS_DIGITS] is omitted as well for the requesting as the responding system.
+This notation is recommended for mechanical (not necessarily human-readable) purposes (e. g. as
+exchange format for different computer systems or when saving to a data storage or a database
+table). As no [alias digits][#ALIAS_DIGITS] are allowed here, the translation step from respecively
+to [alias digits][#ALIAS_DIGITS] is omitted as well for the requesting as the responding system.
 
 #### 6.5.2  Extended numbers ####
 
-Extended numbers consist of [extended components][#EXTENDED_COMPONENTS], that consist of [extended bases][#EXTENDED_BASES] (that consist of [basic digits][#BASIC_DIGITS] and [alias digits][#ALIAS_DIGITS]) and possibly [exponents][#EXPONENTS].
+Extended numbers consist of [extended components][#EXTENDED_COMPONENTS], that consist of
+[extended bases][#EXTENDED_BASES] (that consist of [basic digits][#BASIC_DIGITS] and
+[alias digits][#ALIAS_DIGITS]) and possibly [exponents][#EXPONENTS].
 
-This notation is recommende for human-readable purposes (e. g. display on the screen or use in texts like documents or books).
+This notation is recommende for human-readable purposes (e. g. display on the screen or use in texts
+like documents or books).
 
 #### 6.5.3  Examples ####
 
