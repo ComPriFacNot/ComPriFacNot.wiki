@@ -1,33 +1,46 @@
 # Welcome to the ComPriFacNot Wiki #
 
-Version: 1.4, 2021-11-30  
+Version: 1.5, 2021-12-02  
 Since: 1.0, 2021-11-26
 
 [GITHUB_PAGES]: https://stefan-leder-net.github.io/ComPriFacNot
 
-🇩🇪 [Herzlich Willkommen im ComPriFacNot Wiki!](#auf-deutsch)  
-🇪🇳 [Welcome to the ComPriFacNot Wiki!](#in-english)
+:en: [Welcome to the ComPriFacNot Wiki!](#in-english)  
+:de: [Herzlich Willkommen im ComPriFacNot Wiki!](#auf-deutsch)  
 
-## Auf Deutsch ##
+## 0  Table of content ##
 
-### Inhalt ###
+<!-- Automated gerated and update Table of Contents via VS Code Editor, do not edit!!! -->
+- [Welcome to the ComPriFacNot Wiki](#welcome-to-the-comprifacnot-wiki)
+  - [0  Table of content](#0--table-of-content)
+  - [1  :en: In English](#1--en-in-english)
+    - [1.1  Content](#11--content)
+    - [1.2  🔗 Links](#12---links)
+  - [2  :de: Auf Deutsch](#2--de-auf-deutsch)
+    - [2.1  Inhalt](#21--inhalt)
+    - [2.2  🔗 Links](#22---links)
+<!-- TOC end -->
 
-* Konzepte
-  * [Grundlagen](basics_de)
-* [Lizenzbestimmungen (englisch)](LICENSE)
+## 1  :en: In English ##
 
-### 🔗 Links ###
+### 1.1  Content ###
 
-* [GitHub-Pages][GITHUB_PAGES]
+- Concepts
+  - [Basics](basics_en)
+- [License](LICENSE)
 
-## In English ##
+### 1.2  🔗 Links ###
 
-### Content ###
+- [GitHub pages][GITHUB_PAGES]
 
-* Concepts
-  * [Basics](basics_en)
-* [License](LICENSE)
+## 2  :de: Auf Deutsch ##
 
-### 🔗 Links ###
+### 2.1  Inhalt ###
 
-* [GitHub pages][GITHUB_PAGES]
+- Konzepte
+  - [Grundlagen](basics_de)
+- [Lizenzbestimmungen (englisch)](LICENSE)
+
+### 2.2  🔗 Links ###
+
+- [GitHub-Pages][GITHUB_PAGES]
