@@ -1,10 +1,10 @@
 # Welcome to the ComPriFacNot Wiki #
 
-Version: 1.7, 2021-12-02  
+Version: 1.8, 2021-12-03  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
-[GITHUB_PAGES]: https://stefan-leder-net.github.io/ComPriFacNot
+[GITHUB_PAGES]: https://comprifacnot.github.io/ComPriFacNot
 <!-- ... Link IDs END -->
 
 :uk: [Welcome to the ComPriFacNot Wiki!](#1--uk-in-english)  
@@ -12,7 +12,9 @@ Since: 1.0, 2021-11-26
 
 ## 0  Table of content ##
 
-<!-- Automated gerated and update Table of Contents via VS Code Editor, do not edit!!! -->
+<!-- TOC begin: Semi-automatic generated and automatic updated Table of Contents via VS Code Editor,
+                do not edit!! -->
+
 - [Welcome to the ComPriFacNot Wiki](#welcome-to-the-comprifacnot-wiki)
   - [0  Table of content](#0--table-of-content)
   - [1  :uk: In English](#1--uk-in-english)
@@ -21,6 +23,7 @@ Since: 1.0, 2021-11-26
   - [2  :de: Auf Deutsch](#2--de-auf-deutsch)
     - [2.1  Inhalt](#21--inhalt)
     - [2.2  🔗 Links](#22---links)
+
 <!-- TOC end -->
 
 ## 1  :uk: In English ##
