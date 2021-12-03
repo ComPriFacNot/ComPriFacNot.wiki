@@ -1,8 +1,8 @@
 # ComPriFacNot (Compact Prime Factor Notation): Grundlagen #
 
-Language (Sprache): :de: Deutsch; [:uk: English](basics_en)
+Language (Sprache): :de: **Deutsch**; [:uk: English](basics_en)
 
-Version: 2.2, 2021-12-02  
+Version: 2.3, 2021-12-03  
 Seit: 1.0, 2021-11-26  
 
 <!--
@@ -57,8 +57,8 @@ Seit: 1.0, 2021-11-26
 [BASE64]: https://de.wikipedia.org/wiki/Base64
 [COMMUTATIVE_PROPERTY]: https://de.wikipedia.org/wiki/Kommutativgesetz
 [DECIMAL_DIGITS]: https://de.wikipedia.org/wiki/Dezimalsystem#Ziffern
-[EBCDIC_500]:
-  https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500
+[EBCDIC_500]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500
+[EBCDIC_DF.03-DRV]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC-Variante_EBCDIC.DF.03-DRV_(CCSN:EDF03DRV)
 [HEXADECIMAL_DIGITS]: https://de.wikipedia.org/wiki/Hexadezimalsystem
 [INTEGER]: https://de.wikipedia.org/wiki/Ganze_Zahl
 [LATIN_DIGITS]: https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift
@@ -186,8 +186,9 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 4. [Base64][BASE64]
 5. [Base62][BASE62]
 6. [Römischen Ziffern][LATIN_DIGITS]
-7. [Unicode][UNICODE]
+7. [Unicode][UNICODE] (mal als Dezimal-, mal als Hexadezimalcode)
 8. [EBCDIC 500][EBCDIC_500]
+9. [EBCDIC-Variante EBCDIC.DF.03-DRV (CCSN:EDF03DRV)][EBCDIC_DF.03-DRV]
 
 ### 2.1  Erste Primzahlen ###
 
@@ -199,31 +200,38 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
 ### 2.2  Grundziffern ###
 
-Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 16 Primzahlen][#FIRST_PRIME_NUMBERS]
-von 2 bis 53 (dezimal).
+Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 23 Primzahlen][#FIRST_PRIME_NUMBERS]
+von 2 einschl. bis 83 (dezimal) einschl.
 
-Es werden folgende Grundziffern verwendet:
+Es werden folgende Grundziffern verwendet (sortiert aufsteigend nach Dezimalwert):
 
-| Primzahl-Index (dezimal) | ComPriFacNot-Grundziffer | Unicode#     | Ursprung                                              | Wert als Dezimalzahl | Wert als Hexadezimalzahl |
-|-------------------------:|:------------------------:|--------------|-------------------------------------------------------|---------------------:|-------------------------:|
-|                      ./. | 0                        | U+0030 (48)  | Ziffer 0 im [Dezimalsystem][DECIMAL_DIGITS]           | 0                    | 0                        |
-|                      ./. | 1                        | U+0031 (49)  | Ziffer 1 im [Dezimalsystem][DECIMAL_DIGITS]           | 1                    | 1                        |
-|                        1 | 2                        | U+0032 (50)  | Ziffer 2 im [Dezimalsystem][DECIMAL_DIGITS]           | 2                    | 2                        |
-|                        2 | 3                        | U+0033 (51)  | Ziffer 3 im [Dezimalsystem][DECIMAL_DIGITS]           | 3                    | 3                        |
-|                        3 | 5                        | U+0035 (53)  | Ziffer 5 im [Dezimalsystem][DECIMAL_DIGITS]           | 5                    | 5                        |
-|                        4 | 7                        | U+0037 (54)  | Ziffer 7 im [Dezimalsystem][DECIMAL_DIGITS]           | 7                    | 7                        |
-|                        5 | B                        | U+0042 (66)  | Ziffer B im [Hexadezimalsystem][HEXADECIMAL_DIGITS]   | 11                   | B                        |
-|                        6 | D                        | U+0044 (68)  | Ziffer D im [Hexadezimalsystem][HEXADECIMAL_DIGITS]   | 13                   | D                        |
-|                        7 | H                        | U+0048 (72)  | Zeichen H in [Base62][BASE62] Code 17 (dezimal)       | 17                   | 11                       |
-|                        8 | J                        | U+004A (74)  | Zeichen J in [Base62][BASE62] Code 19 (dezimal)       | 19                   | 13                       |
-|                        9 | N                        | U+004E (78)  | Zeichen N in [Base62][BASE62] Code 23 (dezimal)       | 23                   | 17                       |
-|                       10 | d                        | U+0064 (100) | Zeichen d in [Base64][BASE64] Code 29 (dezimal)       | 29                   | 1D                       |
-|                       11 | V                        | U+0076 (118) | Zeichen V in [Base62][BASE62] Code 31 (dezimal)       | 31                   | 1F                       |
-|                       12 | b                        | U+0062 (98)  | Zeichen b in [Base62][BASE62] Code 37 (dezimal)       | 37                   | 25                       |
-|                       13 | f                        | U+0066 (102) | Zeichen f in [Base62][BASE62] Code 41 (dezimal)       | 41                   | 29                       |
-|                       14 | r                        | U+0072 (114) | Zeichen r in [Base64][BASE64] Code 43 (dezimal)       | 43                   | 2B                       |
-|                       15 | l                        | U+006C (108) | Zeichen l in [Base62][BASE62] Code 47 (dezimal)       | 47                   | 2F                       |
-|                       16 | S                        | U+0053 (83)  | Zeichen S im [Unicode][UNICODE] Code 53 (hexadezimal) | 53                   | 35                       |
+| Primzahl-Index (dezimal) | ComPriFacNot-Grundziffer | Unicode#         | Wert als Dezimalzahl | Wert als Hexadezimalzahl | Ursprung/Inspirationsquelle                                                 |
+|-------------------------:|:------------------------:|------------------|---------------------:|-------------------------:|-----------------------------------------------------------------------------|
+|                      ./. | 0                        | U+0030 (48)      | **0**                | 0                        | Ziffer 0 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
+|                      ./. | 1                        | U+0031 (49)      | **1**                | 1                        | Ziffer 1 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
+|                        1 | 2                        | U+0032 (50)      | **2**                | 2                        | Ziffer 2 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
+|                        2 | 3                        | U+0033 (51)      | **3**                | 3                        | Ziffer 3 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
+|                        3 | 5                        | U+0035 (53)      | **5**                | 5                        | Ziffer 5 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
+|                        4 | 7                        | U+0037 (54)      | **7**                | 7                        | Ziffer 7 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
+|                        5 | B                        | U+0042 (66)      | 11                   | **B**                    | Ziffer B im [Hexadezimalsystem][HEXADECIMAL_DIGITS]                         |
+|                        6 | D                        | U+0044 (68)      | 13                   | **D**                    | Ziffer D im [Hexadezimalsystem][HEXADECIMAL_DIGITS]                         |
+|                        7 | H                        | U+0048 (72)      | **17**               | 11                       | Zeichen H in [Base62][BASE62] Code **17** (dezimal)                         |
+|                        8 | J                        | U+004A (74)      | **19**               | 13                       | Zeichen J in [Base62][BASE62] Code **19** (dezimal)                         |
+|                        9 | N                        | U+004E (78)      | **23**               | 17                       | Zeichen N in [Base62][BASE62] Code **23** (dezimal)                         |
+|                       10 | d                        | U+0064 (100)     | **29**               | 1D                       | Zeichen d in [Base64][BASE64] Code **29** (dezimal)                         |
+|                       11 | V                        | U+0076 (118)     | **31**               | 1F                       | Zeichen V in [Base62][BASE62] Code **31** (dezimal)                         |
+|                       12 | b                        | U+0062 (98)      | **37**               | 25                       | Zeichen b in [Base62][BASE62] Code **37** (dezimal)                         |
+|                       13 | f                        | U+0066 (102)     | **41**               | 29                       | Zeichen f in [Base62][BASE62] Code **41** (dezimal)                         |
+|                       14 | r                        | U+0072 (114)     | **43**               | 2B                       | Zeichen r in [Base64][BASE64] Code **43** (dezimal)                         |
+|                       15 | l                        | U+006C (108)     | **47**               | 2F                       | Zeichen l in [Base62][BASE62] Code **47** (dezimal)                         |
+|                       16 | S                        | U+00**53** (83)  | **53**               | 35                       | Zeichen S im [Unicode][UNICODE] Code **53** (hexadezimal)                   |
+|                       17 | ß                        | U+00DF (223)     | **59**               | 3B                       | Zeichen ß im [EBCDIC 500][EBCDIC_500] Code **59** (hexadezimal)             |
+|                       18 | a                        | U+00**61** (97)  | **61**               | 3D                       | Zeichen a im [Unicode][UNICODE] Code **61** (hexadezimal)                   |
+|                       19 | ä                        | U+00E4 (228)     | 67                   | **43**                   | Zeichen ä im [EBCDIC 500][EBCDIC_500] Code **43** (hexadezimal)             |
+|                       20 | q                        | U+00**71** (113) | **71**               | 47                       | Zeichen q im [Unicode][UNICODE] Code **71** (hexadezimal)                   |
+|                       21 | s                        | U+00**73** (115) | **73**               | 49                       | Zeichen s im [Unicode][UNICODE] Code **73** (hexadezimal)                   |
+|                       22 | ö                        | U+00F6 (246)     | 79                   | **4F**                   | Zeichen ö im [EBCDIC.DF.03-DRV][EBCDIC_DF.03-DRV] Code **4F** (hexadezimal) |
+|                       23 | ë                        | U+00EB (235)     | 83                   | **53**                   | Zeichen ë im [EBCDIC 500][EBCDIC_500] Code **53** (hexadezimal)             |
 
 ### 2.3  Aliasziffern ###
 
