@@ -16,9 +16,10 @@ en: Global side bar
 [🏠](Home)
 
 - :uk: In English: Pages
-  - Concepts
-    - [Basics](basics_en)
-  - [⚖️ License](LICENSE)
+  - Content
+    - Concepts
+      - [Basics](basics_en)
+      - [⚖️ License](LICENSE)
   - 🔗 Links
     - [GitHub pages][GITHUB_PAGES]
     - [Issues overview](/orgs/ComPriFacNot/projects/1)
@@ -26,9 +27,10 @@ en: Global side bar
       - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
 
 - :de: Auf Deutsch: Seiten
-  - Konzepte
-    - [Grundlagen](basics_de)
-  - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
+  - Inhalt
+    - Konzepte
+      - [Grundlagen](basics_de)
+      - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
   - 🔗 Links
     - [GitHub-Pages][GITHUB_PAGES]
     - [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
