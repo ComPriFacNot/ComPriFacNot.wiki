@@ -11,6 +11,8 @@ en: Global side bar
 [GITHUB_PAGES]: https://comprifacnot.github.io/ComPriFacNot
 <!-- ... Link IDs END -->
 
+![Avatar](images/ComPriFacNotAvatar-100x100.png)
+
 [🏠](Home)
 
 - :uk: In English: Pages
