@@ -3,7 +3,7 @@
 ![Social preview (open graph) card](
   images/ComPriFacNotSocialCard-640x320.png)
 
-Version: 2.1, 2021-12-04  
+Version: 2.2, 2021-12-04  
 Since: 1.0, 2021-11-26
 <!--
 @author see git history
@@ -43,6 +43,9 @@ Since: 1.0, 2021-11-26
 ### 1.2  🔗 Links ###
 
 - [GitHub pages][GITHUB_PAGES]
+- [Issues overview](/orgs/ComPriFacNot/projects/1)
+  - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
+  - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
 
 ## 2  :de: Auf Deutsch ##
 
@@ -55,3 +58,6 @@ Since: 1.0, 2021-11-26
 ### 2.2  🔗 Links ###
 
 - [GitHub-Pages][GITHUB_PAGES]
+- [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
+  - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
+  - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)
