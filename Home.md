@@ -1,6 +1,8 @@
 # Welcome to the ComPriFacNot Wiki #
 
-Version: 1.8, 2021-12-03  
+![Avatar](images/ComPriFacNotAvatar-100x100.png)
+
+Version: 1.9, 2021-12-04  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
