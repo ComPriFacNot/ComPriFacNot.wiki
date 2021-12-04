@@ -3,7 +3,7 @@ de: Globale Seitenleiste
 en: Global side bar
 
 @author see git history
-@version 1.3, 2021-12-04
+@version 1.4, 2021-12-04
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
