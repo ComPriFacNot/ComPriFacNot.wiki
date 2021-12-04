@@ -2,7 +2,7 @@
 
 Language: :uk: **English**; [:de: Deutsch](basics_de)
 
-Version: 2.6, 2021-12-03  
+Version: 2.7, 2021-12-04  
 Since: 1.0, 2021-11-29
 
 <!--
@@ -195,8 +195,8 @@ The digits are inspired from different systems in following order:
 
 ### 2.2  Basic digits ###
 
-Basic digits are 0 und 1 and explicitly the [first 23 prime numbers][#FIRST_PRIME_NUMBERS]
-from 2 inclusive to 83 (decimal) inclusive.
+Basic digits are 0 und 1 and explicitly the [first 24 prime numbers][#FIRST_PRIME_NUMBERS]
+from 2 inclusive to 89 (decimal) inclusive.
 
 Following basic digits are used:
 
@@ -227,6 +227,8 @@ Following basic digits are used:
 |                           21 | s                         | U+00**73** (115) | **73**                  | 49                          | [Unicode][UNICODE] char s for code **73** (hexadecimal)                   |
 |                           22 | ö                         | U+00F6 (246)     | 79                      | **4F**                      | [EBCDIC.DF.03-DRV][EBCDIC_DF.03-DRV] char ö for code **4F** (hexadecimal) |
 |                           23 | ë                         | U+00EB (235)     | 83                      | **53**                      | [EBCDIC 500][EBCDIC_500] char ë for code **53** (hexadecimal)             |
+|                           24 | i                         | U+0069 (105)     | **89**                  | 59                          | [EBCDIC 500][EBCDIC_500] char i for code **89** (hexadezimal)             |
+|                           25 | ý                         | U+00FD (253)     | 97                      | 61                          | **141**            | Zeichen ý im [EBCDIC 500][EBCDIC_500] Code **141** (dezimal)                |
 
 ### 2.3  Alias digits ###
 
@@ -286,10 +288,10 @@ Alias number, sort by
 | W                        | U+0057 (87)   | Base62 digit W for code 32 (decimal)         | 2⁵     | 32     | 20                         |
 | X                        | U+0058 (88)   | SI prefix ExBi (Ei)                          | 2⁶⁰    | 1,024⁶ | 1000,0000,0000,0000        |
 | x                        | U+0078 (120)  | SI prefix Exa (E)                            | 5¹⁸2¹⁸ | 10¹⁸   | DE0,B6B3,A764,0000         |
-| Z                        | U+005A (90)   | SI prefix ZeBi (Zi)                          | 2⁷⁰    | 1,024⁷ | 40,0000,0000,0000,0000     |
-| z                        | U+007A (122)  | SI prefix Zetta (Z)                          | 5²¹2²¹ | 10²¹   | ???                        |
 | Y                        | U+0059 (89)   | SI prefix YoBi (Yi)                          | 2⁸⁰    | 1,024⁸ | 1,0000,0000,0000,0000,0000 |
 | y                        | U+0079 (121)  | SI prefix Yotta (Y)                          | 5²⁴2²⁴ | 10²⁴   | ???                        |
+| Z                        | U+005A (90)   | SI prefix ZeBi (Zi)                          | 2⁷⁰    | 1,024⁷ | 40,0000,0000,0000,0000     |
+| z                        | U+007A (122)  | SI prefix Zetta (Z)                          | 5²¹2²¹ | 10²¹   | ???                        |
 | @                        | U+0040 (64)   | Character @ for Unicode# 64 (decimal)        | 2⁶     | 64     | 40                         |
 | Ø                        | U+00D8 (216)  | Character Ø in EBCDIC 500 code 128 (decimal) | 2⁷     | 128    | 80                         |
 | Ⅼ                        | U+216C (8556) | Latin digit Ⅼ                                | 5²2    | 50     | 32                         |
