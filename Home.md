@@ -3,7 +3,7 @@
 ![Social preview (open graph) card](
   images/ComPriFacNotSocialCard-640x320.png)
 
-Version: 2.2, 2021-12-04  
+Version: 2.3, 2021-12-04  
 Since: 1.0, 2021-11-26
 <!--
 @author see git history
@@ -38,7 +38,7 @@ Since: 1.0, 2021-11-26
 
 - Concepts
   - [Basics](basics_en)
-- [License](LICENSE)
+- [⚖️ License](LICENSE)
 
 ### 1.2  🔗 Links ###
 
@@ -53,7 +53,7 @@ Since: 1.0, 2021-11-26
 
 - Konzepte
   - [Grundlagen](basics_de)
-- [Lizenzbestimmungen (englisch)](LICENSE)
+- [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
 
 ### 2.2  🔗 Links ###
 

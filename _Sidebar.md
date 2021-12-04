@@ -3,7 +3,7 @@ de: Globale Seitenleiste
 en: Global side bar
 
 @author see git history
-@version 1.2, 2021-12-04
+@version 1.3, 2021-12-04
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -18,7 +18,7 @@ en: Global side bar
 - :uk: In English: Pages
   - Concepts
     - [Basics](basics_en)
-  - [License](LICENSE)
+  - [⚖️ License](LICENSE)
   - 🔗 Links
     - [GitHub pages][GITHUB_PAGES]
     - [Issues overview](/orgs/ComPriFacNot/projects/1)
@@ -28,7 +28,7 @@ en: Global side bar
 - :de: Auf Deutsch: Seiten
   - Konzepte
     - [Grundlagen](basics_de)
-  - [Lizenzbestimmungen (englisch)](LICENSE)
+  - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
   - 🔗 Links
     - [GitHub-Pages][GITHUB_PAGES]
     - [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
