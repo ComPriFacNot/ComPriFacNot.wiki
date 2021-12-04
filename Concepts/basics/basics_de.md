@@ -23,6 +23,7 @@ Seit: 1.0, 2021-11-26
 [#FIRST_PRIME_NUMBERS]: #21--erste-primzahlen
 [#BASIC_DIGITS]: #22--grundziffern
 [#ALIAS_DIGITS]: #23--aliasziffern
+[#UNUSED_CHARS]: #24--nicht-verwendete-zeichen
 [#BASES]: #3--basen
 [#BASIC_BASES]: #31--grundbasen
 [#EXTENDED_BASES]: #32--erweiterte-basen
@@ -59,6 +60,7 @@ Seit: 1.0, 2021-11-26
 [DECIMAL_DIGITS]: https://de.wikipedia.org/wiki/Dezimalsystem#Ziffern
 [EBCDIC_500]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500
 [EBCDIC_DF.03-DRV]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC-Variante_EBCDIC.DF.03-DRV_(CCSN:EDF03DRV)
+[E_MATHEMATICAL_CONSTANT]: https://de.wikipedia.org/wiki/Eulersche_Zahl
 [HEXADECIMAL_DIGITS]: https://de.wikipedia.org/wiki/Hexadezimalsystem
 [INTEGER]: https://de.wikipedia.org/wiki/Ganze_Zahl
 [LATIN_DIGITS]: https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift
@@ -86,6 +88,7 @@ Visual Studio Code Editor, keine manuellen Eingriffe vornehmen!!! -->
     - [2.1  Erste Primzahlen](#21--erste-primzahlen)
     - [2.2  Grundziffern](#22--grundziffern)
     - [2.3  Aliasziffern](#23--aliasziffern)
+    - [2.4  Nicht verwendete Zeichen](#24--nicht-verwendete-zeichen)
   - [3  Basen](#3--basen)
     - [3.1  Grundbasen](#31--grundbasen)
     - [3.2  Erweiterte Basen](#32--erweiterte-basen)
@@ -200,8 +203,8 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
 ### 2.2  Grundziffern ###
 
-Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 25 Primzahlen][#FIRST_PRIME_NUMBERS]
-von 2 einschl. bis 97 (dezimal) einschl.
+Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 28 Primzahlen][#FIRST_PRIME_NUMBERS]
+von 2 einschl. bis 107 (dezimal) einschl.
 
 Es werden folgende Grundziffern verwendet (sortiert aufsteigend nach Dezimalwert):
 
@@ -234,6 +237,9 @@ Es werden folgende Grundziffern verwendet (sortiert aufsteigend nach Dezimalwert
 |                       23 | ë                        | U+00EB (235)     | 83                   | **53**                   | 123                | Zeichen ë im [EBCDIC 500][EBCDIC_500] Code **53** (hexadezimal)             |
 |                       24 | i                        | U+0069 (105)     | **89**               | 59                       | 131                | Zeichen i im [EBCDIC 500][EBCDIC_500] Code **89** (hexadezimal)             |
 |                       25 | ý                        | U+00FD (253)     | 97                   | 61                       | **141**            | Zeichen ý im [EBCDIC 500][EBCDIC_500] Code **141** (dezimal)                |
+|                       26 | ā                        | U+0101 (257)     | **101**              | 65                       | 145                | Zeichen ā im [Unicode][UNICODE] Code **101** (hexadezimal)                  |
+|                       27 | ă                        | U+0**103** (259) | **103**              | 67                       | 147                | Zeichen ă im [Unicode][UNICODE] Code **103** (hexadezimal)                  |
+|                       28 | ć                        | U+0**107** (263) | **107**              | 6B                       | 153                | Zeichen ć im [Unicode][UNICODE] Code **107** (hexadezimal)                  |
 
 ### 2.3  Aliasziffern ###
 
@@ -306,6 +312,19 @@ Aliasziffern, sortiert nach
 | ↂ                       | U+2182 (8578) | Römische Ziffer ↂ                          | 5⁴2⁴   | 10.000 | 2710                       |
 | ↇ                        | U+2187 (8583) | Römische Ziffer ↇ                          | 5⁵2⁴   | 50.000  | C350                      |
 | ↈ                       | U+2188 (8584) | Römische Ziffer ↈ                          | 5⁵2⁵   | 100.000 | 1.86A0                    |
+
+### 2.4  Nicht verwendete Zeichen ###
+
+> __ALLE ANGABEN OHNE GEWÄHR!!!__
+
+Folgende Zeichen werden in ComPriFacNot absichtlich weder für [Grund-][#BASIC_DIGITS] noch
+[Aliasziffern][#ALIAS_DIGITS] verwendet:
+
+| Zeichen | Uni­code#     | Grund für Nichtverwendung                                                                    |
+|:-------:|--------------|----------------------------------------------------------------------------------------------|
+| e       | U+0065 (101) | Verwechslungsgefahr mit der [Eulerschen Zahl *e*][E_MATHEMATICAL_CONSTANT] (≈ 2,71828183...) |
+| L       | U+004C (76)  | Verwechslungsgefahr mit der [Aliasziffer][#ALIAS_DIGITS] Ⅼ, Unicode# U+216C (8556)           |
+| O       | U+004F (79)  | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] 0, Unicode# U+0030 (48)             |
 
 ## 3  Basen ##
 

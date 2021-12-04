@@ -2,7 +2,7 @@
 
 Language: :uk: **English**; [:de: Deutsch](basics_de)
 
-Version: 2.8, 2021-12-04  
+Version: 2.9, 2021-12-04  
 Since: 1.0, 2021-11-29
 
 <!--
@@ -59,6 +59,7 @@ Since: 1.0, 2021-11-29
 [DECIMAL_DIGITS]: https://en.wikipedia.org/wiki/Arabic_numerals
 [EBCDIC_500]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC_500
 [EBCDIC_DF.03-DRV]: https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code#EBCDIC-Variante_EBCDIC.DF.03-DRV_(CCSN:EDF03DRV)
+[E_MATHEMATICAL_CONSTANT]: https://en.wikipedia.org/wiki/E_(mathematical_constant)
 [HEXADECIMAL_DIGITS]: https://en.wikipedia.org/wiki/Hexadecimal
 [INTEGER]: https://en.wikipedia.org/wiki/Integer
 [LATIN_DIGITS]: https://en.wikipedia.org/wiki/Latin_numerals
@@ -86,6 +87,7 @@ Since: 1.0, 2021-11-29
     - [2.1  First prime numbers](#21--first-prime-numbers)
     - [2.2  Basic digits](#22--basic-digits)
     - [2.3  Alias digits](#23--alias-digits)
+    - [2.4  Unused chars](#24--unused-chars)
   - [3  Bases](#3--bases)
     - [3.1  Basic bases](#31--basic-bases)
     - [3.2  Extended bases](#32--extended-bases)
@@ -195,8 +197,8 @@ The digits are inspired from different systems in following order:
 
 ### 2.2  Basic digits ###
 
-Basic digits are 0 und 1 and explicitly the [first 25 prime numbers][#FIRST_PRIME_NUMBERS]
-from 2 inclusive to 97 (decimal) inclusive.
+Basic digits are 0 und 1 and explicitly the [first 28 prime numbers][#FIRST_PRIME_NUMBERS]
+from 2 inclusive to 107 (decimal) inclusive.
 
 Following basic digits are used:
 
@@ -227,8 +229,11 @@ Following basic digits are used:
 |                           21 | s                         | U+00**73** (115) | **73**                  | 49                          | 111                   | [Unicode][UNICODE] char s for code **73** (hexadecimal)                   |
 |                           22 | ö                         | U+00F6 (246)     | 79                      | **4F**                      | 117                   | [EBCDIC.DF.03-DRV][EBCDIC_DF.03-DRV] char ö for code **4F** (hexadecimal) |
 |                           23 | ë                         | U+00EB (235)     | 83                      | **53**                      | 123                   | [EBCDIC 500][EBCDIC_500] char ë for code **53** (hexadecimal)             |
-|                           24 | i                         | U+0069 (105)     | **89**                  | 59                          | 131                   | [EBCDIC 500][EBCDIC_500] char i for code **89** (hexadezimal)             |
-|                           25 | ý                         | U+00FD (253)     | 97                      | 61                          | **141**               | [EBCDIC 500][EBCDIC_500] char ý for code **141** (dezimal)                |
+|                           24 | i                         | U+0069 (105)     | **89**                  | 59                          | 131                   | [EBCDIC 500][EBCDIC_500] char i for code **89** (hexadecimal)             |
+|                           25 | ý                         | U+00FD (253)     | 97                      | 61                          | **141**               | [EBCDIC 500][EBCDIC_500] char ý for code **141** (decimal)                |
+|                           26 | ā                         | U+0101 (257)     | **101**                 | 65                          | 145                   | [Unicode][UNICODE] char ā for code **101** (hexadecimal)                  |
+|                           27 | ă                         | U+0**103** (259) | **103**                 | 67                          | 147                   | [Unicode][UNICODE] char ă for code **103** (hexadecimal)                  |
+|                           28 | ć                         | U+0**107** (263) | **107**                 | 6B                          | 153                   | [Unicode][UNICODE] char ć for code **107** (hexadecimal)                  |
 
 ### 2.3  Alias digits ###
 
@@ -300,6 +305,19 @@ Alias number, sort by
 | ↂ                       | U+2182 (8578) | Latin digit ↂ                               | 5⁴2⁴   | 10,000 | 2710                       |
 | ↇ                        | U+2187 (8583) | Latin digit ↇ                                | 5⁵2⁴   | 50,000  | C350                     |
 | ↈ                       | U+2188 (8584) | Latin digit ↈ                                | 5⁵2⁵   | 100,000 | 1,86A0                   |
+
+### 2.4  Unused chars ###
+
+> __ALL STATEMENTS WITHOUT GUARANTEE!!!__
+
+Following characters are intentionally not used by ComPriFacNot, neither or [Basic][#BASIC_DIGITS]
+nor [Alias digits][#ALIAS_DIGITS] verwendet:
+
+| Character | Uni­code#     | Grund für Nichtverwendung                                                                         |
+|:---------:|--------------|---------------------------------------------------------------------------------------------------|
+| e         | U+0065 (101) | Risk of confusion with the [Mathematical constant *e*][E_MATHEMATICAL_CONSTANT] (≈ 2,71828183...) |
+| L         | U+004C (76)  | Risk of confusion with the [Aliasziffer][#ALIAS_DIGITS] Ⅼ, Unicode# U+216C (8556)                 |
+| O         | U+004F (79)  | Risk of confusion with the [Grundziffer][#BASIC_DIGITS] 0, Unicode# U+0030 (48)                   |
 
 ## 3  Bases ##
 
