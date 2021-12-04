@@ -1,9 +1,13 @@
 # Welcome to the ComPriFacNot Wiki #
 
-![Avatar](images/ComPriFacNotAvatar-100x100.png)
+![Social preview (open graph) card](
+  images/ComPriFacNotSocialCard-ComPriFacNotSocialCard-640x320.png)
 
-Version: 1.9, 2021-12-04  
+Version: 2.0, 2021-12-04  
 Since: 1.0, 2021-11-26
+<!--
+@author see git history
+-->
 
 <!-- Link IDs BEGIN ... -->
 [GITHUB_PAGES]: https://comprifacnot.github.io/ComPriFacNot
