@@ -2,7 +2,7 @@
 
 Language: :uk: **English**; [:de: Deutsch](basics_de)
 
-Version: 2.7, 2021-12-04  
+Version: 2.8, 2021-12-04  
 Since: 1.0, 2021-11-29
 
 <!--
@@ -182,7 +182,7 @@ The digits are inspired from different systems in following order:
 5. [Base62][BASE62]
 6. [Latin digits][LATIN_DIGITS]
 7. [Unicode][UNICODE] (sometimes as decimal, sometimes as hexadecimal number)
-8. [EBCDIC 500][EBCDIC_500]
+8. [EBCDIC 500][EBCDIC_500] (sometimes as hexadecimal, sometimes as octal number)
 9. [EBCDIC variant EBCDIC.DF.03-DRV (CCSN:EDF03DRV)][EBCDIC_DF.03-DRV]
 
 ### 2.1  First prime numbers ###
@@ -195,40 +195,40 @@ The digits are inspired from different systems in following order:
 
 ### 2.2  Basic digits ###
 
-Basic digits are 0 und 1 and explicitly the [first 24 prime numbers][#FIRST_PRIME_NUMBERS]
-from 2 inclusive to 89 (decimal) inclusive.
+Basic digits are 0 und 1 and explicitly the [first 25 prime numbers][#FIRST_PRIME_NUMBERS]
+from 2 inclusive to 97 (decimal) inclusive.
 
 Following basic digits are used:
 
-| Prime number index (decimal) | ComPriFacNot basic digits | Unicode#         | Value as decimal number | Value as hexadecimal number | Origin/inspiration source                                                 |
-|-----------------------------:|:-------------------------:|------------------|------------------------:|----------------------------:|---------------------------------------------------------------------------|
-|                          ./. | 0                         | U+0030 (48)      | **0**                   | 0                           | [Decimal digit][DECIMAL_DIGITS] 0                                         |
-|                          ./. | 1                         | U+0031 (49)      | **1**                   | 1                           | [Decimal digit][DECIMAL_DIGITS] 1                                         |
-|                            1 | 2                         | U+0032 (50)      | **2**                   | 2                           | [Decimal digit][DECIMAL_DIGITS] 2                                         |
-|                            2 | 3                         | U+0033 (51)      | **3**                   | 3                           | [Decimal digit][DECIMAL_DIGITS] 3                                         |
-|                            3 | 5                         | U+0035 (53)      | **5**                   | 5                           | [Decimal digit][DECIMAL_DIGITS] 5                                         |
-|                            4 | 7                         | U+0037 (54)      | **7**                   | 7                           | [Decimal digit][DECIMAL_DIGITS] 7                                         |
-|                            5 | B                         | U+0042 (66)      | 11                      | **B**                       | [Hexadecimal digit][HEXADECIMAL_DIGITS] B                                 |
-|                            6 | D                         | U+0044 (68)      | 13                      | **D**                       | [Hexadecimal digit][HEXADECIMAL_DIGITS] D                                 |
-|                            7 | H                         | U+0048 (72)      | **17**                  | 11                          | [Base62 digit][BASE62] H for code **17** (decimal)                        |
-|                            8 | J                         | U+004A (74)      | **19**                  | 13                          | [Base62 digit][BASE62] J for code **19** (decimal)                        |
-|                            9 | N                         | U+004E (78)      | **23**                  | 17                          | [Base62 digit][BASE62] N for code **23** (decimal)                        |
-|                           10 | d                         | U+0064 (100)     | **29**                  | 1D                          | [Base64 digit][BASE64] d for code **29** (decimal)                        |
-|                           11 | V                         | U+0076 (118)     | **31**                  | 1F                          | [Base62 digit][BASE62] V for code **31** (decimal)                        |
-|                           12 | b                         | U+0062 (98)      | **37**                  | 25                          | [Base62 digit][BASE62] b for code **37** (decimal)                        |
-|                           13 | f                         | U+0066 (102)     | **41**                  | 29                          | [Base62 digit][BASE62] f for code **41** (decimal)                        |
-|                           14 | r                         | U+0072 (114)     | **43**                  | 2B                          | [Base64 digit][BASE64] r for code **43** (decimal)                        |
-|                           15 | l                         | U+006C (108)     | **47**                  | 2F                          | [Base62 digit][BASE62] l for code **47** (decimal)                        |
-|                           16 | S                         | U+00**53** (83)  | **53**                  | 35                          | [Unicode][UNICODE] char S for code **53** (hexadecimal)                   |
-|                           17 | ß                         | U+00DF (223)     | **59**                  | 3B                          | [EBCDIC 500][EBCDIC_500] char ß for code **59** (hexadecimal)             |
-|                           18 | a                         | U+00**61** (97)  | **61**                  | 3D                          | [Unicode][UNICODE] char a for code **61** (hexadecimal)                   |
-|                           19 | ä                         | U+00E4 (228)     | 67                      | **43**                      | [EBCDIC 500][EBCDIC_500] char ä for code **43** (hexadecimal)             |
-|                           20 | q                         | U+00**71** (113) | **71**                  | 47                          | [Unicode][UNICODE] char q for code **71** (hexadecimal)                   |
-|                           21 | s                         | U+00**73** (115) | **73**                  | 49                          | [Unicode][UNICODE] char s for code **73** (hexadecimal)                   |
-|                           22 | ö                         | U+00F6 (246)     | 79                      | **4F**                      | [EBCDIC.DF.03-DRV][EBCDIC_DF.03-DRV] char ö for code **4F** (hexadecimal) |
-|                           23 | ë                         | U+00EB (235)     | 83                      | **53**                      | [EBCDIC 500][EBCDIC_500] char ë for code **53** (hexadecimal)             |
-|                           24 | i                         | U+0069 (105)     | **89**                  | 59                          | [EBCDIC 500][EBCDIC_500] char i for code **89** (hexadezimal)             |
-|                           25 | ý                         | U+00FD (253)     | 97                      | 61                          | **141**            | Zeichen ý im [EBCDIC 500][EBCDIC_500] Code **141** (dezimal)                |
+| Prime number index (decimal) | ComPriFacNot basic digits | Unicode#         | Value as decimal number | Value as hexadecimal number | Value as octal number | Origin/​inspiration source                                                 |
+|-----------------------------:|:-------------------------:|------------------|------------------------:|----------------------------:|----------------------:|---------------------------------------------------------------------------|
+|                          ./. | 0                         | U+0030 (48)      | **0**                   | 0                           | 0                     | [Decimal digit][DECIMAL_DIGITS] 0                                         |
+|                          ./. | 1                         | U+0031 (49)      | **1**                   | 1                           | 1                     | [Decimal digit][DECIMAL_DIGITS] 1                                         |
+|                            1 | 2                         | U+0032 (50)      | **2**                   | 2                           | 2                     | [Decimal digit][DECIMAL_DIGITS] 2                                         |
+|                            2 | 3                         | U+0033 (51)      | **3**                   | 3                           | 3                     | [Decimal digit][DECIMAL_DIGITS] 3                                         |
+|                            3 | 5                         | U+0035 (53)      | **5**                   | 5                           | 5                     | [Decimal digit][DECIMAL_DIGITS] 5                                         |
+|                            4 | 7                         | U+0037 (54)      | **7**                   | 7                           | 7                     | [Decimal digit][DECIMAL_DIGITS] 7                                         |
+|                            5 | B                         | U+0042 (66)      | 11                      | **B**                       | 13                    | [Hexadecimal digit][HEXADECIMAL_DIGITS] B                                 |
+|                            6 | D                         | U+0044 (68)      | 13                      | **D**                       | 15                    | [Hexadecimal digit][HEXADECIMAL_DIGITS] D                                 |
+|                            7 | H                         | U+0048 (72)      | **17**                  | 11                          | 21                    | [Base62 digit][BASE62] H for code **17** (decimal)                        |
+|                            8 | J                         | U+004A (74)      | **19**                  | 13                          | 23                    | [Base62 digit][BASE62] J for code **19** (decimal)                        |
+|                            9 | N                         | U+004E (78)      | **23**                  | 17                          | 27                    | [Base62 digit][BASE62] N for code **23** (decimal)                        |
+|                           10 | d                         | U+0064 (100)     | **29**                  | 1D                          | 35                    | [Base64 digit][BASE64] d for code **29** (decimal)                        |
+|                           11 | V                         | U+0076 (118)     | **31**                  | 1F                          | 37                    | [Base62 digit][BASE62] V for code **31** (decimal)                        |
+|                           12 | b                         | U+0062 (98)      | **37**                  | 25                          | 45                    | [Base62 digit][BASE62] b for code **37** (decimal)                        |
+|                           13 | f                         | U+0066 (102)     | **41**                  | 29                          | 51                    | [Base62 digit][BASE62] f for code **41** (decimal)                        |
+|                           14 | r                         | U+0072 (114)     | **43**                  | 2B                          | 53                    | [Base64 digit][BASE64] r for code **43** (decimal)                        |
+|                           15 | l                         | U+006C (108)     | **47**                  | 2F                          | 57                    | [Base62 digit][BASE62] l for code **47** (decimal)                        |
+|                           16 | S                         | U+00**53** (83)  | **53**                  | 35                          | 65                    | [Unicode][UNICODE] char S for code **53** (hexadecimal)                   |
+|                           17 | ß                         | U+00DF (223)     | **59**                  | 3B                          | 73                    | [EBCDIC 500][EBCDIC_500] char ß for code **59** (hexadecimal)             |
+|                           18 | a                         | U+00**61** (97)  | **61**                  | 3D                          | 75                    | [Unicode][UNICODE] char a for code **61** (hexadecimal)                   |
+|                           19 | ä                         | U+00E4 (228)     | 67                      | **43**                      | 103                   | [EBCDIC 500][EBCDIC_500] char ä for code **43** (hexadecimal)             |
+|                           20 | q                         | U+00**71** (113) | **71**                  | 47                          | 107                   | [Unicode][UNICODE] char q for code **71** (hexadecimal)                   |
+|                           21 | s                         | U+00**73** (115) | **73**                  | 49                          | 111                   | [Unicode][UNICODE] char s for code **73** (hexadecimal)                   |
+|                           22 | ö                         | U+00F6 (246)     | 79                      | **4F**                      | 117                   | [EBCDIC.DF.03-DRV][EBCDIC_DF.03-DRV] char ö for code **4F** (hexadecimal) |
+|                           23 | ë                         | U+00EB (235)     | 83                      | **53**                      | 123                   | [EBCDIC 500][EBCDIC_500] char ë for code **53** (hexadecimal)             |
+|                           24 | i                         | U+0069 (105)     | **89**                  | 59                          | 131                   | [EBCDIC 500][EBCDIC_500] char i for code **89** (hexadezimal)             |
+|                           25 | ý                         | U+00FD (253)     | 97                      | 61                          | **141**               | [EBCDIC 500][EBCDIC_500] char ý for code **141** (dezimal)                |
 
 ### 2.3  Alias digits ###
 

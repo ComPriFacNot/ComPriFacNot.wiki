@@ -205,7 +205,7 @@ von 2 einschl. bis 97 (dezimal) einschl.
 
 Es werden folgende Grundziffern verwendet (sortiert aufsteigend nach Dezimalwert):
 
-| Primzahl-Index (dezimal) | ComPriFacNot-Grundziffer | Unicode#         | Wert als Dezimalzahl | Wert als Hexadezimalzahl | Wert als Oktalzahl | Ursprung/Inspirationsquelle                                                 |
+| Primzahl-Index (dezimal) | ComPriFacNot-Grundziffer | Unicode#         | Wert als Dezimalzahl | Wert als Hexadezimalzahl | Wert als Oktalzahl | Ursprung/​Inspirationsquelle                                                 |
 |-------------------------:|:------------------------:|------------------|---------------------:|-------------------------:|-------------------:|-----------------------------------------------------------------------------|
 |                      ./. | 0                        | U+0030 (48)      | **0**                | 0                        | 0                  | Ziffer 0 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
 |                      ./. | 1                        | U+0031 (49)      | **1**                | 1                        | 1                  | Ziffer 1 im [Dezimalsystem][DECIMAL_DIGITS]                                 |
