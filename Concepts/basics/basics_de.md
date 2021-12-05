@@ -2,8 +2,8 @@
 
 Language (Sprache): :de: **Deutsch**; [:uk: English](basics_en)
 
-Autor(en): Siehe [Git-Historie](basics_de/_history)
-Version: 2.5, 2021-12-05  
+Autor(en): Siehe [Git-Historie](basics_de/_history)  
+Version: 2.6, 2021-12-05  
 Seit: 1.0, 2021-11-26  
 
 <!-- Maximale Zeilenbreite/Print margin: 100 (Ausnahme: Zeilen mit Tabellen)                     -->

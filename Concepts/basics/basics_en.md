@@ -2,8 +2,8 @@
 
 Language: :uk: **English**; [:de: Deutsch](basics_de)
 
-Author(s): See [Git history](basics_en/_history)
-Version: 3.0, 2021-12-05  
+Author(s): See [Git history](basics_en/_history)  
+Version: 3.1, 2021-12-05  
 Since: 1.0, 2021-11-29
 
 <!--
