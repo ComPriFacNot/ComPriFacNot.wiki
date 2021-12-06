@@ -3,7 +3,7 @@
 :en: Global side bar
 
 @author see git history
-@version 1.7, 2021-12-06
+@version 1.8, 2021-12-06
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -31,7 +31,7 @@
       - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
     - [Our GitHub pages][GITHUB_PAGES]
       - Live demos
-        - [PrimeFactoredIntegerTest: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
+        - [PrimeFactoredInteger​Test: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
 
 - :de: Auf Deutsch
   - Inhalt (Wiki-Seiten)
@@ -43,7 +43,7 @@
   - 🔗 Links
     - [Unsere GitHub-Pages][GITHUB_PAGES]
       - Live-Demos
-        - [PrimeFactoredIntegerTest: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
+        - [PrimeFactoredInteger​Test: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
     - [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
       - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)
