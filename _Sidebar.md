@@ -3,7 +3,7 @@
 :en: Global side bar
 
 @author see git history
-@version 1.6, 2021-12-06
+@version 1.7, 2021-12-06
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -39,7 +39,7 @@
       - [Grundlagen](basics_de)
     - Regularien
       - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
-      - [Verhaltenskodex für Mitwirkende](CODE_OF_CONDUCT)
+      - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
   - 🔗 Links
     - [Unsere GitHub-Pages][GITHUB_PAGES]
       - Live-Demos

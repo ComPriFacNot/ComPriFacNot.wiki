@@ -57,7 +57,7 @@ Since: 1.0, 2021-11-26
   - [Grundlagen](basics_de)
 - Regularien
   - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
-  - [Verhaltenskodex für Mitwirkende](CODE_OF_CONDUCT)
+  - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
 
 ### 2.2  🔗 Links ###
 
