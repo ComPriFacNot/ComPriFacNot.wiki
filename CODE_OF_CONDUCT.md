@@ -3,8 +3,8 @@
 Language: :uk: **English**; the underlying template, perhaps of previous versions so far only,
 is available in [different languages][translations]
 
-Author: See [git history](CODE_OF_CONDUCT/_history)  
-Version: 1.0, 2021-12-06  
+Author(s): See [git history](CODE_OF_CONDUCT/_history)  
+Version: 1.1, 2021-12-06  
 Since: 1.0, 2021-12-06  
 
 <!-- Print margin: 100 columns                                                                   -->
