@@ -3,7 +3,7 @@
 ![Social preview (open graph) card](
   images/ComPriFacNotSocialCard-640x320.png)
 
-Version: 2.4, 2021-12-04  
+Version: 2.5, 2021-12-06  
 Since: 1.0, 2021-11-26
 <!--
 @author see git history
@@ -38,7 +38,9 @@ Since: 1.0, 2021-11-26
 
 - Concepts
   - [Basics](basics_en)
-- [⚖️ License](LICENSE)
+- Regulations
+  - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
+  - [⚖️ License](LICENSE)
 
 ### 1.2  🔗 Links ###
 
@@ -53,7 +55,9 @@ Since: 1.0, 2021-11-26
 
 - Konzepte
   - [Grundlagen](basics_de)
-- [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
+- Regularien
+  - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
+  - [Verhaltenskodex für Mitwirkende](CODE_OF_CONDUCT)
 
 ### 2.2  🔗 Links ###
 

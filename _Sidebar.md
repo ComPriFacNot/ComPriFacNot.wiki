@@ -1,15 +1,18 @@
 <!--
-de: Globale Seitenleiste
-en: Global side bar
+:de: Globale Seitenleiste
+:en: Global side bar
 
 @author see git history
-@version 1.5, 2021-12-04
+@version 1.6, 2021-12-06
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
 <!-- Link IDs BEGIN ... -->
 [GITHUB_PAGES]: https://comprifacnot.github.io/ComPriFacNot
+[GITHUB_PAGES_JS_INTEGER_TEST]: https://comprifacnot.github.io/ComPriFacNot/javascript/PrimeFactoredIntegerTest.htm
 <!-- ... Link IDs END -->
+
+<!-- Print margin: 100 chars                                                                     -->
 
 ![Avatar](images/ComPriFacNotAvatar-100x100.png)
 
@@ -19,20 +22,28 @@ en: Global side bar
   - Content (Wiki pages)
     - Concepts
       - [Basics](basics_en)
-    - [⚖️ License](LICENSE)
+    - Regulations
+      - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
+      - [⚖️ License](LICENSE)
   - 🔗 Links
-    - [GitHub pages][GITHUB_PAGES]
     - [Issues overview](/orgs/ComPriFacNot/projects/1)
       - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
+    - [Our GitHub pages][GITHUB_PAGES]
+      - Live demos
+        - [PrimeFactoredIntegerTest: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
 
 - :de: Auf Deutsch
   - Inhalt (Wiki-Seiten)
     - Konzepte
       - [Grundlagen](basics_de)
-    - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
+    - Regularien
+      - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
+      - [Verhaltenskodex für Mitwirkende](CODE_OF_CONDUCT)
   - 🔗 Links
-    - [GitHub-Pages][GITHUB_PAGES]
+    - [Unsere GitHub-Pages][GITHUB_PAGES]
+      - Live-Demos
+        - [PrimeFactoredIntegerTest: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
     - [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
       - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)
