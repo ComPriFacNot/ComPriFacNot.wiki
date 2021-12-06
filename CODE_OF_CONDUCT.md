@@ -4,7 +4,7 @@ Language: :uk: **English**; the underlying template, perhaps of previous version
 is available in [different languages][translations]
 
 Author(s): See [git history](CODE_OF_CONDUCT/_history)  
-Version: 1.1, 2021-12-06  
+Version: 1.2, 2021-12-06  
 Since: 1.0, 2021-12-06  
 
 <!-- Print margin: 100 columns                                                                   -->
@@ -90,7 +90,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement;
-see [members of Team `CommunityLeaders`](/orgs/ComPriFacNot/teams/community-leaders/members).
+see [members of Team `Community leaders`](/orgs/ComPriFacNot/teams/community-leaders/members).
 
 If
 
