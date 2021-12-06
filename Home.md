@@ -3,15 +3,16 @@
 ![Social preview (open graph) card](
   images/ComPriFacNotSocialCard-640x320.png)
 
-Version: 2.5, 2021-12-06  
+Author(s): See [git history](Home/_history)  
+Version: 2.6, 2021-12-06  
 Since: 1.0, 2021-11-26
-<!--
-@author see git history
--->
 
 <!-- Link IDs BEGIN ... -->
 [GITHUB_PAGES]: https://comprifacnot.github.io/ComPriFacNot
+[GITHUB_PAGES_JS_INTEGER_TEST]: https://comprifacnot.github.io/ComPriFacNot/javascript/PrimeFactoredIntegerTest.htm
 <!-- ... Link IDs END -->
+
+<!-- Print margin: 100 chars                                                                     -->
 
 :uk: [Welcome to the ComPriFacNot Wiki!](#1--uk-in-english)  
 :de: [Herzlich Willkommen im ComPriFacNot Wiki!](#2--de-auf-deutsch)
@@ -45,6 +46,8 @@ Since: 1.0, 2021-11-26
 ### 1.2  🔗 Links ###
 
 - [GitHub pages][GITHUB_PAGES]
+  - Live demos
+    - [PrimeFactoredInteger​Test: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
 - [Issues overview](/orgs/ComPriFacNot/projects/1)
   - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
   - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
@@ -62,6 +65,8 @@ Since: 1.0, 2021-11-26
 ### 2.2  🔗 Links ###
 
 - [GitHub-Pages][GITHUB_PAGES]
+  - Live-Demos
+    - [PrimeFactoredInteger​Test: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
 - [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
   - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
   - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)
