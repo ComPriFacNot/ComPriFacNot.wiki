@@ -1,8 +1,8 @@
 # How to contribute to ComPriFacNot #
 
 Language: :uk: **English**  
-Author(s): see [git history](CONTRIBUTION/_history)  
-Version: 1.0, 2021-12-06  
+Author(s): see [git history](CONTRIBUTING/_history)  
+Version: 1.1, 2021-12-06  
 Since: 1.0, 2021-12-06
 
 Our community is really glad you're reading this, because we need volunteer developers to help this
