@@ -2,7 +2,7 @@
 
 Language: :uk: **English**  
 Author(s): see [git history](CONTRIBUTING/_history)  
-Version: 1.4, 2021-12-06  
+Version: 1.5, 2021-12-06  
 Since: 1.0, 2021-12-06
 
 ## 0  Table of Contents ##
@@ -17,13 +17,14 @@ Since: 1.0, 2021-12-06
       - [3.1.2  Check if duplicate](#312--check-if-duplicate)
     - [3.2  Creation](#32--creation)
   - [4  Work on issues](#4--work-on-issues)
-    - [4.1  Preparation](#41--preparation)
+    - [4.1  Pre-processing](#41--pre-processing)
       - [4.1.1  Assignment](#411--assignment)
       - [4.1.2  Status "In progress"](#412--status-in-progress)
-      - [4.1.3  Changes on Wiki](#413--changes-on-wiki)
-      - [4.1.4  Changes on Code](#414--changes-on-code)
-      - [4.1.5  Test](#415--test)
-      - [4.1.6  Status "Done"](#416--status-done)
+    - [4.2  Processing](#42--processing)
+      - [4.2.1  Changes on Wiki](#421--changes-on-wiki)
+      - [4.2.2  Changes on Code](#422--changes-on-code)
+      - [4.2.3  Test](#423--test)
+    - [4.3  Post-processing](#43--post-processing)
   - [5  Outro](#5--outro)
 
 ## 1  Intro ##
@@ -94,7 +95,7 @@ could improve the understanding of your matter and/or to reproduce/analyse the b
 
 ## 4  Work on issues ##
 
-### 4.1  Preparation ###
+### 4.1  Pre-processing ###
 
 #### 4.1.1  Assignment ####
 
@@ -111,13 +112,15 @@ status of the issue.
 Before you begin, set the status of the issue in the community project to "In progress", so
 that everyone knows that the issue is in progress.
 
-#### 4.1.3  Changes on Wiki ####
+### 4.2  Processing ###
+
+#### 4.2.1  Changes on Wiki ####
 
 The [Wiki](Home) hat its own repository (not the code repository) with only one branch and no
 possibility to switch on a branch protection, so there is no way to protect the changes by a review
 process, so be careful when changing Wiki items.
 
-#### 4.1.4  Changes on Code ####
+#### 4.2.2  Changes on Code ####
 
 The [Code](../) in contrast has the possibility to have two ore more branches (e. g. feature
 branches), and there could be switched on a branch protection on the main branch and a mandatory
@@ -128,12 +131,12 @@ protection and a review process with pull requests. But with a growing number of
 we might possibly use this feature to ensure the code stability and quality. When the time comes,
 this guide will be adjusted accordingly.
 
-#### 4.1.5  Test ####
+#### 4.2.3  Test ####
 
 After committing and pushing your work, test the changes. If the test fails, try to fix the
-bug or problem as quick as possible to avoid new bug issues.
+bug or problem as quick as possible to avoid new bug and/or problem issues.
 
-#### 4.1.6  Status "Done" ####
+### 4.3  Post-processing ###
 
 After successfully test your work, set the status of the issue in the community project to
 "Done", so everyone knows that the issue is done, and finally arrange the issue card in the kanban
