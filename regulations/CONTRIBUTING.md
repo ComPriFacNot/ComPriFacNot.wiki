@@ -2,14 +2,14 @@
 
 Language: :uk: **English**  
 Author(s): see [git history](CONTRIBUTING/_history)  
-Version: 1.2, 2021-12-06  
+Version: 1.4, 2021-12-06  
 Since: 1.0, 2021-12-06
 
 ## 0  Table of Contents ##
 
 - [How to contribute to ComPriFacNot](#how-to-contribute-to-comprifacnot)
   - [0  Table of Contents](#0--table-of-contents)
-  - [1  Introduction](#1--introduction)
+  - [1  Intro](#1--intro)
   - [2  Contribute (ask) questions or ideas](#2--contribute-ask-questions-or-ideas)
   - [3  Contribute issues](#3--contribute-issues)
     - [3.1  Preparation](#31--preparation)
@@ -24,8 +24,9 @@ Since: 1.0, 2021-12-06
       - [4.1.4  Changes on Code](#414--changes-on-code)
       - [4.1.5  Test](#415--test)
       - [4.1.6  Status "Done"](#416--status-done)
+  - [5  Outro](#5--outro)
 
-## 1  Introduction ##
+## 1  Intro ##
 
 Our community is really glad you're reading this, because we need volunteer developers to help this
 project come to fruition.
@@ -53,7 +54,7 @@ And sometimes
 - answers trigger ideas and
 - ideas trigger feature/enhancement requests.
 
-So even a question can be the beginning of something great.
+So even something as simple as a question can be the beginning of something great.
 
 ## 3  Contribute issues ##
 
@@ -138,6 +139,8 @@ After successfully test your work, set the status of the issue in the community 
 "Done", so everyone knows that the issue is done, and finally arrange the issue card in the kanban
 bord view in the "Done" column, so the cards in this column are sort by issue numbers descending.
 
+## 5  Outro ##
+
 Thanks for your contributes in any form.
 
-The ComPriFacNo community.
+The ComPriFacNot community.
