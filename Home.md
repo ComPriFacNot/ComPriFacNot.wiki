@@ -4,7 +4,7 @@
   images/ComPriFacNotSocialCard-640x320.png)
 
 Author(s): See [git history](Home/_history)  
-Version: 2.7, 2021-12-06  
+Version: 2.8, 2021-12-07  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
@@ -40,6 +40,7 @@ Since: 1.0, 2021-11-26
 - Concepts
   - [Basics](basics_en)
 - Regulations
+  - [Contributing guide](CONTRIBUTING)
   - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
   - [⚖️ License](LICENSE)
 
@@ -59,6 +60,7 @@ Since: 1.0, 2021-11-26
 - Konzepte
   - [Grundlagen](basics_de)
 - Regularien
+  - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
   - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
   - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
 

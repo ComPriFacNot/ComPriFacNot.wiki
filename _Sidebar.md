@@ -3,7 +3,7 @@
 :en: Global side bar
 
 @author see git history
-@version 1.8, 2021-12-06
+@version 1.9, 2021-12-07
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -23,6 +23,7 @@
     - Concepts
       - [Basics](basics_en)
     - Regulations
+      - [Contributing guide](CONTRIBUTING)
       - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
       - [⚖️ License](LICENSE)
   - 🔗 Links
@@ -38,6 +39,7 @@
     - Konzepte
       - [Grundlagen](basics_de)
     - Regularien
+      - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
       - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
       - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
   - 🔗 Links
