@@ -3,8 +3,8 @@
 Language (Sprache): :de: **Deutsch**; [:uk: English](basics_en)
 
 Autor(en): Siehe [Git-Historie](basics_de/_history)  
-Version: 2.7, 2021-12-07  
-Seit: 1.0, 2021-11-26  
+Version: 2.8, 2021-12-08  
+Seit: 1.0, 2021-11-26
 
 <!-- Maximale Zeilenbreite/Print margin: 100 (Ausnahme: Zeilen mit Tabellen)                     -->
 
@@ -180,7 +180,7 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
 1. [Dezimalziffern][DECIMAL_DIGITS]
 2. [Hexadezimalziffern][HEXADECIMAL_DIGITS]
-3. [SI-Präfixen][SI_PREFIXES]:
+3. [SI-Präfixe][SI_PREFIXES]:
    1. Binäre (KiBi, MeBi, GiBi, TeBi, PeBi, ExBi, ZeBi und YoBi) mit Großbuchstaben
    2. Dezimale (Kilo, Mega, Giga, Tera, Peta, Exa, Zetta und Yotta) mit Kleinbuchstaben
 4. [Base64][BASE64]
