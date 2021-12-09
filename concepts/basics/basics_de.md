@@ -3,7 +3,7 @@
 Language (Sprache): :de: **Deutsch**; [:uk: English](basics_en)
 
 Autor(en): Siehe [Git-Historie](basics_de/_history)  
-Version: 2.8, 2021-12-08  
+Version: 2.9, 2021-12-09  
 Seit: 1.0, 2021-11-26
 
 <!-- Maximale Zeilenbreite/Print margin: 100 (Ausnahme: Zeilen mit Tabellen)                     -->
@@ -192,22 +192,40 @@ Die Ziffern sind in folgender Reihenfolge von anderen Systemen inspiriert:
 
 ### 2.1  Erste Primzahlen ###
 
-Nachfolgend die ersten 100 Primzahlen.
+Nachfolgend die ersten 200 Primzahlen im Dezimalsystem (unformatiert).
 
 > __ALLE ANGABEN OHNE GEWÄHR!!!__
 
 ```diff
-  2,   3,   5,   7,  11,  13,  17,  19,  23,  29,  31,  37,  41,  43,  47,  53,  59,  61,  67,  71,
- 73,  79,  83,  89,  97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173,
-179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281,
-283, 293, 307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397, 401, 409,
-419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499, 503, 509, 521, 523, 541
+        #…0   #…1   #…2   #…3   #…4   #…5   #…6   #…7   #…8   #…9
+------------------------------------------------------------------
+#00… |          2,    3,    5,    7,   11,   13,   17,   19,   23,
+#01… |   29,   31,   37,   41,   43,   47,   53,   59,   61,   67,
+#02… |   71,   73,   79,   83,   89,   97,  101,  103,  107,  109,
+#03… |  113,  127,  131,  137,  139,  149,  151,  157,  163,  167,
+#04… |  173,  179,  181,  191,  193,  197,  199,  211,  223,  227,
+#05… |  229,  233,  239,  241,  251,  257,  263,  269,  271,  277,
+#06… |  281,  283,  293,  307,  311,  313,  317,  331,  337,  347,
+#07… |  349,  353,  359,  367,  373,  379,  383,  389,  397,  401,
+#08… |  409,  419,  421,  431,  433,  439,  443,  449,  457,  461,
+#09… |  463,  467,  479,  487,  491,  499,  503,  509,  521,  523,
+#10… |  541,  547,  557,  563,  569,  571,  577,  587,  593,  599,
+#11… |  601,  607,  613,  617,  619,  631,  641,  643,  647,  653,
+#12… |  659,  661,  673,  677,  683,  691,  701,  709,  719,  727,
+#13… |  733,  739,  743,  751,  757,  761,  769,  773,  787,  797,
+#14… |  809,  811,  821,  823,  827,  829,  839,  853,  857,  859,
+#15… |  863,  877,  881,  883,  887,  907,  911,  919,  929,  937,
+#16… |  941,  947,  953,  967,  971,  977,  983,  991,  997, 1009,
+#17… | 1013, 1019, 1021, 1031, 1033, 1039, 1049, 1051, 1061, 1063,
+#18… | 1069, 1087, 1091, 1093, 1097, 1103, 1109, 1117, 1123, 1129,
+#19… | 1151, 1153, 1163, 1171, 1181, 1187, 1193, 1201, 1213, 1217,
+#20… | 1223
 ```
 
 ### 2.2  Grundziffern ###
 
-Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 83 Primzahlen][#FIRST_PRIME_NUMBERS]
-von 2 einschl. bis 431 (dezimal) einschl.
+Grundziffern sind 0 und 1 sowie ausschließlich die [ersten 100 Primzahlen][#FIRST_PRIME_NUMBERS]
+von 2 einschl. bis 541 (dezimal) einschl.
 
 Es werden folgende Grundziffern verwendet (sortiert aufsteigend nach Dezimalwert):
 
@@ -298,6 +316,23 @@ Es werden folgende Grundziffern verwendet (sortiert aufsteigend nach Dezimalwert
 |                       81 | `ƣ` (ƣ)                  | U+01A3 (**419**)  | **419**              | 1A3                      | 643                | Zeichen ƣ im [Unicode][UNICODE] Code **419** (dezimal)                      |
 |                       82 | `ƥ` (ƥ)                  | U+01A5 (**421**)  | **421**              | 1A5                      | 645                | Zeichen ƥ im [Unicode][UNICODE] Code **421** (dezimal)                      |
 |                       83 | `ʑ` (ʑ)                  | U+0291 (**657**)  | 431                  | 1AF                      | **657**            | Zeichen ʑ im [Unicode][UNICODE] Code **657** (dezimal)                      |
+|                       84 | `Ʊ` (Ʊ)                  | U+01B1 (**433**)  | **433**              | 1B1                      | 661                | Zeichen Ʊ im [Unicode][UNICODE] Code **433** (dezimal)                      |
+|                       85 | `й` (й)                  | U+0**439** (1081) | **439**              | 1B7                      | 667                | Zeichen й im [Unicode][UNICODE] Code **439** (hexadezimal)                  |
+|                       86 | `ƻ` (ƻ)                  | U+01BB (**443**)  | **443**              | 1BB                      | 673                | Zeichen ƻ im [Unicode][UNICODE] Code **443** (dezimal)                      |
+|                       87 | `щ` (щ)                  | U+0**449** (1097) | **449**              | 1C1                      | 701                | Zeichen щ im [Unicode][UNICODE] Code **449** (hexadezimal)                  |
+|                       88 | `ˇ` (ˇ)                  | U+02C7 (**711**)  | 457                  | 1C9                      | **711**            | Zeichen ˇ im [Unicode][UNICODE] Code **711** (dezimal)                      |
+|                       89 | `Ǎ` (Ǎ)                  | U+01CD (**461**)  | **461**              | 1CD                      | 715                | Zeichen Ǎ im [Unicode][UNICODE] Code **461** (dezimal)                      |
+|                       90 | `ѣ` (ѣ)                  | U+0**463** (1123) | **463**              | 1CF                      | 717                | Zeichen ѣ im [Unicode][UNICODE] Code **463** (hexadezimal)                  |
+|                       91 | `ѧ` (ѧ)                  | U+0**467** (1127) | **467**              | 1D3                      | 723                | Zeichen ѧ im [Unicode][UNICODE] Code **467** (hexadezimal)                  |
+|                       92 | `ǟ` (ǟ)                  | U+01DF (**479**)  | **479**              | 1DF                      | 737                | Zeichen ǟ im [Unicode][UNICODE] Code **479** (dezimal)                      |
+|                       93 | `ǧ` (ǧ)                  | U+01E7 (**487**)  | **487**              | 1E7                      | 747                | Zeichen ǧ im [Unicode][UNICODE] Code **487** (dezimal)                      |
+|                       94 | `ǫ` (ǫ)                  | U+01EB (**491**)  | **491**              | 1EB                      | 753                | Zeichen ǫ im [Unicode][UNICODE] Code **491** (dezimal)                      |
+|                       95 | `ҙ` (ҙ)                  | U+0**499** (1177) | **499**              | 1F3                      | 763                | Zeichen ҙ im [Unicode][UNICODE] Code **499** (hexadezimal)                  |
+|                       96 | `Ƿ` (Ƿ)                  | U+01F7 (**503**)  | **503**              | 1F7                      | 767                | Zeichen Ƿ im [Unicode][UNICODE] Code **503** (dezimal)                      |
+|                       97 | `ǽ` (ǽ)                  | U+01FD (**509**)  | **509**              | 1FD                      | 775                | Zeichen ǽ im [Unicode][UNICODE] Code **509** (dezimal)                      |
+|                       98 | `ԡ` (ԡ)                  | U+0**521** (1313) | **521**              | 209                      | 1011               | Zeichen ԡ im [Unicode][UNICODE] Code **521** (hexadezimal)                  |
+|                       99 | `ȋ` (ȋ)                  | U+020B (**523**)  | **523**              | 20B                      | 1013               | Zeichen ȋ im [Unicode][UNICODE] Code **523** (dezimal)                      |
+|                      100 | `Ћ` (Ћ)                  | U+040B (**1035**) | 541                  | 21D                      | **1035**           | Zeichen Ћ im [Unicode][UNICODE] Code **1.035** (dezimal)                    |
 
 ### 2.3  Aliasziffern ###
 
@@ -395,13 +430,20 @@ für [Grund-][#BASIC_DIGITS] noch [Aliasziffern][#ALIAS_DIGITS] - verwendet:
 | `Ë` (Ë)      | U+00CB (203)                | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] Ё, Unicode# U+0401 (1025)                                                                     |
 | `e` (e)      | U+0065 (101)                | Verwechslungsgefahr mit der [Eulerschen Zahl *e*][E_MATHEMATICAL_CONSTANT] (≈ 2,71828183...)                                                           |
 | `ı` (ı)      | U+0131 (305)                | Verwechslungsgefahr mit den [Grundziffern][#BASIC_DIGITS] 1 und l - Unicode# U+006C (108) -                                                            |
+| `ї` (ї)      | U+0457 (1111)               | Verwechslungsgefahr mit der [Grundziffern][#BASIC_DIGITS] ï - Unicode# U+00EF (239) -                                                                  |
 | `ĳ` (ĳ)      | U+0133 (307)                | Verwechslungsgefahr mit einer Kombination aus der [Grundziffer][#BASIC_DIGITS] i - Unicode# U+0069 (105) - und dem Zeichen j - Unicode# U+006A (106) - |
 | `L` (L)      | U+004C (76)                 | Verwechslungsgefahr mit der [Aliasziffer][#ALIAS_DIGITS] Ⅼ, Unicode# U+216C (8556)                                                                     |
 | `Ľ` (Ľ)      | U+013D (317)                | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] Ĺ, Unicode# U+0139 (313)                                                                      |
+| `ǉ` (ǉ)      | U+01C9 (457)                | Verwechslungsgefahr mit einer Kombination aus der [Grundziffer][#BASIC_DIGITS] l - Unicode# U+006C (108) - und dem Zeichen j - Unicode# U+006A (106) - |
 | `ŉ` (ŉ)      | U+0149 (329)                | Verwechslungsgefahr mit einer Kombination aus einem Apostroph (´) und der [Grundziffer][#BASIC_DIGITS] n, Unicode# U+006E (110)                        |
 | `O` (O)      | U+004F (79)                 | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] 0, Unicode# U+0030 (48)                                                                       |
 | `Ư` (Ư)      | U+01AF (431)                | Verwechslungsgefahr mit einer Kombination aus dem Buchstaben U - Unicode# U+0055 (85) - und einem Apostroph (´)                                        |
-| `б` (б)      | U+0431 (1073)               | Verwechslungsgefahr mit der Ziffer 6 - Unicode# U+0036 (54) -                                                                                          |
+| `ǁ` (ǁ)      | U+01C1 (449)                | Verwechslungsgefahr mit einer Kombination aus zwei senkrechten Strichen (|) - Unicode# U+007C (124) -                                                  |
+| `Ձ` (Ձ)      | U+0541 (1345)               | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] 2 - Unicode# U+0032 (50) -                                                                    |
+| `Ʒ` (Ʒ)      | U+01B7 (439)                | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] 3 - Unicode# U+0033 (51) -                                                                    |
+| `ȝ` (ȝ)      | U+021D (541)                | Verwechslungsgefahr mit der [Grundziffer][#BASIC_DIGITS] 3 - Unicode# U+0033 (51) -                                                                    |
+| `б` (б)      | U+0431 (1073)               | Verwechslungsgefahr mit der [Aliasziffer][#ALIAS_DIGITS] 6 - Unicode# U+0036 (54) -                                                                    |
+| ` ܑ ` ( ܑ)      | U+0711 (1809)               | Kombinierendes Zeichen (Markierung ohne Extrabreite), benötigt ein vorangestelltes Zeichen und kann mit anderen Zeichen verwechselt werden             |
 | `£` (£)      | U+00A3 (163)                | Verwechslungsgefahr mit der britischen Währungseinheit Pfund                                                                                           |
 | `§` (§)      | U+00A7 (167)                | Reserviert für ggf. zukünftige Zwecke                                                                                                                  |
 | `·` (·)      | U+00B7 (183)                | Reserviert für ggf. zukünftige Zwecke                                                                                                                  |

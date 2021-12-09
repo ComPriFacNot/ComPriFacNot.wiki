@@ -3,7 +3,7 @@
 Language: :uk: **English**; [:de: Deutsch](basics_de)
 
 Author(s): See [Git history](basics_en/_history)  
-Version: 3.2, 2021-12-07  
+Version: 3.3, 2021-12-09  
 Since: 1.0, 2021-11-29
 
 <!--
@@ -190,22 +190,40 @@ The digits are inspired from different systems in following order:
 
 ### 2.1  First prime numbers ###
 
-The first 100 prime numbers following.
+The first 200 prime numbers following in the decimal system (unformatted).
 
 > __ALL STATEMENTS WITHOUT GUARANTEE!!!__
 
 ```diff
-  2,   3,   5,   7,  11,  13,  17,  19,  23,  29,  31,  37,  41,  43,  47,  53,  59,  61,  67,  71,
- 73,  79,  83,  89,  97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173,
-179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281,
-283, 293, 307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397, 401, 409,
-419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499, 503, 509, 521, 523, 541
+        #…0   #…1   #…2   #…3   #…4   #…5   #…6   #…7   #…8   #…9
+------------------------------------------------------------------
+#00… |          2,    3,    5,    7,   11,   13,   17,   19,   23,
+#01… |   29,   31,   37,   41,   43,   47,   53,   59,   61,   67,
+#02… |   71,   73,   79,   83,   89,   97,  101,  103,  107,  109,
+#03… |  113,  127,  131,  137,  139,  149,  151,  157,  163,  167,
+#04… |  173,  179,  181,  191,  193,  197,  199,  211,  223,  227,
+#05… |  229,  233,  239,  241,  251,  257,  263,  269,  271,  277,
+#06… |  281,  283,  293,  307,  311,  313,  317,  331,  337,  347,
+#07… |  349,  353,  359,  367,  373,  379,  383,  389,  397,  401,
+#08… |  409,  419,  421,  431,  433,  439,  443,  449,  457,  461,
+#09… |  463,  467,  479,  487,  491,  499,  503,  509,  521,  523,
+#10… |  541,  547,  557,  563,  569,  571,  577,  587,  593,  599,
+#11… |  601,  607,  613,  617,  619,  631,  641,  643,  647,  653,
+#12… |  659,  661,  673,  677,  683,  691,  701,  709,  719,  727,
+#13… |  733,  739,  743,  751,  757,  761,  769,  773,  787,  797,
+#14… |  809,  811,  821,  823,  827,  829,  839,  853,  857,  859,
+#15… |  863,  877,  881,  883,  887,  907,  911,  919,  929,  937,
+#16… |  941,  947,  953,  967,  971,  977,  983,  991,  997, 1009,
+#17… | 1013, 1019, 1021, 1031, 1033, 1039, 1049, 1051, 1061, 1063,
+#18… | 1069, 1087, 1091, 1093, 1097, 1103, 1109, 1117, 1123, 1129,
+#19… | 1151, 1153, 1163, 1171, 1181, 1187, 1193, 1201, 1213, 1217,
+#20… | 1223
 ```
 
 ### 2.2  Basic digits ###
 
-Basic digits are 0 und 1 and explicitly the [first 83 prime numbers][#FIRST_PRIME_NUMBERS]
-from 2 inclusive to 431 (decimal) inclusive.
+Basic digits are 0 und 1 and explicitly the [first 100 prime numbers][#FIRST_PRIME_NUMBERS]
+from 2 inclusive to 541 (decimal) inclusive.
 
 Following basic digits are used:
 
@@ -296,6 +314,23 @@ Following basic digits are used:
 |                           81 | `ƣ` (ƣ)                   | U+01A3 (**419**)  | **419**                 | 1A3                         | 643                   | [Unicode][UNICODE] char ƣ for code **419** (decimal)                      |
 |                           82 | `ƥ` (ƥ)                   | U+01A5 (**421**)  | **421**                 | 1A5                         | 645                   | [Unicode][UNICODE] char ƥ for code **421** (decimal)                      |
 |                           83 | `ʑ` (ʑ)                   | U+0291 (**657**)  | 431                     | 1AF                         | **657**               | [Unicode][UNICODE] char ʑ for code **657** (decimal)                      |
+|                           84 | `Ʊ` (Ʊ)                   | U+01B1 (**433**)  | **433**                 | 1B1                         | 661                   | [Unicode][UNICODE] char Ʊ for code **433** (decimal)                      |
+|                           85 | `й` (й)                   | U+0**439** (1081) | **439**                 | 1B7                         | 667                   | [Unicode][UNICODE] char й for code **439** (hexadecimal)                  |
+|                           86 | `ƻ` (ƻ)                   | U+01BB (**443**)  | **443**                 | 1BB                         | 673                   | [Unicode][UNICODE] char ƻ for code **443** (decimal)                      |
+|                           87 | `щ` (щ)                   | U+0**449** (1097) | **449**                 | 1C1                         | 701                   | [Unicode][UNICODE] char щ for code **449** (hexadecimal)                  |
+|                           88 | `ˇ` (ˇ)                   | U+02C7 (**711**)  | 457                     | 1C9                         | **711**               | [Unicode][UNICODE] char ˇ for code **711** (decimal)                      |
+|                           89 | `Ǎ` (Ǎ)                   | U+01CD (**461**)  | **461**                 | 1CD                         | 715                   | [Unicode][UNICODE] char Ǎ for code **461** (decimal)                      |
+|                           90 | `ѣ` (ѣ)                   | U+0**463** (1123) | **463**                 | 1CF                         | 717                   | [Unicode][UNICODE] char ѣ for code **463** (hexadecimal)                  |
+|                           91 | `ѧ` (ѧ)                   | U+0**467** (1127) | **467**                 | 1D3                         | 723                   | [Unicode][UNICODE] char ѧ for code **467** (hexadecimal)                  |
+|                           92 | `ǟ` (ǟ)                   | U+01DF (**479**)  | **479**                 | 1DF                         | 737                   | [Unicode][UNICODE] char ǟ for code **479** (decimal)                      |
+|                           93 | `ǧ` (ǧ)                   | U+01E7 (**487**)  | **487**                 | 1E7                         | 747                   | [Unicode][UNICODE] char ǧ for code **487** (decimal)                      |
+|                           94 | `ǫ` (ǫ)                   | U+01EB (**491**)  | **491**                 | 1EB                         | 753                   | [Unicode][UNICODE] char ǫ for code **491** (decimal)                      |
+|                           95 | `ҙ` (ҙ)                   | U+0**499** (1177) | **499**                 | 1F3                         | 763                   | [Unicode][UNICODE] char ҙ for code **499** (hexadecimal)                  |
+|                           96 | `Ƿ` (Ƿ)                   | U+01F7 (**503**)  | **503**                 | 1F7                         | 767                   | [Unicode][UNICODE] char Ƿ for code **503** (decimal)                      |
+|                           97 | `ǽ` (ǽ)                   | U+01FD (**509**)  | **509**                 | 1FD                         | 775                   | [Unicode][UNICODE] char ǽ for code **509** (decimal)                      |
+|                           98 | `ԡ` (ԡ)                   | U+0**521** (1313) | **521**                 | 209                         | 1011                  | [Unicode][UNICODE] char ԡ for code **521** (hexadecimal)                  |
+|                           99 | `ȋ` (ȋ)                   | U+020B (**523**)  | **523**                 | 20B                         | 1013                  | [Unicode][UNICODE] char ȋ for code **523** (decimal)                      |
+|                          100 | `Ћ` (Ћ)                   | U+040B (**1035**) | 541                     | 21D                         | **1035**              | [Unicode][UNICODE] char Ћ for code **1,035** (decimal)                    |
 
 ### 2.3  Alias digits ###
 
@@ -312,7 +347,7 @@ an [alias digit][#ALIAS_DIGITS], can be substituted by two ore more
 and [basic digits][#BASIC_DIGITS]: The decimal number 20 has the ComPriFacNot
 [basic number][#BASIC_NUMBERS] 52², and both for 52 → A and for 2² → 4 there is respectively an
 [alias digit][#ALIAS_DIGITS], so there are two [extended numbers][#EXTENDED_NUMBERS],
-namely A2 und 54.
+namely A2 and 54.
 
 It's recommended, on substituting of [basic numbers][#BASIC_NUMBERS] by
 [extended numbers][#EXTENDED_NUMBERS] to process the aliases list in descending order - sort by the
@@ -392,19 +427,26 @@ neither as [Basic][#BASIC_DIGITS] nor as [Alias digits][#ALIAS_DIGITS]:
 | `Ë` (Ë)     | U+00CB (203)                | Risk of confusion with the [Basic digit][#BASIC_DIGITS] Ё, Unicode# U+0401 (1025)                                                              |
 | `e` (e)     | U+0065 (101)                | Risk of confusion with the [Mathematical constant *e*][E_MATHEMATICAL_CONSTANT] (≈ 2,71828183...)                                              |
 | `ı` (ı)     | U+0131 (305)                | Risk of confusion with the [Basic digits][#BASIC_DIGITS] 1 and l - Unicode# U+006C (108) -                                                     |
+| `ї` (ї)     | U+0457 (1111)               | Risk of confusion with the [Basic digits][#BASIC_DIGITS] ï - Unicode# U+00EF (239) -                                                           |
 | `ĳ` (ĳ)     | U+0133 (307)                | Risk of confusion with a combination of the [Basic digits][#BASIC_DIGITS] i - Unicode# U+0069 (105) - and the char j - Unicode# U+006A (106) - |
 | `L` (L)     | U+004C (76)                 | Risk of confusion with the [Alias digit][#ALIAS_DIGITS] Ⅼ, Unicode# U+216C (8556)                                                              |
 | `Ľ` (Ľ)     | U+013D (317)                | Risk of confusion with the [Basic digit][#BASIC_DIGITS] Ĺ, Unicode# U+0139 (313)                                                               |
+| `ǉ` (ǉ)     | U+01C9 (457)                | Risk of confusion with the [Basic digit][#BASIC_DIGITS] l - Unicode# U+006C (108) - and the char j - Unicode# U+006A (106) -                   |
 | `ŉ` (ŉ)     | U+0149 (329)                | Risk of confusion with a combination of an apostroph (´) and the [Basic digit][#BASIC_DIGITS] n, Unicode# U+006E (110)                         |
 | `O` (O)     | U+004F (79)                 | Risk of confusion with the [Basic digit][#BASIC_DIGITS] 0, Unicode# U+0030 (48)                                                                |
 | `Ư` (Ư)     | U+01AF (431)                | Risk of confusion with a combination of the letter U - Unicode# U+0055 (85) - and an apostroph (´)                                             |
-| `б` (б)     | U+0431 (1073)               | Risk of confusion with the digit 6 - Unicode# U+0036 (54) -                                                                                    |
+| `Ձ` (Ձ)     | U+0541 (1345)               | Risk of confusion with the [Basic digit][#BASIC_DIGITS] 2 - Unicode# U+0032 (50) -                                                             |
+| `Ʒ` (Ʒ)     | U+01B7 (439)                | Risk of confusion with the [Basic digit][#BASIC_DIGITS] 3 - Unicode# U+0033 (51) -                                                             |
+| `ȝ` (ȝ)     | U+021D (541)                | Risk of confusion with the [Basic digit][#BASIC_DIGITS] 3 - Unicode# U+0033 (51) -                                                             |
+| `ǁ` (ǁ)     | U+01C1 (449)                | Risk of confusion with a combination of two pipes (|) - Unicode# U+007C (124) -                                                                |
+| `б` (б)     | U+0431 (1073)               | Risk of confusion with the [Alias digit][#ALIAS_DIGITS] 6 - Unicode# U+0036 (54) -                                                             |
+| ` ܑ ` ( ܑ)     | U+0711 (1809)               | Combining char (markup without extra width), needs a preceiding char and can be confused with other chars                                      |
 | `£` (£)     | U+00A3 (163)                | Risk of confusion with the Britain currency unit pound                                                                                         |
 | `§` (§)     | U+00A7 (167)                | Reserved for possibly future use                                                                                                               |
 | `·` (·)     | U+00B7 (183)                | Reserved for possibly future use                                                                                                               |
 | `µ` (µ)     | U+00B5 (181)                | Reserved for possibly future use                                                                                                               |
 | `¿` (¿)     | U+00BF (191)                | Reserved for possibly future use                                                                                                               |
-| *diverse*   | U+0300 (768) - U+036F (879) | Combining diakcitical chars need a preceding char and can be confused with other chars                                                         |
+| *diverse*   | U+0300 (768) - U+036F (879) | Combining diacritical chars need a preceding char and can be confused with other chars                                                         |
 | *invisible* | U+00AD (173)                | Char (soft hyphen) is visible in few editors only                                                                                              |
 
 ## 3  Bases ##
