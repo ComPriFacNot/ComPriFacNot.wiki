@@ -3,7 +3,7 @@
 Language (Sprache): :de: **Deutsch**; [:uk: English](basics_en)
 
 Autor(en): Siehe [Git-Historie](basics_de/_history)  
-Version: 2.9, 2021-12-09  
+Version: 3.0, 2021-12-09  
 Seit: 1.0, 2021-11-26
 
 <!-- Maximale Zeilenbreite/Print margin: 100 (Ausnahme: Zeilen mit Tabellen)                     -->
@@ -198,7 +198,7 @@ Nachfolgend die ersten 200 Primzahlen im Dezimalsystem (unformatiert).
 
 ```diff
         #…0   #…1   #…2   #…3   #…4   #…5   #…6   #…7   #…8   #…9
-------------------------------------------------------------------
+:----:------:-----:-----:-----:-----:-----:-----:-----:-----:-----:
 #00… |          2,    3,    5,    7,   11,   13,   17,   19,   23,
 #01… |   29,   31,   37,   41,   43,   47,   53,   59,   61,   67,
 #02… |   71,   73,   79,   83,   89,   97,  101,  103,  107,  109,
