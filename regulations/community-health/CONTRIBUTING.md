@@ -2,7 +2,7 @@
 
 Language: :uk: **English**  
 Author(s): see [git history](CONTRIBUTING/_history)  
-Version: 1.6, 2021-12-10  
+Version: 1.7, 2021-12-10  
 Since: 1.0, 2021-12-06
 
 ## 0  Table of Contents ##
@@ -158,7 +158,7 @@ There are two known ways to achieve this:
 ##### 4.2.2.2  Create pull request #####
 
 If you finished your work for the issue and have tested, commited to the topic branch and pushed to
-origin, [create a pull request](/ComPriFacNot/ComPriFacNot/compare) from your topic branch into the
+GitHub, [create a pull request](/ComPriFacNot/ComPriFacNot/compare) from your topic branch into the
 main branch and link this pull request with the concerning/underlying issue. Self-assign the pull
 request and choose a reviewer. In the text of the pull request use additionally @mention to create
 an automated mail to the reviewer. Optionally and/or in urgend cases you can send him a small info
