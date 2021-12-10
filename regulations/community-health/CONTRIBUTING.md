@@ -2,7 +2,7 @@
 
 Language: :uk: **English**  
 Author(s): see [git history](CONTRIBUTING/_history)  
-Version: 1.5, 2021-12-06  
+Version: 1.6, 2021-12-10  
 Since: 1.0, 2021-12-06
 
 ## 0  Table of Contents ##
@@ -19,11 +19,13 @@ Since: 1.0, 2021-12-06
   - [4  Work on issues](#4--work-on-issues)
     - [4.1  Pre-processing](#41--pre-processing)
       - [4.1.1  Assignment](#411--assignment)
-      - [4.1.2  Status "In progress"](#412--status-in-progress)
+      - [4.1.2  Status "▶ In progress"](#412--status--in-progress)
     - [4.2  Processing](#42--processing)
       - [4.2.1  Changes on Wiki](#421--changes-on-wiki)
       - [4.2.2  Changes on Code](#422--changes-on-code)
-      - [4.2.3  Test](#423--test)
+        - [4.2.2.1  Create topic branch](#4221--create-topic-branch)
+        - [4.2.2.2  Create pull request](#4222--create-pull-request)
+      - [4.2.3  Validate](#423--validate)
     - [4.3  Post-processing](#43--post-processing)
   - [5  Outro](#5--outro)
 
@@ -107,10 +109,20 @@ overtake request within a reasonable time (minimum one week), contact one ore mo
 [community leaders](/orgs/ComPriFacNot/teams/community-leaders/members) to clarify the assignment
 status of the issue.
 
-#### 4.1.2  Status "In progress" ####
+#### 4.1.2  Status "▶ In progress" ####
 
-Before you begin, set the status of the issue in the community project to "In progress", so
+Before you begin, set the status of the issue in the
+[community project](/orgs/ComPriFacNot/projects/1) to "▶ In progress", so
 that everyone knows that the issue is in progress.
+
+There are three known ways to achieve this:
+
+- In the [table view](/orgs/ComPriFacNot/projects/1/views/1) in the column "Status" you can alter
+  the status of the issue to "▶ In progress"
+- In the [kanban board view](/orgs/ComPriFacNot/projects/1/views/4) you can move the issue card
+  to the column with the status "▶ In progress"
+- In an issue on the right side in the field group "Projects" you can alter the status to
+  "▶ In progress"
 
 ### 4.2  Processing ###
 
@@ -122,25 +134,55 @@ process, so be careful when changing Wiki items.
 
 #### 4.2.2  Changes on Code ####
 
-The [Code](../) in contrast has the possibility to have two ore more branches (e. g. feature
-branches), and there could be switched on a branch protection on the main branch and a mandatory
-review process with pull requests.
+The [Code](../) in contrast has the possibility to have two ore more branches (e. g. topic
+branches). The main branch is write protected and can updated by pull requests only.
 
-Because of the currently still manageable amount of community members, there is no need for a branch
-protection and a review process with pull requests. But with a growing number of community members,
-we might possibly use this feature to ensure the code stability and quality. When the time comes,
-this guide will be adjusted accordingly.
+To change code you must create a topic branch first and merge the changes by a pull request into the
+main branch afterwards.
 
-#### 4.2.3  Test ####
+##### 4.2.2.1  Create topic branch #####
 
-After committing and pushing your work, test the changes. If the test fails, try to fix the
-bug or problem as quick as possible to avoid new bug and/or problem issues.
+There are two known ways to achieve this:
+
+- On the [code root](../) click on the branches drop-down, in the field with the placeholder
+  "Find or create a branch..." enter the name of the topic branch:  
+  &lt;Your-GitHub-Name&gt;/issue&lt;Number of the issue&gt; (e. g. `Maria-Smith/issue4711`) -
+  template is the main branch always (no topic branches from other topic branches!)
+  After creating the topic branch fetch and checkout the topic branch locally.
+- If you work with the Microsoft VisualStudio Code (VSCode) editor, there is a extension
+  "GitHub Pull Requests and Issues" from GitHub. If you have installed, activated and configured
+  this, you can directly create the topic branch locally from the issues list in your editor.
+  The topic branch is created locally only at first, but after your first commit and push to remote,
+  the topic branch is created on GitHub also.
+
+##### 4.2.2.2  Create pull request #####
+
+If you finished your work for the issue and have tested, commited to the topic branch and pushed to
+origin, [create a pull request](/ComPriFacNot/ComPriFacNot/compare) from your topic branch into the
+main branch and link this pull request with the concerning/underlying issue. Self-assign the pull
+request and choose a reviewer. In the text of the pull request use additionally @mention to create
+an automated mail to the reviewer. Optionally and/or in urgend cases you can send him a small info
+e. g. via E-Mail, WhatsApp and/or Signal. Then set the status of the issue in the community
+project to "⏹ Pull request pending" (analog to [▶ In progress](#412--status--in-progress)).
+
+After the reviewer reviewed and approved your pull request, you can submit the pull request an
+merge the branches.
+
+Afterwards delete the topic branch (if not automatically done by the merge process).
+
+#### 4.2.3  Validate ####
+
+Some changes (e. g. GitHub pages) will become visible at the time when the main branch is updated.
+Validate these changes timely. If the validation fails, try to fix the bug or problem as quick as
+possible to avoid new bug and/or problem issues.
 
 ### 4.3  Post-processing ###
 
-After successfully test your work, set the status of the issue in the community project to
-"Done", so everyone knows that the issue is done, and finally arrange the issue card in the kanban
-bord view in the "Done" column, so the cards in this column are sort by issue numbers descending.
+After successfully validating your work, set the status of the issue in the community project to
+"✅ Done" (analog to [▶ In progress](#412--status--in-progress)), so everyone knows that the issue
+is done, and finally arrange the issue card in the
+[kanban board view](/orgs/ComPriFacNot/projects/1/views/4) in the "✅ Done" column, so that the
+cards in this column are sort by issue numbers descending.
 
 ## 5  Outro ##
 

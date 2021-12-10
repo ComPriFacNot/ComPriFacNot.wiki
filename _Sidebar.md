@@ -1,9 +1,9 @@
 <!--
-:de: Globale Seitenleiste
-:en: Global side bar
+:en: Global side bar.
+:de: Globale Seitenleiste.
 
 @author see git history
-@version 1.9, 2021-12-07
+@version 2.0, 2021-12-10
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -14,20 +14,21 @@
 
 <!-- Print margin: 100 chars                                                                     -->
 
-![Avatar](images/ComPriFacNotAvatar-100x100.png)
+![Avatar](images/ComPriFacNotAvatarTransparentBackground-100x100.png)
 
 [🏠](Home)
 
 - :uk: In English
-  - Content (Wiki pages)
+  - 📃 Content (Wiki pages)
     - Concepts
       - [Basics](basics_en)
-    - Regulations
-      - [Contributing guide](CONTRIBUTING)
-      - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
-      - [⚖️ License](LICENSE)
+    - ⚖️ Regulations
+      - 👨‍👩‍👧‍👦 Community health
+        - [Contributing guide](CONTRIBUTING)
+        - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
+      - [License](LICENSE)
   - 🔗 Links
-    - [Issues overview](/orgs/ComPriFacNot/projects/1)
+    - [Project management](/orgs/ComPriFacNot/projects/1)
       - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
     - [Our GitHub pages][GITHUB_PAGES]
@@ -35,17 +36,18 @@
         - [PrimeFactoredInteger​Test: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
 
 - :de: Auf Deutsch
-  - Inhalt (Wiki-Seiten)
+  - 📃 Inhalt (Wiki-Seiten)
     - Konzepte
       - [Grundlagen](basics_de)
-    - Regularien
-      - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
-      - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
-      - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
+    - ⚖️ Regularien
+      - 👨‍👩‍👧‍👦 Gemeinschaftswohl
+        - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
+        - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
+      - [Lizenzbestimmungen (englisch)](LICENSE)
   - 🔗 Links
     - [Unsere GitHub-Pages][GITHUB_PAGES]
       - Live-Demos
         - [PrimeFactoredInteger​Test: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
-    - [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
+    - [Projektmanagement](/orgs/ComPriFacNot/projects/1)
       - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)

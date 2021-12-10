@@ -4,7 +4,7 @@
   images/ComPriFacNotSocialCard-640x320.png)
 
 Author(s): See [git history](Home/_history)  
-Version: 2.8, 2021-12-07  
+Version: 2.9, 2021-12-10  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
@@ -25,28 +25,29 @@ Since: 1.0, 2021-11-26
 - [Welcome to the ComPriFacNot Wiki](#welcome-to-the-comprifacnot-wiki)
   - [0  Table of content](#0--table-of-content)
   - [1  :uk: In English](#1--uk-in-english)
-    - [1.1  Content (Wiki pages)](#11--content-wiki-pages)
+    - [1.1  📃 Content (Wiki pages)](#11---content-wiki-pages)
     - [1.2  🔗 Links](#12---links)
   - [2  :de: Auf Deutsch](#2--de-auf-deutsch)
-    - [2.1  Inhalt (Wiki-Seiten)](#21--inhalt-wiki-seiten)
+    - [2.1  📃 Inhalt (Wiki-Seiten)](#21---inhalt-wiki-seiten)
     - [2.2  🔗 Links](#22---links)
 
 <!-- TOC end -->
 
 ## 1  :uk: In English ##
 
-### 1.1  Content (Wiki pages) ###
+### 1.1  📃 Content (Wiki pages) ###
 
 - Concepts
   - [Basics](basics_en)
-- Regulations
-  - [Contributing guide](CONTRIBUTING)
-  - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
-  - [⚖️ License](LICENSE)
+- ⚖️ Regulations
+  - 👨‍👩‍👧‍👦 Community health
+    - [Contributing guide](CONTRIBUTING)
+    - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
+  - [License](LICENSE)
 
 ### 1.2  🔗 Links ###
 
-- [Issues overview](/orgs/ComPriFacNot/projects/1)
+- [Project management](/orgs/ComPriFacNot/projects/1)
   - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
   - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
 - [Our GitHub pages][GITHUB_PAGES]
@@ -55,20 +56,21 @@ Since: 1.0, 2021-11-26
 
 ## 2  :de: Auf Deutsch ##
 
-### 2.1  Inhalt (Wiki-Seiten) ###
+### 2.1  📃 Inhalt (Wiki-Seiten) ###
 
 - Konzepte
   - [Grundlagen](basics_de)
-- Regularien
-  - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
-  - [⚖️ Lizenzbestimmungen (englisch)](LICENSE)
-  - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
+- ⚖️ Regularien
+  - 👨‍👩‍👧‍👦 Gemeinschaftswohl
+    - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
+    - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
+  - [Lizenzbestimmungen (englisch)](LICENSE)
 
 ### 2.2  🔗 Links ###
 
 - [Unsere GitHub-Pages][GITHUB_PAGES]
   - Live-Demos
     - [PrimeFactoredInteger​Test: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
-- [Vorgangsübersicht](/orgs/ComPriFacNot/projects/1)
+- [Projektmanagement](/orgs/ComPriFacNot/projects/1)
   - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
   - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)
