@@ -159,10 +159,10 @@ There are two known ways to achieve this:
 
 If you finished your work for the issue and have tested, commited to the topic branch and pushed to
 GitHub, [create a pull request](/ComPriFacNot/ComPriFacNot/compare) from your topic branch into the
-main branch and link this pull request with the concerning/underlying issue. Self-assign the pull
-request and choose a reviewer. In the text of the pull request use additionally @mention to create
-an automated mail to the reviewer. Optionally and/or in urgend cases you can send him a small info
-e. g. via E-Mail, WhatsApp and/or Signal. Then set the status of the issue in the community
+main branch and link this pull request with the related/concerning/underlying issue. Self-assign the
+pull request and choose a reviewer. In the text of the pull request use additionally @mention to
+create an automated mail to the reviewer. Optionally and/or in urgend cases you can send him a small
+info e. g. via E-Mail, WhatsApp and/or Signal. Then set the status of the issue in the community
 project to "⏹ Pull request pending" (analog to [▶ In progress](#412--status--in-progress)).
 
 After the reviewer reviewed and approved your pull request, you can submit the pull request an
