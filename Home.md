@@ -4,7 +4,7 @@
   images/ComPriFacNotSocialCard-640x320.png)
 
 Author(s): See [git history](Home/_history)  
-Version: 3.0, 2021-12-12  
+Version: 3.1, 2021-12-12  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
@@ -41,7 +41,7 @@ Since: 1.0, 2021-11-26
   - [Basics](basics_en)
 - ⚖️ Regulations
   - Code conventions
-    - [JavaScript and TypeScript](JavaScript_and_TypeScript_code_conventions)
+    - [JavaScript and TypeScript](JavaScript-and-TypeScript-code-conventions)
   - 👨‍👩‍👧‍👦 Community health
     - [Contributing guide](CONTRIBUTING)
     - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
@@ -67,7 +67,7 @@ Since: 1.0, 2021-11-26
     - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
     - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
   - Kode-Konventionen
-    - [JavaScript and TypeScript](JavaScript_and_TypeScript_code_conventions)
+    - [JavaScript and TypeScript](JavaScript-and-TypeScript-code-conventions)
   - [Lizenzbestimmungen (englisch)](LICENSE)
 
 ### 2.2  🔗 Links ###

@@ -1,7 +1,7 @@
 # JavaScript and TypeScript code conventions #
 
 Author(s): see [git history](JavaScript_and_TypeScript_code_conventions.md/_history)  
-Version: 1.0, 2021-12-12  
+Version: 1.1, 2021-12-12  
 Since: 1.0, 2021-12-12
 
 <!-- Print margin: 100 columns                                                                   -->

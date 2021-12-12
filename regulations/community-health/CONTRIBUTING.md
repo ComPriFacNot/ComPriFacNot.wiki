@@ -163,7 +163,7 @@ Do the actually programming and/or coding to resolve the issue.
 Some programming languages have code conventions yet. If so, they have to be followed to avoid
 rejections by the code reviewers:
 
-- [JavaScript and TypeScript code conventions](JavaScript_and_TypeScript_code_conventions)
+- [JavaScript and TypeScript code conventions](JavaScript-and-TypeScript-code-conventions)
 
 ##### 4.2.2.3  Create pull request #####
 
