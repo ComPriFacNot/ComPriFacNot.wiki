@@ -1,7 +1,7 @@
 # JavaScript and TypeScript code conventions #
 
 Author(s): see [git history](JavaScript-and-TypeScript-code-conventions/_history)  
-Version: 1.3, 2021-12-12  
+Version: 1.4, 2021-12-12  
 Since: 1.0, 2021-12-12
 
 <!-- Print margin: 100 columns                                                                   -->
@@ -23,6 +23,8 @@ Since: 1.0, 2021-12-12
     - [2.2  Global constant fields](#22--global-constant-fields)
     - [2.3  Prefixes](#23--prefixes)
     - [2.4  Exceptions](#24--exceptions)
+      - [2.4.1  Derived logic from variable/field name](#241--derived-logic-from-variablefield-name)
+      - [2.4.2  Loop variables](#242--loop-variables)
   - [3  `const`, `let` and `var`](#3--const-let-and-var)
   - [4  `public`, `protected`, `private`](#4--public-protected-private)
   - [5  Data encapsluation (getter/setter)](#5--data-encapsluation-gettersetter)
@@ -152,9 +154,16 @@ class DemoClass {
 
 ### 2.4  Exceptions ###
 
+#### 2.4.1  Derived logic from variable/field name ####
+
 If the code uses logic that requires direct field access and/or derives something from the field
 names, and the prefixes disturb something, the prefixes can be omitted. In these cases the
 exception is to document in comment.
+
+#### 2.4.2  Loop variables ####
+
+The prefixes for local/block-level variables can be omitted in `for`-loops for the loop variables,
+e. g. `for (let i = 0; i < 10; i++) ...`.
 
 ## 3  `const`, `let` and `var` ##
 
