@@ -3,7 +3,7 @@
 :de: Globale Seitenleiste.
 
 @author see git history
-@version 2.0, 2021-12-10
+@version 2.1, 2021-12-12
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -23,6 +23,8 @@
     - Concepts
       - [Basics](basics_en)
     - ⚖️ Regulations
+      - Code conventions
+        - [JavaScript and TypeScript](JavaScript_and_TypeScript_code_conventions)
       - 👨‍👩‍👧‍👦 Community health
         - [Contributing guide](CONTRIBUTING)
         - [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT)
@@ -43,6 +45,8 @@
       - 👨‍👩‍👧‍👦 Gemeinschaftswohl
         - [Anleitung zum Mitmachen (englisch)](CONTRIBUTING)
         - [Verhaltenskodex für Mitwirkende (englisch)](CODE_OF_CONDUCT)
+      - Kode-Konventionen
+        - [JavaScript and TypeScript](JavaScript_and_TypeScript_code_conventions)
       - [Lizenzbestimmungen (englisch)](LICENSE)
   - 🔗 Links
     - [Unsere GitHub-Pages][GITHUB_PAGES]

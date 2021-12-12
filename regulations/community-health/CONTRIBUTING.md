@@ -2,7 +2,7 @@
 
 Language: :uk: **English**  
 Author(s): see [git history](CONTRIBUTING/_history)  
-Version: 1.7, 2021-12-10  
+Version: 1.8, 2021-12-12  
 Since: 1.0, 2021-12-06
 
 ## 0  Table of Contents ##
@@ -24,7 +24,8 @@ Since: 1.0, 2021-12-06
       - [4.2.1  Changes on Wiki](#421--changes-on-wiki)
       - [4.2.2  Changes on Code](#422--changes-on-code)
         - [4.2.2.1  Create topic branch](#4221--create-topic-branch)
-        - [4.2.2.2  Create pull request](#4222--create-pull-request)
+        - [4.2.2.2  Programming and coding](#4222--programming-and-coding)
+        - [4.2.2.3  Create pull request](#4223--create-pull-request)
       - [4.2.3  Validate](#423--validate)
     - [4.3  Post-processing](#43--post-processing)
   - [5  Outro](#5--outro)
@@ -155,7 +156,16 @@ There are two known ways to achieve this:
   The topic branch is created locally only at first, but after your first commit and push to remote,
   the topic branch is created on GitHub also.
 
-##### 4.2.2.2  Create pull request #####
+##### 4.2.2.2  Programming and coding #####
+
+Do the actually programming and/or coding to resolve the issue.
+
+Some programming languages have code conventions yet. If so, they have to be followed to avoid
+rejections by the code reviewers:
+
+- [JavaScript and TypeScript code conventions](JavaScript_and_TypeScript_code_conventions)
+
+##### 4.2.2.3  Create pull request #####
 
 If you finished your work for the issue and have tested, commited to the topic branch and pushed to
 GitHub, [create a pull request](/ComPriFacNot/ComPriFacNot/compare) from your topic branch into the
