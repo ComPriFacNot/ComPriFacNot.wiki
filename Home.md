@@ -4,7 +4,7 @@
   images/ComPriFacNotSocialCard-640x320.png)
 
 Author(s): See [git history](Home/_history)  
-Version: 3.2, 2021-12-12  
+Version: 3.3, 2021-12-19  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
@@ -39,6 +39,8 @@ Since: 1.0, 2021-11-26
 
 - Concepts
   - [Basics](basics_en)
+- 🎓 Guides
+  - [Execute the HTML/JavaScript-Content on a local server](guide-local-server_en)
 - ⚖️ Regulations
   - Code conventions
     - [JavaScript and TypeScript](JavaScript-and-TypeScript-code-conventions)
@@ -57,6 +59,8 @@ Since: 1.0, 2021-11-26
 
 ### 2.1  📃 Inhalt (Wiki-Seiten) ###
 
+- 🎓 Anleitungen
+  - [Ausführen der HTML/JavaScript-Inhalte auf einem lokalen Server](guide-local-server_de)
 - Konzepte
   - [Grundlagen](basics_de)
 - ⚖️ Regularien

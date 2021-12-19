@@ -22,6 +22,8 @@
   - 📃 Content (Wiki pages)
     - Concepts
       - [Basics](basics_en)
+    - 🎓 Guides
+      - [Execute the HTML/JavaScript-Content on a local server](guide-local-server_en)
     - ⚖️ Regulations
       - Code conventions
         - [JavaScript and TypeScript](JavaScript-and-TypeScript-code-conventions)
@@ -36,6 +38,8 @@
 
 - :de: Auf Deutsch
   - 📃 Inhalt (Wiki-Seiten)
+    - 🎓 Anleitungen
+      - [Ausführen der HTML/JavaScript-Inhalte auf einem lokalen Server](guide-local-server_de)
     - Konzepte
       - [Grundlagen](basics_de)
     - ⚖️ Regularien
