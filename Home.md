@@ -4,7 +4,7 @@
   images/ComPriFacNotSocialCard-640x320.png)
 
 Author(s): See [git history](Home/_history)  
-Version: 3.1, 2021-12-12  
+Version: 3.2, 2021-12-12  
 Since: 1.0, 2021-11-26
 
 <!-- Link IDs BEGIN ... -->
@@ -52,9 +52,6 @@ Since: 1.0, 2021-11-26
 - [Project management](/orgs/ComPriFacNot/projects/1)
   - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
   - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
-- [Our GitHub pages][GITHUB_PAGES]
-  - Live demos
-    - [PrimeFactoredInteger​Test: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
 
 ## 2  :de: Auf Deutsch ##
 
@@ -72,9 +69,6 @@ Since: 1.0, 2021-11-26
 
 ### 2.2  🔗 Links ###
 
-- [Unsere GitHub-Pages][GITHUB_PAGES]
-  - Live-Demos
-    - [PrimeFactoredInteger​Test: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
 - [Projektmanagement](/orgs/ComPriFacNot/projects/1)
   - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
   - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)

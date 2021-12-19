@@ -3,7 +3,7 @@
 :de: Globale Seitenleiste.
 
 @author see git history
-@version 2.2, 2021-12-12
+@version 2.3, 2021-12-19
 @since 1.0, 2021-12-02
 -->
 <!-- markdownlint-disable MD041 -->
@@ -33,9 +33,6 @@
     - [Project management](/orgs/ComPriFacNot/projects/1)
       - [Table view](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban board view](/orgs/ComPriFacNot/projects/1/views/4)
-    - [Our GitHub pages][GITHUB_PAGES]
-      - Live demos
-        - [PrimeFactoredInteger​Test: Demos for integers][GITHUB_PAGES_JS_INTEGER_TEST]
 
 - :de: Auf Deutsch
   - 📃 Inhalt (Wiki-Seiten)
@@ -49,9 +46,6 @@
         - [JavaScript and TypeScript](JavaScript-and-TypeScript-code-conventions)
       - [Lizenzbestimmungen (englisch)](LICENSE)
   - 🔗 Links
-    - [Unsere GitHub-Pages][GITHUB_PAGES]
-      - Live-Demos
-        - [PrimeFactoredInteger​Test: Demos für ganze Zahlen][GITHUB_PAGES_JS_INTEGER_TEST]
     - [Projektmanagement](/orgs/ComPriFacNot/projects/1)
       - [Tabellarische Sicht](/orgs/ComPriFacNot/projects/1/views/1)
       - [Kanban-Board-Sicht](/orgs/ComPriFacNot/projects/1/views/4)
