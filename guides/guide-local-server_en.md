@@ -1,18 +1,18 @@
 # 🎓 Guide to execute the HTML/JavaScript content on a local server #
 
-Autor: Siehe [Git-Historie](guide-local-server_en.md/_history)  
-Version: 1.0, 2021-12-19  
-Seit: 1.0, 2021-12-19
+Author(s): See [Git history](guide-local-server_en/_history)  
+Version: 1.1, 2021-12-20  
+Since: 1.0, 2021-12-19
 
 <!-- Print margin: 100 chars                                                                     -->
 
-## 0  Seiteninhalt ##
+## 0  Table of Contents ##
 
 <!-- TOC begin: Semi-automatic generated and automatic updated Table of Contents via VS Code Editor,
                 do not edit!! -->
 
 - [🎓 Guide to execute the HTML/JavaScript content on a local server](#-guide-to-execute-the-htmljavascript-content-on-a-local-server)
-  - [0  Seiteninhalt](#0--seiteninhalt)
+  - [0  Table of Contents](#0--table-of-contents)
   - [1  Clone of the GitHub repository](#1--clone-of-the-github-repository)
   - [2  Installation and configuration of a local server](#2--installation-and-configuration-of-a-local-server)
     - [2.1  Alternative A](#21--alternative-a)

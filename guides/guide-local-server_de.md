@@ -1,7 +1,7 @@
 # 🎓 Anleitung zum Ausführen der HTML/JavaScript-Inhalte auf einem lokalen Server #
 
-Autor: Siehe [Git-Historie](guide-local-server_de.md/_history)  
-Version: 1.0, 2021-12-19  
+Autor(en): Siehe [Git-Historie](guide-local-server_de/_history)  
+Version: 1.1, 2021-12-20  
 Seit: 1.0, 2021-12-19
 
 <!-- Print margin: 100 chars                                                                     -->
